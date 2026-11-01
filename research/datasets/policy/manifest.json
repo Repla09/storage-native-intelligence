@@ -1,0 +1,22 @@
+{
+  "generator_version": 1,
+  "splits": {
+    "train": {
+      "count": 640,
+      "sha256": "6abfb6907b5326c5f9dd0ada488afe69617a2964b4711529b2e3365f202b6ff8"
+    },
+    "valid": {
+      "count": 80,
+      "sha256": "16d7bd8e0f2ba7978db1c86f3db9920ea8d558bc06e19e3e9cb66b020b1b5b94"
+    },
+    "distill": {
+      "count": 320,
+      "sha256": "a974ba00b36bab819ca58a6661a0b172112feab19ad7648a50dc95d7d436ae5a"
+    },
+    "test": {
+      "count": 160,
+      "sha256": "7dc5c7120bd9ebc8ceec6535656923d7725ea2845d1d9a62770465d0fa511b62"
+    }
+  },
+  "training_contains_ood_templates": false
+}
