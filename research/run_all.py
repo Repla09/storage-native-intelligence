@@ -37,7 +37,7 @@ def main():
             f"distill-{seed}.log", root / f"practical/distilled-{seed}/distillation.json")
         run(["research.practical", "train", "student", "--seed", str(seed)],
             f"student-{seed}.log", root / f"practical/student-{seed}/training.json")
-    run(["research.scratch", "smoke"], "scratch-smoke.log")
+    run(["research.scratch", "smoke"], "scratch-smoke.log", root / "scratch/smoke-11/training.json")
     for seed in [11, 22, 33]:
         run(["research.scratch", "train", "--seed", str(seed)], f"scratch-{seed}.log",
             root / f"scratch/seed-{seed}/training.json")
@@ -55,6 +55,15 @@ def main():
     for rows in [1000, 10000, 100000]:
         run(["research.storage_bench", "--rows", str(rows)], f"storage-{rows}.log",
             root / f"storage-{rows}.json")
+    for size in ["1.7B", "0.6B"]:
+        role = "teacher" if size == "1.7B" else "student"
+        for seed in [None, 11, 22, 33]:
+            name = f"base-{size}" if seed is None else f"{role}-{seed}"
+            args = ["research.practical", "evaluate", size, "--variant", "citation_permutation"]
+            if seed is not None:
+                args += ["--seed", str(seed)]
+            run(args, f"citation-{name}.log", root / f"practical/evaluation-{name}-citation_permutation.json")
+    run(["research.cpu_validate"], "cpu-validate.log", root / "practical/cpu-student-11.json")
     print("All experiments complete.", flush=True)
 
 

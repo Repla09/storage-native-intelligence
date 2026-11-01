@@ -5,9 +5,12 @@ annotated-doc==0.0.5
 anyio==4.15.1
 attrs==26.1.0
 click==8.5.0
+contourpy==1.4.0
+cycler==0.12.1
 datasets==5.1.0
 dill==0.4.1
 filelock==4.2.6
+fonttools==4.68.0
 frozenlist==1.8.0
 fsspec==2026.7.0
 h11==0.16.0
@@ -17,8 +20,10 @@ httpx2==2.16.0
 huggingface_hub==2.4.0
 idna==3.20
 Jinja2==3.1.6
+kiwisolver==1.5.1
 markdown-it-py==4.2.0
 MarkupSafe==3.0.4
+matplotlib==3.11.2
 mdurl==0.1.2
 mlx==0.32.4
 mlx-lm==0.32.2
@@ -28,10 +33,12 @@ multiprocess==0.70.19
 numpy==2.5.4
 packaging==26.3
 pandas==3.1.0
+pillow==13.0.0
 propcache==0.5.4
 protobuf==7.36.2
 pyarrow==26.0.0
 Pygments==2.21.0
+pyparsing==3.3.3
 python-dateutil==4.0.0
 PyYAML==6.0.3
 regex==2026.9.29

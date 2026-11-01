@@ -3,5 +3,6 @@
   "motivation": "The synthetic generator always uses S1 for supported answers. That creates a source-ID shortcut and limits claims about source binding.",
   "diagnostic": "Re-evaluate the same 40 supported/coding test states after deterministically remapping every document source ID to a random unique S100-S999 identifier. Source contents, ordering and answer values stay unchanged. No training is performed on these states.",
   "interpretation": "This isolates sensitivity to source identifiers. These are transformations of existing cases, not 40 additional independent tasks. Report all models, including unmodified baselines, and do not select or retrain checkpoints based on these results.",
-  "random_seed": 88011
+  "random_seed": 88011,
+  "baseline_implementation_note": "Before running the permutation diagnostic, the transparent rule baseline was made to read citation IDs from evidence instead of hard-coding S1. This leaves its primary-set predictions unchanged. No neural checkpoint or training data was changed."
 }

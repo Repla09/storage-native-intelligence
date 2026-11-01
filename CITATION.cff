@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and pilot study if you use its artifacts or benchmark."
+type: software
+title: "SNI: Resource-Bounded External-Memory AI on an 8 GB Consumer Device"
+authors:
+  - name: "Repla09"
+    website: "https://github.com/Repla09"
+repository-code: "https://github.com/Repla09/storage-native-intelligence"
+version: 0.1.0
+date-released: 2026-11-01
+license: Apache-2.0

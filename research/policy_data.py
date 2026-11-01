@@ -122,10 +122,13 @@ def rule_controller(state):
     if len({(e, attr, val) for e, attr, val in relevant}) > 1:
         return {"action": "abstain", "input": "conflicting evidence"}
     if relevant:
-        return {"action": "answer", "input": relevant[0][2] + " [S1]"}
+        entity, attribute, value = relevant[0]
+        source_id = next(item["id"] for item in evidence if f"{entity}: {attribute} = {value}." in item["text"])
+        return {"action": "answer", "input": value + f" [{source_id}]"}
     key = re.search(r"version 2\.4: timeout option = (\w+)\.", texts)
     if key:
-        return {"action": "answer", "input": key.group(1) + " [S1]"}
+        source_id = next(item["id"] for item in evidence if "version 2.4: timeout option =" in item["text"])
+        return {"action": "answer", "input": key.group(1) + f" [{source_id}]"}
     alias = re.search(r"instrument is (\w+)\.", texts)
     if alias:
         return {"action": "search", "input": alias.group(1) + " voltage"}

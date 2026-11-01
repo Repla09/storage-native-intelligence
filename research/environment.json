@@ -1,0 +1,23 @@
+{
+  "captured_at_unix": 1793523464.84072,
+  "hardware": {
+    "os": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "physical_ram_bytes": 8589934592,
+    "cpu": "Apple M2"
+  },
+  "training_backend": "Apple M2 GPU via MLX",
+  "policy_evaluation_backend": "Apple M2 GPU via MLX unless explicitly recorded as CPU",
+  "swap_enabled": true,
+  "initial_swapusage_observation": "vm.swapusage: total = 7168.00M used = 6158.81M free = 1009.19M (encrypted)",
+  "initial_observation_stage": "Initial environment inspection before training; not a synchronized per-run memory measurement.",
+  "current_swapusage": "vm.swapusage: total = 8192.00M  used = 7605.00M  free = 587.00M  (encrypted)",
+  "packages": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4"
+  },
+  "memory_caveat": "8 GB is physical host RAM, not an enforced whole-system working-set cap. OS swap was enabled and already in use. MLX peak allocated memory is not total RSS or system RAM; do not add these measures together."
+}
