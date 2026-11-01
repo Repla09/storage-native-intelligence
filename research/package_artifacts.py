@@ -41,8 +41,16 @@ def main():
         if path.stem in {"plot-install", "run-all"}:
             continue
         text = re.sub(r"\x1b\[[0-?]*[ -/]*[@-~]", "", path.read_text(errors="replace"))
+        text = "\n".join(line.rstrip() for line in text.splitlines()) + ("\n" if text else "")
         target = logs / (path.stem + ".txt")
         target.write_text(public_text(text))
+        copied.append(target)
+    sample = ROOT / "research/work/cpu-sample.txt"
+    if sample.exists():
+        lines = [line.rstrip() for line in sample.read_text().splitlines()
+                 if any(term in line for term in ["Date/Time:", "Launch Time:", "Physical footprint", "QuantizedMatmul::eval_cpu"])]
+        target = logs / "cpu-native-sample-excerpt.txt"
+        target.write_text(public_text("\n".join(lines) + "\n"))
         copied.append(target)
     # The original local prototype's report paths are made portable for publishing.
     for name in ["baseline.json", "evidence-evaluation.json"]:
@@ -56,7 +64,7 @@ def main():
         path = ROOT / "reports" / f"{name}.log"
         if path.exists():
             (ROOT / "reports" / f"{name}.txt").write_text(public_text(path.read_text()))
-    manifest = {"version": 1, "path_redaction": "Absolute development checkout paths replaced with ${PROJECT_ROOT}; numeric results and outputs are unchanged.",
+    manifest = {"version": 1, "path_redaction": "Absolute checkout paths replaced with ${PROJECT_ROOT}; stdout ANSI escapes and trailing whitespace removed. Numeric results and output content are unchanged.",
                 "files": {str(path.relative_to(ROOT)): {"sha256": digest(path), "bytes": path.stat().st_size} for path in sorted(copied)}}
     write_json(destination / "manifest.json", manifest)
     print(f"Packaged {len(copied)} files, {sum(path.stat().st_size for path in copied) / 1e6:.1f} MB")

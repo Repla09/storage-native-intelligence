@@ -1,0 +1,6 @@
+Date/Time:       2026-11-01 12:22:06.669 +0300
+Launch Time:     2026-11-01 12:20:53.895 +0300
+Physical footprint:         649.0M
+Physical footprint (peak):  649.0M
+    +           723 std::__function::__func<std::__bind<mlx::core::QuantizedMatmul::eval_cpu(std::vector<mlx::core::array> const&, mlx::core::array&)::$_0>, void ()>::operator()()  (in libmlx.dylib) + 1324  [0x10c356d38]
+    +           ! 723 std::__function::__func<std::__bind<mlx::core::QuantizedMatmul::eval_cpu(std::vector<mlx::core::array> const&, mlx::core::array&)::$_0>, void ()>::operator()()  (in libmlx.dylib) + 1324  [0x10c356d38]

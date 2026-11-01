@@ -1,0 +1,4815 @@
+{
+  "unix_time": 1793523239.03835,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "027f186d0978662a7a53a34601d69153464f11be",
+  "loading_seconds": 1.128281416997197,
+  "total_seconds": 240.929918541995,
+  "mlx_peak_allocated_bytes": 1736744514,
+  "seed": 22,
+  "accepted": 297,
+  "candidates": 320,
+  "records": [
+    {
+      "id": "distill-0000",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "681 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"681 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6260221249976894,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0001",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0001Tern interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0001Tern interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6260221249976894,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0002",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "60*8+10"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"60*8+10\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6260221249976894,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0003",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "268 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"268 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6260221249976894,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0004",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7705069999938132,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0005",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7705069999938132,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0006",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7705069999938132,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0007",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0007 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0007 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7705069999938132,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0008",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "740 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"740 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5236192919983296,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0009",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0009Luma archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0009Luma archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5236192919983296,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0010",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "63*17+9"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"63*17+9\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5236192919983296,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0011",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "385 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"385 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5236192919983296,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0012",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8611513749929145,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0013",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8611513749929145,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0014",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8611513749929145,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0015",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0015 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0015 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8611513749929145,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0016",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "236 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"236 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.696129292002297,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0017",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0017Sora capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0017Sora capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.696129292002297,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0018",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "71*8+19"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"71*8+19\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.696129292002297,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0019",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1222 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1222 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.696129292002297,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0020",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.190243290999206,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0021",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.190243290999206,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0022",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0022Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.190243290999206,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0023",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0023 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0023 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.190243290999206,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0024",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "672 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"672 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7330015420011478,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0025",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0025Neri capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0025Neri capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7330015420011478,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0026",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "43*16+5"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"43*16+5\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7330015420011478,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0027",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "570 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"570 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7330015420011478,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0028",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.162490540998988,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0029",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.162490540998988,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0030",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.162490540998988,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0031",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0031 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0031 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.162490540998988,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0032",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "527 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"527 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.863548291992629,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0033",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0033Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0033Sora archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.863548291992629,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0034",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "31*12+27"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"31*12+27\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.863548291992629,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0035",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "880 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"880 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.863548291992629,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0036",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.123400833006599,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0037",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.123400833006599,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0038",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"deadline_ticks [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.123400833006599,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0039",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0039 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0039 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.123400833006599,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0040",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "875 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"875 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8788654579984723,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0041",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0041Neri interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0041Neri interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8788654579984723,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0042",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "54*15+29"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"54*15+29\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8788654579984723,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0043",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "699 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"699 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8788654579984723,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0044",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4284082499943906,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0045",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4284082499943906,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0046",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0046Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4284082499943906,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0047",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0047 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0047 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4284082499943906,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0048",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "576 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"576 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9762978330109036,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0049",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0049Sora voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0049Sora voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9762978330109036,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0050",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "11*11+21"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"11*11+21\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9762978330109036,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0051",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "414 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"414 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9762978330109036,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0052",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.157118667004397,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0053",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.157118667004397,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0054",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_for_response [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.157118667004397,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0055",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0055 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0055 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.157118667004397,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0056",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "675 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"675 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8396743330085883,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0057",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0057Luma archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0057Luma archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8396743330085883,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0058",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "11*7+9"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"11*7+9\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8396743330085883,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0059",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "243 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"243 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8396743330085883,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0060",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1681563340098364,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0061",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1681563340098364,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0062",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1681563340098364,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0063",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0063 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0063 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1681563340098364,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0064",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "221 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"221 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.814546584006166,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0065",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0065Tern capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0065Tern capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.814546584006166,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0066",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "38*16+10"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"38*16+10\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.814546584006166,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0067",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "101 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"101 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.814546584006166,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0068",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2210577920050127,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0069",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2210577920050127,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0070",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_for_response [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.2210577920050127,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0071",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0071 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0071 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2210577920050127,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0072",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "359 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"359 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.832789291991503,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0073",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0073Luma capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0073Luma capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.832789291991503,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0074",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "34*8+13"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"34*8+13\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.832789291991503,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0075",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1404 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1404 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.832789291991503,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0076",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1473948750062846,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0077",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1473948750062846,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0078",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1473948750062846,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0079",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0079 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0079 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1473948750062846,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0080",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "670 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"670 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8621847500035074,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0081",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0081Neri archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0081Neri archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8621847500035074,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0082",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "41*6+5"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"41*6+5\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8621847500035074,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0083",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "202 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"202 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8621847500035074,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0084",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.108224875002634,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0085",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.108224875002634,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0086",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.108224875002634,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0087",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0087 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0087 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.108224875002634,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0088",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "984 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"984 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7035700409905985,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0089",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0089Luma capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0089Luma capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7035700409905985,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0090",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "22*8+19"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"22*8+19\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7035700409905985,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0091",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "228 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"228 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7035700409905985,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0092",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0484511659888085,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0093",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0484511659888085,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0094",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"deadline_ticks [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0484511659888085,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0095",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0095 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0095 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0484511659888085,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0096",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "919 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"919 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7433897079899907,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0097",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0097Sora capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0097Sora capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7433897079899907,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0098",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "78*16+16"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"78*16+16\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7433897079899907,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0099",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "516 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"516 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7433897079899907,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0100",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.033833624998806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0101",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.033833624998806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0102",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"deadline_ticks [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.033833624998806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0103",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0103 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0103 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.033833624998806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0104",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "788 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"788 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7736022080061957,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0105",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0105Neri interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0105Neri interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7736022080061957,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0106",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "39*9+23"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"39*9+23\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7736022080061957,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0107",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "309 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"309 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7736022080061957,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0108",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2864609160023974,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0109",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2864609160023974,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0110",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0110Luma SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.2864609160023974,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0111",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0111 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0111 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2864609160023974,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0112",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "892 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"892 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8866702090017498,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0113",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0113Luma interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0113Luma interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8866702090017498,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0114",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "84*9+20"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"84*9+20\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8866702090017498,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0115",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "161 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"161 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8866702090017498,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0116",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.5079007919994183,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0117",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.5079007919994183,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0118",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0118Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.5079007919994183,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0119",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0119 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0119 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.5079007919994183,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0120",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "545 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"545 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8587034590018447,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0121",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0121Tern interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0121Tern interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8587034590018447,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0122",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "20*18+17"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"20*18+17\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8587034590018447,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0123",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "406 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"406 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8587034590018447,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0124",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2047722499992233,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0125",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2047722499992233,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0126",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0126Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.2047722499992233,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0127",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0127 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0127 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2047722499992233,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0128",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "626 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"626 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7387791669898434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0129",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0129Luma interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0129Luma interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7387791669898434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0130",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "34*18+4"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"34*18+4\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7387791669898434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0131",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "157 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"157 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7387791669898434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0132",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0314322910126066,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0133",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0314322910126066,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0134",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0314322910126066,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0135",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0135 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0135 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0314322910126066,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0136",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "295 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"295 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.744338582997443,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0137",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0137Luma capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0137Luma capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.744338582997443,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0138",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "19*13+20"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"19*13+20\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.744338582997443,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0139",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "265 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"265 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.744338582997443,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0140",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.17061845799617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0141",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.17061845799617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0142",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0142Luma SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.17061845799617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0143",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0143 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0143 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.17061845799617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0144",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "571 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"571 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.758217208989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0145",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0145Luma capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0145Luma capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.758217208989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0146",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "33*17+20"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"33*17+20\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.758217208989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0147",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1168 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1168 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.758217208989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0148",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.226444416999584,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0149",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.226444416999584,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0150",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0150Luma SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.226444416999584,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0151",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0151 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0151 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.226444416999584,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0152",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "414 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"414 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.738918000002741,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0153",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0153Luma capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0153Luma capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.738918000002741,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0154",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "78*9+12"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"78*9+12\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.738918000002741,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0155",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "292 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"292 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.738918000002741,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0156",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0499270409927703,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0157",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0499270409927703,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0158",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0499270409927703,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0159",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0159 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0159 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0499270409927703,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0160",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "843 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"843 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.668502125001396,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0161",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0161Neri voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0161Neri voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.668502125001396,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0162",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "29*4+4"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"29*4+4\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.668502125001396,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0163",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "474 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"474 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.668502125001396,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0164",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0609174159908434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0165",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0609174159908434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0166",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0166Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.0609174159908434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0167",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0167 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0167 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0609174159908434,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0168",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "824 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"824 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.699327499998617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0169",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0169Neri interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0169Neri interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.699327499998617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0170",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "20*11+29"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"20*11+29\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.699327499998617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0171",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "408 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"408 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.699327499998617,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0172",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0569738339981996,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0173",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0569738339981996,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0174",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0174Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.0569738339981996,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0175",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0175 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0175 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0569738339981996,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0176",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "566 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"566 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6587967079976806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0177",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0177Neri capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0177Neri capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6587967079976806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0178",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "66*12+7"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"66*12+7\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6587967079976806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0179",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1016 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1016 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6587967079976806,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0180",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.059991624992108,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0181",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.059991624992108,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0182",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0182Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.059991624992108,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0183",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0183 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0183 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.059991624992108,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0184",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "634 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"634 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7079242920008255,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0185",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0185Neri interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0185Neri interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7079242920008255,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0186",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "43*3+1"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"43*3+1\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7079242920008255,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0187",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "726 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"726 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7079242920008255,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0188",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1426435000030324,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0189",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1426435000030324,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0190",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0190Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1426435000030324,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0191",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0191 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0191 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1426435000030324,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0192",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "176 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"176 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.729640167002799,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0193",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0193Luma voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0193Luma voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.729640167002799,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0194",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "29*11+27"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"29*11+27\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.729640167002799,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0195",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "634 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"634 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.729640167002799,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0196",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3039954580017366,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0197",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3039954580017366,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0198",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0198Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.3039954580017366,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0199",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0199 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0199 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3039954580017366,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0200",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "431 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"431 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3061287089949474,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0201",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0201Neri capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0201Neri capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3061287089949474,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0202",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "25*12+25"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"25*12+25\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3061287089949474,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0203",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "799 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"799 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3061287089949474,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0204",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.892011417003232,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0205",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.892011417003232,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0206",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0206Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.892011417003232,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0207",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0207 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0207 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.892011417003232,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0208",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "870 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"870 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9242720420006663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0209",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0209Neri voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0209Neri voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9242720420006663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0210",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "29*6+24"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"29*6+24\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9242720420006663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0211",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1006 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1006 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9242720420006663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0212",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1839323340100236,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0213",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1839323340100236,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0214",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1839323340100236,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0215",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0215 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0215 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1839323340100236,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0216",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "637 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"637 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7984071249957196,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0217",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0217Tern capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0217Tern capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7984071249957196,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0218",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "69*14+3"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"69*14+3\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7984071249957196,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0219",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "520 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"520 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7984071249957196,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0220",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0939559589896817,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0221",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0939559589896817,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0222",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0939559589896817,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0223",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0223 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0223 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0939559589896817,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0224",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "575 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"575 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.99107274999551,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0225",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0225Tern archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0225Tern archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.99107274999551,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0226",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "22*5+25"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"22*5+25\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.99107274999551,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0227",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "801 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"801 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.99107274999551,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0228",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.901448292002897,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0229",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.901448292002897,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0230",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0230Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.901448292002897,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0231",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0231 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0231 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.901448292002897,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0232",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "774 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"774 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.6806910000013886,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0233",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0233Luma archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0233Luma archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.6806910000013886,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0234",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "64*10+19"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"64*10+19\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.6806910000013886,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0235",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "834 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"834 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.6806910000013886,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0236",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.090957916996558,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0237",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.090957916996558,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0238",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0238Luma SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.090957916996558,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0239",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0239 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0239 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.090957916996558,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0240",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "824 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"824 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2162782919913298,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0241",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0241Luma archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0241Luma archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2162782919913298,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0242",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "74*9+4"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"74*9+4\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2162782919913298,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0243",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "220 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"220 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2162782919913298,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0244",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.265346792002674,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0245",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.265346792002674,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0246",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0246Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.265346792002674,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0247",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0247 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0247 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.265346792002674,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0248",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "301 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"301 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7904932079982245,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0249",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0249Luma voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0249Luma voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7904932079982245,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0250",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "18*9+30"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"18*9+30\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7904932079982245,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0251",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1080 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1080 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7904932079982245,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0252",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.231580332998419,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0253",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.231580332998419,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0254",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0254Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.231580332998419,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0255",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0255 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0255 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.231580332998419,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0256",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "740 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"740 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7809265420073643,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0257",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0257Sora voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0257Sora voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7809265420073643,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0258",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "75*4+24"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"75*4+24\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7809265420073643,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0259",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1350 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1350 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7809265420073643,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0260",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.989090125003713,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0261",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.989090125003713,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0262",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.989090125003713,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0263",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0263 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0263 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.989090125003713,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0264",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "732 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"732 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.64242912500049,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0265",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0265Luma capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0265Luma capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.64242912500049,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0266",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "19*18+4"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"19*18+4\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.64242912500049,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0267",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "623 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"623 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.64242912500049,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0268",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.018979833999765,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0269",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.018979833999765,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0270",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0270Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.018979833999765,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0271",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0271 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0271 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.018979833999765,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0272",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "629 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"629 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6504337079968536,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0273",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0273Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0273Sora archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6504337079968536,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0274",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "80*15+13"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"80*15+13\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6504337079968536,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0275",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "282 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"282 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6504337079968536,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0276",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0841312499978812,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0277",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0841312499978812,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0278",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0841312499978812,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0279",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0279 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0279 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0841312499978812,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0280",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "763 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"763 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.755144041002495,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0281",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0281Neri capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0281Neri capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.755144041002495,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0282",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "71*11+10"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"71*11+10\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.755144041002495,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0283",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "275 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"275 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.755144041002495,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0284",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0819329579971964,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0285",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0819329579971964,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0286",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0286Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.0819329579971964,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0287",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0287 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0287 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0819329579971964,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0288",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "991 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"991 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6076200000097742,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0289",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0289Sora capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0289Sora capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6076200000097742,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0290",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "71*7+6"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"71*7+6\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6076200000097742,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0291",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "652 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"652 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6076200000097742,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0292",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.012756833995809,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0293",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.012756833995809,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0294",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0294Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.012756833995809,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0295",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0295 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0295 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.012756833995809,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0296",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "833 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"833 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6082649159943685,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0297",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0297Luma capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0297Luma capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6082649159943685,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0298",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "86*6+29"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"86*6+29\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6082649159943685,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0299",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "475 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"475 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.6082649159943685,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0300",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.909057832992403,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0301",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.909057832992403,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0302",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"deadline_ticks [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.909057832992403,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0303",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0303 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0303 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.909057832992403,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0304",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "435 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"435 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.652748458989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0305",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0305Tern archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0305Tern archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.652748458989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0306",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "52*7+21"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"52*7+21\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.652748458989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0307",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "369 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"369 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.652748458989663,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0308",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9876407499978086,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0309",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9876407499978086,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0310",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"deadline_ticks [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9876407499978086,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0311",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0311 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0311 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9876407499978086,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0312",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "906 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"906 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.661380834004376,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0313",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Distill0313Luma interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0313Luma interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.661380834004376,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0314",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "62*19+12"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"62*19+12\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.661380834004376,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0315",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "456 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"456 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.661380834004376,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0316",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0236052500113146,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0317",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0236052500113146,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0318",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Distill0318Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.0236052500113146,
+      "batch_size": 4
+    },
+    {
+      "id": "distill-0319",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentDistill0319 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentDistill0319 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0236052500113146,
+      "batch_size": 4
+    }
+  ],
+  "rejected_count": 23
+}

@@ -53,7 +53,9 @@ included in this repository. Adapters must be used with the correct base model.
 
 The primary policy evaluation uses the built-in GPU. `cpu_validate` sets the MLX
 default device to CPU and uses a prespecified 32-case subset of the same test
-suite. Its results are a deployment check, not extra independent test cases.
+suite. The original attempt did not complete its first batch promptly and was
+stopped; no successful CPU deployment or accuracy result is claimed. A post-hoc
+180-second timeout is now included for reproduction (see protocol addendum 5).
 
 ## Train all models again
 
@@ -89,6 +91,8 @@ records, configs and sanitized logs into the public artifact folder.
   They must not be added together or treated as interchangeable.
 - Policy generation uses a batch of four; reported amortized time is not
   single-question interactive latency. Disk benchmark queries use warm caches.
+- The student CPU-only MLX probe is incomplete; the original llama.cpp CPU
+  benchmark is separate and must not be used to claim adapter deployment success.
 - All primary task states are synthetic. Eight narrow action families and two
   wording partitions do not establish broad research, math or coding ability.
 - The permutation diagnostic transforms 40 existing test cases. It does not

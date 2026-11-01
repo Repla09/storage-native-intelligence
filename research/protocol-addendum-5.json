@@ -1,0 +1,6 @@
+{
+  "scope": "Post-hoc execution limit following an unexpectedly slow CPU deployment probe",
+  "observation": "The CPU-only MLX probe did not finish its first four-case batch promptly; a native stack sample confirmed CPU QuantizedMatmul execution. It was interrupted and no completed accuracy or peak-RSS report is claimed.",
+  "future_reproduction": "Use an explicitly exploratory 180-second worker timeout. This timeout was not part of the original protocol and is not a prespecified deployment pass/fail threshold.",
+  "interpretation": "Primary GPU policy evaluations and the original llama.cpp CPU baseline are complete and separate. Successful CPU deployment of these MLX adapters is not established by this study."
+}

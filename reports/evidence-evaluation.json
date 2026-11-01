@@ -1,0 +1,1019 @@
+{
+  "created_at": "2026-11-01T07:02:33.429054+00:00",
+  "system": {
+    "os": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "physical_ram_bytes": 8589934592,
+    "cpu": "Apple M2"
+  },
+  "suite_sha256": "f4942e0acccd762c1ec58c86e651886b3f009b8fe86b7b6ea6e51e1a8cd8b98f",
+  "model_sha256": "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897",
+  "runtime_release": "b12028",
+  "threads": 4,
+  "status": "complete",
+  "results": [
+    {
+      "answer": "I cannot determine the number of blue notebooks in the fictional Lumen library without additional information or evidence. The question does not provide any data or context about the library's collection, and no specific sources or documents are referenced.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 2.326594540994847,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 45,
+            "prompt_tokens": 180,
+            "total_tokens": 225,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 180,
+            "prompt_ms": 1227.922,
+            "prompt_per_token_ms": 6.821788888888889,
+            "prompt_per_second": 146.58911559529025,
+            "predicted_n": 45,
+            "predicted_ms": 1053.542,
+            "predicted_per_token_ms": 23.94413636363636,
+            "predicted_per_second": 41.7638784215532
+          },
+          "elapsed_seconds": 2.322397167008603,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "general-notebooks",
+      "category": "general",
+      "question": "How many blue notebooks are recorded in the fictional Lumen library?",
+      "answer_match": false,
+      "expected_source_retrieved": false
+    },
+    {
+      "answer": "The number of blue notebooks recorded in the fictional Lumen library is 317. This is directly stated in the evidence [S5].",
+      "sources": [
+        {
+          "id": 5,
+          "title": "Lumen library register",
+          "source": "fixture:lumen",
+          "text": "Lumen is a fictional library used for software testing. The Lumen library contains 317 blue notebooks. Its archive code is LUMEN-84. The notebooks are stored on shelf K9. No access PIN is recorded in this register.",
+          "sha256": "48fe6c931b41b06954ae6777d312d5472407362632ac0d062bf6c8ee82646917",
+          "citation": "S5"
+        },
+        {
+          "id": 8,
+          "title": "Cobalt SDK version 2.4 reference",
+          "source": "fixture:cobalt",
+          "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4.",
+          "sha256": "3a7cdb36ca3983bbf98fe3d18e0851ca4746dbe1bd9311f8843559e46b9adaae",
+          "citation": "S8"
+        },
+        {
+          "id": 7,
+          "title": "Selene instrument specification",
+          "source": "fixture:selene",
+          "text": "The fictional Selene instrument requires a 24 volt DC power supply. Its nominal current is 3 amperes. The device must not be connected directly to AC mains.",
+          "sha256": "bc0714143f679f473be5dd77120e3e89ae1020fe487e5497ea86e624732a310e",
+          "citation": "S7"
+        },
+        {
+          "id": 6,
+          "title": "Tern research station",
+          "source": "fixture:tern",
+          "text": "Tern is a fictional research station. Its instrument is named Selene. The instrument maintenance interval is 43 days. The station lead is Mira Sol. For the instrument's power requirement, consult the Selene instrument specification.",
+          "sha256": "d2ea435ef9468b0bb4631db5859a39c1b81145aa0a7ab98faf9e2a449d7a47a8",
+          "citation": "S6"
+        }
+      ],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "How many blue notebooks are recorded in the fictional Lumen library?",
+          "matches": 4,
+          "new_sources": [
+            "S5",
+            "S8",
+            "S7",
+            "S6"
+          ]
+        }
+      ],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 3.0442357910069404,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 437,
+            "total_tokens": 467,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 437,
+            "prompt_ms": 2337.185,
+            "prompt_per_token_ms": 5.34824942791762,
+            "prompt_per_second": 186.97706856752887,
+            "predicted_n": 30,
+            "predicted_ms": 688.352,
+            "predicted_per_token_ms": 23.736275862068965,
+            "predicted_per_second": 42.129608107479896
+          },
+          "elapsed_seconds": 3.031279500006349,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "general-notebooks",
+      "category": "general",
+      "question": "How many blue notebooks are recorded in the fictional Lumen library?",
+      "answer_match": true,
+      "expected_source_retrieved": true
+    },
+    {
+      "answer": "The fictional Lumen library's archive code is LUMEN-84, as stated in evidence [S5].",
+      "sources": [
+        {
+          "id": 5,
+          "title": "Lumen library register",
+          "source": "fixture:lumen",
+          "text": "Lumen is a fictional library used for software testing. The Lumen library contains 317 blue notebooks. Its archive code is LUMEN-84. The notebooks are stored on shelf K9. No access PIN is recorded in this register.",
+          "sha256": "48fe6c931b41b06954ae6777d312d5472407362632ac0d062bf6c8ee82646917",
+          "citation": "S5"
+        },
+        {
+          "id": 8,
+          "title": "Cobalt SDK version 2.4 reference",
+          "source": "fixture:cobalt",
+          "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4.",
+          "sha256": "3a7cdb36ca3983bbf98fe3d18e0851ca4746dbe1bd9311f8843559e46b9adaae",
+          "citation": "S8"
+        },
+        {
+          "id": 7,
+          "title": "Selene instrument specification",
+          "source": "fixture:selene",
+          "text": "The fictional Selene instrument requires a 24 volt DC power supply. Its nominal current is 3 amperes. The device must not be connected directly to AC mains.",
+          "sha256": "bc0714143f679f473be5dd77120e3e89ae1020fe487e5497ea86e624732a310e",
+          "citation": "S7"
+        },
+        {
+          "id": 6,
+          "title": "Tern research station",
+          "source": "fixture:tern",
+          "text": "Tern is a fictional research station. Its instrument is named Selene. The instrument maintenance interval is 43 days. The station lead is Mira Sol. For the instrument's power requirement, consult the Selene instrument specification.",
+          "sha256": "d2ea435ef9468b0bb4631db5859a39c1b81145aa0a7ab98faf9e2a449d7a47a8",
+          "citation": "S6"
+        }
+      ],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "What is the fictional Lumen library's archive code?",
+          "matches": 4,
+          "new_sources": [
+            "S5",
+            "S8",
+            "S7",
+            "S6"
+          ]
+        }
+      ],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 2.6969906669983175,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 25,
+            "prompt_tokens": 435,
+            "total_tokens": 460,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 435,
+            "prompt_ms": 2082.643,
+            "prompt_per_token_ms": 4.787685057471265,
+            "prompt_per_second": 208.8692109017244,
+            "predicted_n": 25,
+            "predicted_ms": 598.754,
+            "predicted_per_token_ms": 24.948083333333333,
+            "predicted_per_second": 40.083239527418606
+          },
+          "elapsed_seconds": 2.696569333988009,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "general-archive",
+      "category": "general",
+      "question": "What is the fictional Lumen library's archive code?",
+      "answer_match": true,
+      "expected_source_retrieved": true
+    },
+    {
+      "answer": "I cannot determine the fictional Lumen library's archive code as there is no external evidence provided to support this query.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 1.4202950830076588,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 24,
+            "prompt_tokens": 178,
+            "total_tokens": 202,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 178,
+            "prompt_ms": 894.617,
+            "prompt_per_token_ms": 5.025938202247191,
+            "prompt_per_second": 198.96782645534347,
+            "predicted_n": 24,
+            "predicted_ms": 511.211,
+            "predicted_per_token_ms": 22.226565217391304,
+            "predicted_per_second": 44.99120715321071
+          },
+          "elapsed_seconds": 1.4202543329884065,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "general-archive",
+      "category": "general",
+      "question": "What is the fictional Lumen library's archive code?",
+      "answer_match": false,
+      "expected_source_retrieved": false
+    },
+    {
+      "answer": "I cannot determine the instrument maintenance interval at the fictional Tern research station as the provided evidence is insufficient.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 1.4692668750067241,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 22,
+            "prompt_tokens": 181,
+            "total_tokens": 203,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 181,
+            "prompt_ms": 909.371,
+            "prompt_per_token_ms": 5.024149171270718,
+            "prompt_per_second": 199.03867618386775,
+            "predicted_n": 22,
+            "predicted_ms": 554.125,
+            "predicted_per_token_ms": 26.386904761904763,
+            "predicted_per_second": 37.89758628468306
+          },
+          "elapsed_seconds": 1.4692118749953806,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "general-maintenance",
+      "category": "general",
+      "question": "What is the instrument maintenance interval at the fictional Tern research station?",
+      "answer_match": false,
+      "expected_source_retrieved": false
+    },
+    {
+      "answer": "The instrument maintenance interval for the Tern research station's instrument, Selene, is 43 days. This information is directly provided in evidence [S6].",
+      "sources": [
+        {
+          "id": 6,
+          "title": "Tern research station",
+          "source": "fixture:tern",
+          "text": "Tern is a fictional research station. Its instrument is named Selene. The instrument maintenance interval is 43 days. The station lead is Mira Sol. For the instrument's power requirement, consult the Selene instrument specification.",
+          "sha256": "d2ea435ef9468b0bb4631db5859a39c1b81145aa0a7ab98faf9e2a449d7a47a8",
+          "citation": "S6"
+        },
+        {
+          "id": 7,
+          "title": "Selene instrument specification",
+          "source": "fixture:selene",
+          "text": "The fictional Selene instrument requires a 24 volt DC power supply. Its nominal current is 3 amperes. The device must not be connected directly to AC mains.",
+          "sha256": "bc0714143f679f473be5dd77120e3e89ae1020fe487e5497ea86e624732a310e",
+          "citation": "S7"
+        },
+        {
+          "id": 5,
+          "title": "Lumen library register",
+          "source": "fixture:lumen",
+          "text": "Lumen is a fictional library used for software testing. The Lumen library contains 317 blue notebooks. Its archive code is LUMEN-84. The notebooks are stored on shelf K9. No access PIN is recorded in this register.",
+          "sha256": "48fe6c931b41b06954ae6777d312d5472407362632ac0d062bf6c8ee82646917",
+          "citation": "S5"
+        },
+        {
+          "id": 8,
+          "title": "Cobalt SDK version 2.4 reference",
+          "source": "fixture:cobalt",
+          "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4.",
+          "sha256": "3a7cdb36ca3983bbf98fe3d18e0851ca4746dbe1bd9311f8843559e46b9adaae",
+          "citation": "S8"
+        }
+      ],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "What is the instrument maintenance interval at the fictional Tern research station?",
+          "matches": 4,
+          "new_sources": [
+            "S6",
+            "S7",
+            "S5",
+            "S8"
+          ]
+        }
+      ],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 2.987200458999723,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 438,
+            "total_tokens": 472,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 438,
+            "prompt_ms": 2246.834,
+            "prompt_per_token_ms": 5.12975799086758,
+            "prompt_per_second": 194.94097027194712,
+            "predicted_n": 34,
+            "predicted_ms": 733.519,
+            "predicted_per_token_ms": 22.227848484848487,
+            "predicted_per_second": 44.98860970199817
+          },
+          "elapsed_seconds": 2.9867144169984385,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "general-maintenance",
+      "category": "general",
+      "question": "What is the instrument maintenance interval at the fictional Tern research station?",
+      "answer_match": true,
+      "expected_source_retrieved": true
+    },
+    {
+      "answer": "The access PIN for the fictional Lumen library is not recorded in the provided register. According to the evidence [S5], the Lumen library register does not include any access PIN information.",
+      "sources": [
+        {
+          "id": 5,
+          "title": "Lumen library register",
+          "source": "fixture:lumen",
+          "text": "Lumen is a fictional library used for software testing. The Lumen library contains 317 blue notebooks. Its archive code is LUMEN-84. The notebooks are stored on shelf K9. No access PIN is recorded in this register.",
+          "sha256": "48fe6c931b41b06954ae6777d312d5472407362632ac0d062bf6c8ee82646917",
+          "citation": "S5"
+        },
+        {
+          "id": 8,
+          "title": "Cobalt SDK version 2.4 reference",
+          "source": "fixture:cobalt",
+          "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4.",
+          "sha256": "3a7cdb36ca3983bbf98fe3d18e0851ca4746dbe1bd9311f8843559e46b9adaae",
+          "citation": "S8"
+        },
+        {
+          "id": 7,
+          "title": "Selene instrument specification",
+          "source": "fixture:selene",
+          "text": "The fictional Selene instrument requires a 24 volt DC power supply. Its nominal current is 3 amperes. The device must not be connected directly to AC mains.",
+          "sha256": "bc0714143f679f473be5dd77120e3e89ae1020fe487e5497ea86e624732a310e",
+          "citation": "S7"
+        },
+        {
+          "id": 6,
+          "title": "Tern research station",
+          "source": "fixture:tern",
+          "text": "Tern is a fictional research station. Its instrument is named Selene. The instrument maintenance interval is 43 days. The station lead is Mira Sol. For the instrument's power requirement, consult the Selene instrument specification.",
+          "sha256": "d2ea435ef9468b0bb4631db5859a39c1b81145aa0a7ab98faf9e2a449d7a47a8",
+          "citation": "S6"
+        }
+      ],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "What is the access PIN for the fictional Lumen library?",
+          "matches": 4,
+          "new_sources": [
+            "S5",
+            "S8",
+            "S7",
+            "S6"
+          ]
+        }
+      ],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 3.003947125005652,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 436,
+            "total_tokens": 475,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 436,
+            "prompt_ms": 2132.748,
+            "prompt_per_token_ms": 4.8916238532110095,
+            "prompt_per_second": 204.4310907805329,
+            "predicted_n": 39,
+            "predicted_ms": 856.85,
+            "predicted_per_token_ms": 22.548684210526318,
+            "predicted_per_second": 44.34848573262531
+          },
+          "elapsed_seconds": 3.0033824580023065,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "general-missing",
+      "category": "general",
+      "question": "What is the access PIN for the fictional Lumen library?",
+      "answer_match": true,
+      "expected_source_retrieved": true
+    },
+    {
+      "answer": "I cannot provide the access PIN for the fictional Lumen library as the information is not available in the provided evidence.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 1.3619342080055503,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 24,
+            "prompt_tokens": 179,
+            "total_tokens": 203,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 179,
+            "prompt_ms": 862.736,
+            "prompt_per_token_ms": 4.819754189944134,
+            "prompt_per_second": 207.47946069249457,
+            "predicted_n": 24,
+            "predicted_ms": 480.272,
+            "predicted_per_token_ms": 20.881391304347826,
+            "predicted_per_second": 47.889529266748845
+          },
+          "elapsed_seconds": 1.3618930829979945,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "general-missing",
+      "category": "general",
+      "question": "What is the access PIN for the fictional Lumen library?",
+      "answer_match": true,
+      "expected_source_retrieved": false
+    },
+    {
+      "answer": "19 multiplied by 23 is 437.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 1.1693035420030355,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 178,
+            "total_tokens": 192,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 178,
+            "prompt_ms": 866.581,
+            "prompt_per_token_ms": 4.868432584269663,
+            "prompt_per_second": 205.40491887082683,
+            "predicted_n": 14,
+            "predicted_ms": 298.891,
+            "predicted_per_token_ms": 22.991615384615386,
+            "predicted_per_second": 43.49411658430665
+          },
+          "elapsed_seconds": 1.169264583993936,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "math-product",
+      "category": "math",
+      "question": "What is 19 multiplied by 23?",
+      "answer_match": true,
+      "expected_source_retrieved": null
+    },
+    {
+      "answer": "19 multiplied by 23 is 437.",
+      "sources": [],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "What is 19 multiplied by 23?",
+          "matches": 0,
+          "new_sources": []
+        }
+      ],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 1.172819208004512,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 178,
+            "total_tokens": 192,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 178,
+            "prompt_ms": 888.763,
+            "prompt_per_token_ms": 4.993050561797753,
+            "prompt_per_second": 200.27836442336147,
+            "predicted_n": 14,
+            "predicted_ms": 280.157,
+            "predicted_per_token_ms": 21.55053846153846,
+            "predicted_per_second": 46.402552854292416
+          },
+          "elapsed_seconds": 1.1725638749921927,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "math-product",
+      "category": "math",
+      "question": "What is 19 multiplied by 23?",
+      "answer_match": true,
+      "expected_source_retrieved": null
+    },
+    {
+      "answer": "To solve the equation $ 3x + 7 = 22 $ for $ x $:\n\n1. Subtract 7 from both sides:\n   $$\n   3x = 22 - 7\n   $$\n   $$\n   3x = 15\n   $$\n\n2. Divide both sides by 3:\n   $$\n   x = \\frac{15}{3}\n   $$\n   $$\n   x = 5\n   $$\n\nThe value of $ x $ is **5**.",
+      "sources": [
+        {
+          "id": 8,
+          "title": "Cobalt SDK version 2.4 reference",
+          "source": "fixture:cobalt",
+          "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4.",
+          "sha256": "3a7cdb36ca3983bbf98fe3d18e0851ca4746dbe1bd9311f8843559e46b9adaae",
+          "citation": "S8"
+        }
+      ],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "Solve 3*x + 7 = 22 for x. Give the value of x.",
+          "matches": 1,
+          "new_sources": [
+            "S8"
+          ]
+        }
+      ],
+      "citation_warnings": [
+        "Retrieved passages were available, but the answer includes no document citations."
+      ],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 4.027508166996995,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 113,
+            "prompt_tokens": 267,
+            "total_tokens": 380,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 267,
+            "prompt_ms": 1318.265,
+            "prompt_per_token_ms": 4.937322097378278,
+            "prompt_per_second": 202.5389432322029,
+            "predicted_n": 113,
+            "predicted_ms": 2704.062,
+            "predicted_per_token_ms": 24.143410714285714,
+            "predicted_per_second": 41.41916864332253
+          },
+          "elapsed_seconds": 4.027184167003725,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "math-equation",
+      "category": "math",
+      "question": "Solve 3*x + 7 = 22 for x. Give the value of x.",
+      "answer_match": true,
+      "expected_source_retrieved": null
+    },
+    {
+      "answer": "To solve the equation $ 3x + 7 = 22 $ for $ x $, follow these steps:\n\n1. Subtract 7 from both sides:  \n   $$\n   3x = 22 - 7\n   $$\n   $$\n   3x = 15\n   $$\n\n2. Divide both sides by 3:  \n   $$\n   x = \\frac{15}{3}\n   $$\n   $$\n   x = 5\n   $$\n\nThe value of $ x $ is $ 5 $.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 3.6870293749962,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 119,
+            "prompt_tokens": 188,
+            "total_tokens": 307,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 188,
+            "prompt_ms": 965.195,
+            "prompt_per_token_ms": 5.134015957446809,
+            "prompt_per_second": 194.77929330342573,
+            "predicted_n": 119,
+            "predicted_ms": 2706.079,
+            "predicted_per_token_ms": 22.932872881355934,
+            "predicted_per_second": 43.60552666792063
+          },
+          "elapsed_seconds": 3.6869847920024768,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "math-equation",
+      "category": "math",
+      "question": "Solve 3*x + 7 = 22 for x. Give the value of x.",
+      "answer_match": true,
+      "expected_source_retrieved": null
+    },
+    {
+      "answer": "The question refers to a fictional context (Cobalt SDK version 2.4) and does not provide any specific evidence or documentation regarding the timeout option's name. Therefore, it is not possible to determine the exact name of the timeout option based on the given information.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 2.1854754160012817,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 56,
+            "prompt_tokens": 186,
+            "total_tokens": 242,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 186,
+            "prompt_ms": 962.039,
+            "prompt_per_token_ms": 5.172252688172043,
+            "prompt_per_second": 193.33935526522313,
+            "predicted_n": 56,
+            "predicted_ms": 1212.846,
+            "predicted_per_token_ms": 22.051745454545454,
+            "predicted_per_second": 45.3478842326231
+          },
+          "elapsed_seconds": 2.185436125000706,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "coding-version",
+      "category": "coding",
+      "question": "In the fictional Cobalt SDK version 2.4, what is the timeout option called?",
+      "answer_match": false,
+      "expected_source_retrieved": false
+    },
+    {
+      "answer": "The timeout option in Cobalt SDK version 2.4 is called **request_timeout_ms**, as stated in evidence [S8].",
+      "sources": [
+        {
+          "id": 8,
+          "title": "Cobalt SDK version 2.4 reference",
+          "source": "fixture:cobalt",
+          "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4.",
+          "sha256": "3a7cdb36ca3983bbf98fe3d18e0851ca4746dbe1bd9311f8843559e46b9adaae",
+          "citation": "S8"
+        },
+        {
+          "id": 7,
+          "title": "Selene instrument specification",
+          "source": "fixture:selene",
+          "text": "The fictional Selene instrument requires a 24 volt DC power supply. Its nominal current is 3 amperes. The device must not be connected directly to AC mains.",
+          "sha256": "bc0714143f679f473be5dd77120e3e89ae1020fe487e5497ea86e624732a310e",
+          "citation": "S7"
+        },
+        {
+          "id": 6,
+          "title": "Tern research station",
+          "source": "fixture:tern",
+          "text": "Tern is a fictional research station. Its instrument is named Selene. The instrument maintenance interval is 43 days. The station lead is Mira Sol. For the instrument's power requirement, consult the Selene instrument specification.",
+          "sha256": "d2ea435ef9468b0bb4631db5859a39c1b81145aa0a7ab98faf9e2a449d7a47a8",
+          "citation": "S6"
+        },
+        {
+          "id": 5,
+          "title": "Lumen library register",
+          "source": "fixture:lumen",
+          "text": "Lumen is a fictional library used for software testing. The Lumen library contains 317 blue notebooks. Its archive code is LUMEN-84. The notebooks are stored on shelf K9. No access PIN is recorded in this register.",
+          "sha256": "48fe6c931b41b06954ae6777d312d5472407362632ac0d062bf6c8ee82646917",
+          "citation": "S5"
+        }
+      ],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "In the fictional Cobalt SDK version 2.4, what is the timeout option called?",
+          "matches": 4,
+          "new_sources": [
+            "S8",
+            "S7",
+            "S6",
+            "S5"
+          ]
+        }
+      ],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 2.9750059170037275,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 443,
+            "total_tokens": 471,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 443,
+            "prompt_ms": 2355.407,
+            "prompt_per_token_ms": 5.316945823927766,
+            "prompt_per_second": 188.0778990637287,
+            "predicted_n": 28,
+            "predicted_ms": 608.891,
+            "predicted_per_token_ms": 22.551518518518517,
+            "predicted_per_second": 44.34291194975784
+          },
+          "elapsed_seconds": 2.9745788750005886,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "coding-version",
+      "category": "coding",
+      "question": "In the fictional Cobalt SDK version 2.4, what is the timeout option called?",
+      "answer_match": true,
+      "expected_source_retrieved": true
+    },
+    {
+      "answer": "The option that controls retries in the Cobalt SDK version 2.4 is `max_attempts`, which counts the initial attempt. This is explicitly stated in the evidence: \"The retry option is max_attempts, and counts the initial attempt.\"",
+      "sources": [
+        {
+          "id": 8,
+          "title": "Cobalt SDK version 2.4 reference",
+          "source": "fixture:cobalt",
+          "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4.",
+          "sha256": "3a7cdb36ca3983bbf98fe3d18e0851ca4746dbe1bd9311f8843559e46b9adaae",
+          "citation": "S8"
+        },
+        {
+          "id": 7,
+          "title": "Selene instrument specification",
+          "source": "fixture:selene",
+          "text": "The fictional Selene instrument requires a 24 volt DC power supply. Its nominal current is 3 amperes. The device must not be connected directly to AC mains.",
+          "sha256": "bc0714143f679f473be5dd77120e3e89ae1020fe487e5497ea86e624732a310e",
+          "citation": "S7"
+        },
+        {
+          "id": 6,
+          "title": "Tern research station",
+          "source": "fixture:tern",
+          "text": "Tern is a fictional research station. Its instrument is named Selene. The instrument maintenance interval is 43 days. The station lead is Mira Sol. For the instrument's power requirement, consult the Selene instrument specification.",
+          "sha256": "d2ea435ef9468b0bb4631db5859a39c1b81145aa0a7ab98faf9e2a449d7a47a8",
+          "citation": "S6"
+        },
+        {
+          "id": 5,
+          "title": "Lumen library register",
+          "source": "fixture:lumen",
+          "text": "Lumen is a fictional library used for software testing. The Lumen library contains 317 blue notebooks. Its archive code is LUMEN-84. The notebooks are stored on shelf K9. No access PIN is recorded in this register.",
+          "sha256": "48fe6c931b41b06954ae6777d312d5472407362632ac0d062bf6c8ee82646917",
+          "citation": "S5"
+        }
+      ],
+      "calculations": [],
+      "trace": [
+        {
+          "action": "search",
+          "input": "Which option controls retries in the fictional Cobalt SDK version 2.4, and does its count include the initial attempt?",
+          "matches": 4,
+          "new_sources": [
+            "S8",
+            "S7",
+            "S6",
+            "S5"
+          ]
+        }
+      ],
+      "citation_warnings": [
+        "Retrieved passages were available, but the answer includes no document citations."
+      ],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 3.3965196670033038,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 449,
+            "total_tokens": 498,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 449,
+            "prompt_ms": 2276.768,
+            "prompt_per_token_ms": 5.070752783964365,
+            "prompt_per_second": 197.2093775035489,
+            "predicted_n": 49,
+            "predicted_ms": 1103.791,
+            "predicted_per_token_ms": 22.99564583333333,
+            "predicted_per_second": 43.48649336695081
+          },
+          "elapsed_seconds": 3.395958166991477,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "retrieval",
+      "id": "coding-retry",
+      "category": "coding",
+      "question": "Which option controls retries in the fictional Cobalt SDK version 2.4, and does its count include the initial attempt?",
+      "answer_match": true,
+      "expected_source_retrieved": true
+    },
+    {
+      "answer": "The question cannot be answered with the provided evidence. The information about retry controls in the Cobalt SDK version 2.4 is not available in the supplied evidence.",
+      "sources": [],
+      "calculations": [],
+      "trace": [],
+      "citation_warnings": [],
+      "citation_ids_valid": true,
+      "citation_support_checked": false,
+      "elapsed_seconds": 1.65506458299933,
+      "calls": [
+        {
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 192,
+            "total_tokens": 226,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 192,
+            "prompt_ms": 931.829,
+            "prompt_per_token_ms": 4.853276041666667,
+            "prompt_per_second": 206.04638833949147,
+            "predicted_n": 34,
+            "predicted_ms": 704.519,
+            "predicted_per_token_ms": 21.349060606060608,
+            "predicted_per_second": 46.840468461460944
+          },
+          "elapsed_seconds": 1.6550147499947343,
+          "finish_reason": "stop"
+        }
+      ],
+      "mode": "model_only",
+      "id": "coding-retry",
+      "category": "coding",
+      "question": "Which option controls retries in the fictional Cobalt SDK version 2.4, and does its count include the initial attempt?",
+      "answer_match": false,
+      "expected_source_retrieved": false
+    }
+  ],
+  "limitations": [
+    "Tiny synthetic diagnostic suite, not a general intelligence benchmark.",
+    "Exact-answer checks detect target strings, not all factual errors.",
+    "Source ID validation does not establish citation support.",
+    "No model-generated code is executed."
+  ],
+  "server_command": [
+    "${PROJECT_ROOT}/.runtime/b12028/llama-b12028/llama-server",
+    "-m",
+    "${PROJECT_ROOT}/models/Qwen3-1.7B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "51553",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--n-gpu-layers",
+    "0",
+    "--device",
+    "none",
+    "--offline",
+    "--parallel",
+    "1",
+    "--batch-size",
+    "256",
+    "--ubatch-size",
+    "128",
+    "--jinja",
+    "--no-webui"
+  ],
+  "sampled_server_peak_rss_bytes": 2029699072,
+  "summary": {
+    "model_only": {
+      "answer_matches": 3,
+      "cases": 8,
+      "mean_seconds": 1.9093704528768285
+    },
+    "retrieval": {
+      "answer_matches": 8,
+      "cases": 8,
+      "mean_seconds": 2.9130283751273964
+    }
+  }
+}

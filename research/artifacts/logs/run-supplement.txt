@@ -1,0 +1,49 @@
+Already completed: research.practical train teacher --seed 11
+Already completed: research.practical distill --seed 11
+Already completed: research.practical train student --seed 11
+Already completed: research.practical train teacher --seed 22
+Already completed: research.practical distill --seed 22
+Already completed: research.practical train student --seed 22
+Already completed: research.practical train teacher --seed 33
+Already completed: research.practical distill --seed 33
+Already completed: research.practical train student --seed 33
+Already completed: research.scratch smoke
+Already completed: research.scratch train --seed 11
+Already completed: research.scratch train --seed 22
+Already completed: research.scratch train --seed 33
+All final checkpoints trained. Beginning frozen held-out evaluations.
+Already completed: research.practical evaluate 1.7B
+Already completed: research.practical evaluate 1.7B --seed 11
+Already completed: research.practical evaluate 1.7B --seed 22
+Already completed: research.practical evaluate 1.7B --seed 33
+Already completed: research.practical evaluate 0.6B
+Already completed: research.practical evaluate 0.6B --seed 11
+Already completed: research.practical evaluate 0.6B --seed 22
+Already completed: research.practical evaluate 0.6B --seed 33
+Already completed: research.scratch evaluate --seed 11
+Already completed: research.scratch evaluate --seed 22
+Already completed: research.scratch evaluate --seed 33
+Already completed: research.storage_bench --rows 1000
+Already completed: research.storage_bench --rows 10000
+Already completed: research.storage_bench --rows 100000
+Running: research.practical evaluate 1.7B --variant citation_permutation
+Running: research.practical evaluate 1.7B --variant citation_permutation --seed 11
+Running: research.practical evaluate 1.7B --variant citation_permutation --seed 22
+Running: research.practical evaluate 1.7B --variant citation_permutation --seed 33
+Running: research.practical evaluate 0.6B --variant citation_permutation
+Running: research.practical evaluate 0.6B --variant citation_permutation --seed 11
+Running: research.practical evaluate 0.6B --variant citation_permutation --seed 22
+Running: research.practical evaluate 0.6B --variant citation_permutation --seed 33
+Running: research.cpu_validate
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "${PROJECT_ROOT}/research/run_all.py", line 71, in <module>
+    main()
+    ~~~~^^
+  File "${PROJECT_ROOT}/research/run_all.py", line 66, in main
+    run(["research.cpu_validate"], "cpu-validate.log", root / "practical/cpu-student-11.json")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${PROJECT_ROOT}/research/run_all.py", line 28, in run
+    raise RuntimeError(f"Run failed ({result.returncode}); see research/{log}")
+RuntimeError: Run failed (-15); see research/cpu-validate.log

@@ -10,6 +10,8 @@ import numpy as np
 
 from .common import ROOT, digest, wilson, write_json
 from .policy_data import read_cases, rule_controller, score
+from .format_repair import repair_output
+from .exploratory_controls import first_record_control
 
 RUNS = ROOT / "research/runs"
 RESULTS = ROOT / "research/results"
@@ -34,7 +36,8 @@ def describe(matrix):
     return {"mean": float(means.mean()), "seed_accuracies": means.tolist(),
             "seed_sd": float(means.std(ddof=1)) if len(means) > 1 else None,
             "cluster_bootstrap_95": bootstrap(matrix), "unique_cases": matrix.shape[1],
-            "seed_count": matrix.shape[0]}
+            "seed_count": matrix.shape[0],
+            "individual_wilson_95": [wilson(int(row.sum()), len(row)) for row in matrix]}
 
 
 def main():
@@ -58,6 +61,8 @@ def main():
         summary["valid_json"] = float(np.mean([[row["valid_json"] for row in report["records"]] for report in reports]))
         summary["action_accuracy"] = float(np.mean([[row["action_correct"] for row in report["records"]] for report in reports]))
         summary["exact_given_valid_json"] = summary["mean"] / summary["valid_json"] if summary["valid_json"] else None
+        repaired = np.array([[score(repair_output(row["output"]), case["target"])["correct"] for row, case in zip(report["records"], cases)] for report in reports], dtype=float)
+        summary["exploratory_format_repair"] = describe(repaired)
         summary["mlx_peak_allocated_bytes"] = [report["mlx_peak_allocated_bytes"] for report in reports]
         summary["amortized_batch_seconds_per_case"] = [sum(row["batch_seconds"] / row["batch_size"] for row in report["records"]) / len(cases) for report in reports]
         summary["partitions"] = {partition: describe(matrix[:, [i for i, case in enumerate(cases) if case["partition"] == partition]])
@@ -95,7 +100,7 @@ def main():
             for row, case in zip(report["records"], diagnostic_cases):
                 assert score(row["output"], case["target"])["correct"] == row["correct"]
                 try:
-                    output = json.loads(row["output"])
+                    output = json.loads(repair_output(row["output"]))
                     observed = re.sub(r"\s*\[S\d+\]\s*", "", output["input"]).strip()
                     expected = re.sub(r"\s*\[S\d+\]\s*", "", case["target"]["input"]).strip()
                     values_correct.append(output["action"] == "answer" and observed == expected)
@@ -103,10 +108,13 @@ def main():
                     values_correct.append(False)
         diagnostic[group] = {**describe(matrix), "value_correct_ignoring_citation": float(np.mean(values_correct)),
                              "primary_same_cases_mean": float(matrices[group][:, source_columns].mean()),
+                             "primary_same_cases_95": bootstrap(matrices[group][:, source_columns]),
                              "paired_change_from_primary_95": bootstrap(matrix - matrices[group][:, source_columns])}
     diagnostic["deterministic_state_rules"] = {"correct": sum(score(json.dumps(rule_controller(case["state"])), case["target"])["correct"] for case in diagnostic_cases), "count": len(diagnostic_cases)}
 
     scratch_reports = [json.loads((RUNS / f"scratch/seed-{seed}/evaluation.json").read_text()) for seed in [11, 22, 33]]
+    first_record = first_record_control(scratch_reports[0]["test_worlds_sha256"])
+    write_json(RESULTS / "exploratory-first-record.json", first_record)
     scratch = {}
     for mode in scratch_reports[0]["conditions"]:
         matrix = np.array([[p == y for p, y in zip(report["conditions"][mode]["predictions"], report["conditions"][mode]["labels"])] for report in scratch_reports], dtype=float)
@@ -117,6 +125,7 @@ def main():
     cpu = json.loads((RUNS / "practical/cpu-student-11.json").read_text())
     summary = {"practical": practical, "paired_differences": differences, "citation_diagnostic": diagnostic,
                "cpu_check": {key: value for key, value in cpu.items() if key != "records"}, "scratch": scratch,
+               "exploratory_first_record": {key: value for key, value in first_record.items() if key not in {"predictions", "labels"}},
                "storage": {size: {k: value for k, value in report.items() if k != "records"} for size, report in storage.items()},
                "uncertainty": "Case-and-seed paired bootstrap, 10000 replicates, fixed seed 77121; conditional on this synthetic generator and device."}
     write_json(RESULTS / "summary.json", summary)

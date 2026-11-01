@@ -1,0 +1,37 @@
+{
+  "unix_time": 1793524566.2260852,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+  "rows": 100000,
+  "database_bytes": 24432640,
+  "build_seconds": 0.3806899579940364,
+  "process_peak_rss_bytes": 36569088,
+  "cache": "Warm process/filesystem cache; not a cold SSD benchmark.",
+  "summary": {
+    "flat": {
+      "count": 200,
+      "correct": 200,
+      "p50_ms": 1.7816665,
+      "p95_ms": 1.831834
+    },
+    "subject_filtered": {
+      "count": 200,
+      "correct": 200,
+      "p50_ms": 1.7819794999999998,
+      "p95_ms": 1.833167
+    },
+    "misrouted": {
+      "count": 200,
+      "correct": 0,
+      "p50_ms": 0.04,
+      "p95_ms": 0.057917
+    },
+    "misrouted_fallback": {
+      "count": 200,
+      "correct": 200,
+      "p50_ms": 1.809771,
+      "p95_ms": 1.881209
+    }
+  }
+}

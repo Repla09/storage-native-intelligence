@@ -1,0 +1,269 @@
+{
+  "created_at": "2026-11-01T06:57:18.847734+00:00",
+  "system": {
+    "os": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "physical_ram_bytes": 8589934592,
+    "cpu": "Apple M2"
+  },
+  "model": {
+    "path": "${PROJECT_ROOT}/models/Qwen3-1.7B-Q4_K_M.gguf",
+    "bytes": 1107409472,
+    "sha256": "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897"
+  },
+  "runtime_release": "b12028",
+  "backend": "CPU only",
+  "threads": 4,
+  "context_tokens": 4096,
+  "limitations": [
+    "Single device; macOS CPU results do not establish Linux performance.",
+    "Process RSS is sampled at roughly 250 ms, not an exact peak or total system RAM.",
+    "Startup measures process-to-health latency; OS file caches are not flushed.",
+    "No energy measurements; prompts are small diagnostic examples."
+  ],
+  "llama_bench_command": [
+    "${PROJECT_ROOT}/.runtime/b12028/llama-b12028/llama-bench",
+    "-m",
+    "${PROJECT_ROOT}/models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-t",
+    "4",
+    "-ngl",
+    "0",
+    "-dev",
+    "none",
+    "-p",
+    "128",
+    "-n",
+    "32",
+    "-r",
+    "3",
+    "-o",
+    "json"
+  ],
+  "llama_bench": [
+    {
+      "build_commit": "79bce0c88",
+      "build_number": 12028,
+      "cpu_info": "Accelerate, Apple M2",
+      "gpu_info": "Apple M2",
+      "backends": "MTL,BLAS",
+      "model_filename": "${PROJECT_ROOT}/models/Qwen3-1.7B-Q4_K_M.gguf",
+      "model_type": "qwen3 1.7B Q4_K - Medium",
+      "model_size": 1101457408,
+      "model_n_params": 1720574976,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 4,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 0,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": -1,
+      "devices": "none",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 128,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-11-01T06:57:21Z",
+      "avg_ns": 884184402,
+      "stddev_ns": 76957326,
+      "avg_ts": 145.466111,
+      "stddev_ts": 12.062904,
+      "samples_ns": [
+        843688875,
+        835930250,
+        972934083
+      ],
+      "samples_ts": [
+        151.715,
+        153.123,
+        131.561
+      ]
+    },
+    {
+      "build_commit": "79bce0c88",
+      "build_number": 12028,
+      "cpu_info": "Accelerate, Apple M2",
+      "gpu_info": "Apple M2",
+      "backends": "MTL,BLAS",
+      "model_filename": "${PROJECT_ROOT}/models/Qwen3-1.7B-Q4_K_M.gguf",
+      "model_type": "qwen3 1.7B Q4_K - Medium",
+      "model_size": 1101457408,
+      "model_n_params": 1720574976,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 4,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 0,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": -1,
+      "devices": "none",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 32,
+      "n_depth": 0,
+      "test_time": "2026-11-01T06:57:25Z",
+      "avg_ns": 675998639,
+      "stddev_ns": 18006957,
+      "avg_ts": 47.360094,
+      "stddev_ts": 1.279472,
+      "samples_ns": [
+        683676417,
+        655425375,
+        688894125
+      ],
+      "samples_ts": [
+        46.8058,
+        48.8233,
+        46.4513
+      ]
+    }
+  ],
+  "server_command": [
+    "${PROJECT_ROOT}/.runtime/b12028/llama-b12028/llama-server",
+    "-m",
+    "${PROJECT_ROOT}/models/Qwen3-1.7B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "51366",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--n-gpu-layers",
+    "0",
+    "--device",
+    "none",
+    "--offline",
+    "--parallel",
+    "1",
+    "--batch-size",
+    "256",
+    "--ubatch-size",
+    "128",
+    "--jinja",
+    "--no-webui"
+  ],
+  "startup_seconds": 2.9166411249898374,
+  "tasks": [
+    {
+      "category": "general",
+      "prompt": "Explain why the sky appears blue in two sentences.",
+      "text": "The sky appears blue because sunlight is scattered by the atmosphere, with shorter blue wavelengths being scattered more than other colors. This scattering makes the sky appear blue to our eyes.",
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 23,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 23,
+        "prompt_ms": 273.872,
+        "prompt_per_token_ms": 11.907478260869565,
+        "prompt_per_second": 83.9808377636268,
+        "predicted_n": 35,
+        "predicted_ms": 737.595,
+        "predicted_per_token_ms": 21.693970588235295,
+        "predicted_per_second": 46.09575715670524
+      },
+      "elapsed_seconds": 1.0207702499901643,
+      "finish_reason": "stop",
+      "reasoning": ""
+    },
+    {
+      "category": "math",
+      "prompt": "Solve 3*x + 7 = 22. Give the value of x and one verification.",
+      "text": "We are given the equation:\n\n$$\n3x + 7 = 22\n$$\n\n### Step 1: Subtract 7 from both sides\n\n$$\n3x = 22 - 7\n$$\n$$\n3x = 15\n$$\n\n### Step 2: Divide both sides by 3\n\n$$\nx = \\frac{15}{3}\n$$\n$$\nx = 5\n$$\n\n### ✅ Final Answer:\n$$\nx = 5\n$$\n\n### ✅ Verification:\n\nSubstitute $ x = 5 $ back into the original equation:\n\n$$\n3(5) + 7 = 15 + 7 = 22\n$$\n\nThis is true.\n\n---\n\n### ✅ Final Answer:",
+      "usage": {
+        "completion_tokens": 160,
+        "prompt_tokens": 34,
+        "total_tokens": 194,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 34,
+        "prompt_ms": 173.932,
+        "prompt_per_token_ms": 5.115647058823529,
+        "prompt_per_second": 195.47869282248234,
+        "predicted_n": 160,
+        "predicted_ms": 3425.999,
+        "predicted_per_token_ms": 21.54716352201258,
+        "predicted_per_second": 46.40982090187417
+      },
+      "elapsed_seconds": 3.604878457990708,
+      "finish_reason": "length",
+      "reasoning": ""
+    },
+    {
+      "category": "coding",
+      "prompt": "Write a Python function that returns the first duplicate in a list, or None. Keep it short.",
+      "text": "Sure! Here's a short Python function that returns the first duplicate in a list, or `None` if there are no duplicates:\n\n```python\ndef first_duplicate(lst):\n    seen = set()\n    for item in lst:\n        if item in seen:\n            return item\n        seen.add(item)\n    return None\n```\n\n### Example usage:\n```python\nprint(first_duplicate([1, 2, 3, 2, 4, 5, 5]))  # Output: 2\nprint(first_duplicate([1, 2, 3, 4, 5]))        # Output: None\n```\n\nLet me know if you want it to return the index or handle edge cases differently!",
+      "usage": {
+        "completion_tokens": 149,
+        "prompt_tokens": 32,
+        "total_tokens": 181,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 32,
+        "prompt_ms": 174.806,
+        "prompt_per_token_ms": 5.4626875,
+        "prompt_per_second": 183.06007802935824,
+        "predicted_n": 149,
+        "predicted_ms": 3138.692,
+        "predicted_per_token_ms": 21.20737837837838,
+        "predicted_per_second": 47.153400206200544
+      },
+      "elapsed_seconds": 3.321450667004683,
+      "finish_reason": "stop",
+      "reasoning": ""
+    }
+  ],
+  "sampled_server_peak_rss_bytes": 2286125056,
+  "rss_samples": 41,
+  "status": "complete"
+}

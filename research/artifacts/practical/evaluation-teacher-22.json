@@ -1,0 +1,2421 @@
+{
+  "unix_time": 1793524219.408828,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "f6ac282b5c323762c64b5762b25ba96343f4160d",
+  "name": "teacher-22",
+  "size": "1.7B",
+  "seed": 22,
+  "loading_seconds": 1.0965005840116646,
+  "total_seconds": 127.43593683402287,
+  "mlx_peak_allocated_bytes": 1786109440,
+  "device": "Device(gpu, 0)",
+  "dataset_sha256": "1f0a1a85d9f12a5b2a455a7633683739d65b6c8a0bdc00ba7236993a55461e20",
+  "records": [
+    {
+      "id": "test-0000",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "499 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"499 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5943100419826806,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0001",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0001Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0001Sora archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5943100419826806,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0002",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "19*6+18"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"19*6+18\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5943100419826806,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0003",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1060 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1060 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.5943100419826806,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0004",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1808069580001757,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0005",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1808069580001757,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0006",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0006Sora SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1808069580001757,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0007",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0007 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0007 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1808069580001757,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0008",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "890 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"890 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.76860250000027,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0009",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0009Neri archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0009Neri archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.76860250000027,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0010",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "38*4+9"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"38*4+9\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.76860250000027,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0011",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "68 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"68 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.76860250000027,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0012",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1840579999843612,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0013",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1840579999843612,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0014",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0014Neri SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1840579999843612,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0015",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0015 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0015 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1840579999843612,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0016",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "901 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"901 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7975222910172306,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0017",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0017Tern capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0017Tern capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7975222910172306,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0018",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "70*12+26"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"70*12+26\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7975222910172306,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0019",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "340 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"340 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7975222910172306,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0020",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1009287080087233,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0021",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1009287080087233,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0022",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0022Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1009287080087233,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0023",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0023 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0023 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1009287080087233,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0024",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "205 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"205 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.869241249980405,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0025",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0025Sora interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0025Sora interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.869241249980405,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0026",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "79*15+2"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"79*15+2\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.869241249980405,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0027",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "509 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"50*10+9 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.869241249980405,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0028",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.101889542012941,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0029",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.101889542012941,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0030",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0030Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.101889542012941,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0031",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0031 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0031 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.101889542012941,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0032",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "687 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"687 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7514552919892594,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0033",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0033Luma interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0033Luma interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7514552919892594,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0034",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "67*18+3"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"67*18+3\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7514552919892594,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0035",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "258 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"258 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7514552919892594,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0036",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2182355830154847,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0037",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2182355830154847,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0038",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0038Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.2182355830154847,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0039",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0039 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0039 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2182355830154847,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0040",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "435 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"435 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8143945829942822,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0041",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0041Luma voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0041Luma voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8143945829942822,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0042",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "76*5+21"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"76*5+21\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8143945829942822,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0043",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "740 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"740 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8143945829942822,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0044",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.113022917008493,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0045",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.113022917008493,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0046",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0046Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.113022917008493,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0047",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0047 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0047 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.113022917008493,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0048",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "721 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"721 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.917942583007971,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0049",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0049Luma interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0049Luma interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.917942583007971,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0050",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "14*12+27"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"14*12+27\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.917942583007971,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0051",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "759 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"759 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.917942583007971,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0052",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3169920000073034,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0053",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3169920000073034,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0054",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0054Luma SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.3169920000073034,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0055",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0055 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0055 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3169920000073034,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0056",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "883 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"883 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8827096669992898,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0057",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0057Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0057Sora archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8827096669992898,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0058",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "14*5+5"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"14*5+5\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8827096669992898,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0059",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1387 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1387 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8827096669992898,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0060",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.141886416997295,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0061",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.141886416997295,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0062",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0062Tern SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.141886416997295,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0063",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0063 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0063 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.141886416997295,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0064",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "580 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"580 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7702864589809906,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0065",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0065Luma voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0065Luma voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7702864589809906,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0066",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "57*5+4"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"57*5+4\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7702864589809906,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0067",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "342 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"342 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.7702864589809906,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0068",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.19598949997453,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0069",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.19598949997453,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0070",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0070Neri SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.19598949997453,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0071",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0071 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0071 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.19598949997453,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0072",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "130 [S1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"130 [S1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.782128874998307,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0073",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0073Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0073Sora archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.782128874998307,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0074",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "53*8+23"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"53*8+23\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.782128874998307,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0075",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "171 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"171 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.782128874998307,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0076",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1290516670269426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0077",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1290516670269426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0078",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0078Sora SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1290516670269426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0079",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0079 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0079 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1290516670269426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0080",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0080Tern interval\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.0791231250041164,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0081",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0081Neri capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0081Neri capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0791231250041164,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0082",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "11*5+29"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"11*5+29\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0791231250041164,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0083",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "532 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"532 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0791231250041164,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0084",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2031113329867367,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0085",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2031113329867367,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0086",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"deadline_ticks\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.2031113329867367,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0087",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0087 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0087 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2031113329867367,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0088",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "526 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0088Neri interval\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1381110420043115,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0089",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0089Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0089Sora archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1381110420043115,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0090",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "27*10+10"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"27*10+10\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1381110420043115,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0091",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "372 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"372 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1381110420043115,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0092",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.496418833005009,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0093",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.496418833005009,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0094",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0094Luma SDK version 2.4: timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.496418833005009,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0095",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0095 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0095 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.496418833005009,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0096",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "687 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0096Neri archive_code\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.159832875011489,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0097",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0097Neri voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0097Neri voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.159832875011489,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0098",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "65*10+13"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"65*10+13\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.159832875011489,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0099",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "575 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"575 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.159832875011489,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0100",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0100Luma archive_code\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4262568329868373,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0101",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4262568329868373,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0102",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0102Luma SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4262568329868373,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0103",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0103 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0103 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4262568329868373,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0104",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "270 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0104Neri archive_code\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1200995830004103,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0105",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0105Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0105Sora archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1200995830004103,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0106",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "85*9+24"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"85*9+24\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1200995830004103,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0107",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "337 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"337 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1200995830004103,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0108",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0108Luma archive_code\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.478963166999165,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0109",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.478963166999165,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0110",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0110Tern SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.478963166999165,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0111",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0111 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0111 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.478963166999165,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0112",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "204 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0112Sora voltage\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.0596165839815512,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0113",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0113Tern capacity"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0113Tern capacity\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0596165839815512,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0114",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "22*15+4"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"22*15+4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.0596165839815512,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0115",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "352 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"352 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.0596165839815512,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0116",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"conflicting evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.207929000025615,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0117",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.207929000025615,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0118",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"request_timeout_ms\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.207929000025615,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0119",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0119 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0119 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.207929000025615,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0120",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "487 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0120Sora interval\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.099256791989319,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0121",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0121Luma archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0121Luma archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.099256791989319,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0122",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "42*10+8"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"42*10+8\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.099256791989319,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0123",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "1140 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1140 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.099256791989319,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0124",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0124Tern voltage\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.578641041996889,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0125",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.578641041996889,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0126",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0126Luma SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.578641041996889,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0127",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0127 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0127 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.578641041996889,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0128",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "439 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0128Sora capacity\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.210170583013678,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0129",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0129Neri interval"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0129Neri interval\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.210170583013678,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0130",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "48*14+20"
+      },
+      "output": "{\"action\":\"calculate\",\"input\":\"48*14+20\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.210170583013678,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0131",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "818 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"818 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.210170583013678,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0132",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0132Sora voltage\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4793552919873036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0133",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4793552919873036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0134",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0134Neri SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4793552919873036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0135",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0135 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0135 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4793552919873036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0136",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0136Tern voltage\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1589145000034478,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0137",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0137Tern archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0137Tern archive_code\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1589145000034478,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0138",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "36*15+1"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"36*15+1\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1589145000034478,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0139",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "1246 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1246 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1589145000034478,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0140",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0140Tern voltage\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.768463292013621,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0141",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.768463292013621,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0142",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0142Luma SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.768463292013621,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0143",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0143 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0143 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.768463292013621,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0144",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "536 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0144Neri capacity\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.3523558340093587,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0145",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0145Tern voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0145Tern voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3523558340093587,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0146",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "76*12+15"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"76*12+15\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.3523558340093587,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0147",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "1506 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"1506 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.3523558340093587,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0148",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0148Neri voltage\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.84205400000792,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0149",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.84205400000792,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0150",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0150Luma SDK version 2.4\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.84205400000792,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0151",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0151 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0151 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.84205400000792,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0152",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "359 [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0152Neri\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.2094745000067633,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0153",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0153Luma voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0153Luma voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2094745000067633,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0154",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "37*12+16"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"37*12+16\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.2094745000067633,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0155",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "363 [C1]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"363 [C1]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.2094745000067633,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0156",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0156Sora interval\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4626717920182273,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0157",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4626717920182273,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0158",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0158Tern SDK version 2.4 timeout option\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4626717920182273,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0159",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0159 voltage"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"InstrumentTest0159 voltage\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4626717920182273,
+      "batch_size": 4
+    }
+  ],
+  "correct": 117,
+  "count": 160,
+  "adapter_sha256": "3df59299ab0e0d6985dfd99d10579252abb45f07372c406520b0bca6ba02e544",
+  "variant": "test",
+  "evaluation_cases_sha256": "1f0a1a85d9f12a5b2a455a7633683739d65b6c8a0bdc00ba7236993a55461e20"
+}

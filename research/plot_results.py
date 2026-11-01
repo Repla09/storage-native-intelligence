@@ -13,7 +13,8 @@ from .common import ROOT
 
 def bars(ax, labels, summaries, colors):
     values = np.array([summary["mean"] for summary in summaries])
-    intervals = np.array([summary["cluster_bootstrap_95"] for summary in summaries])
+    intervals = np.array([summary["individual_wilson_95"][0] if summary["seed_count"] == 1
+                          else summary["cluster_bootstrap_95"] for summary in summaries])
     errors = np.maximum(0, np.stack([values - intervals[:, 0], intervals[:, 1] - values]))
     ax.bar(np.arange(len(labels)), values * 100, color=colors, width=.65,
            yerr=errors * 100, capsize=4, error_kw={"linewidth": 1.2})
@@ -41,10 +42,33 @@ def main():
         ax.set_title(title, fontsize=11)
         ax.axhline(100, color="#777", linestyle=":", linewidth=1)
     fig.suptitle("Method I · structured research actions", fontsize=14)
-    fig.text(.5, .01, "Adapted models: 3 training seeds. Error bars: 95% case-and-seed bootstrap intervals. Synthetic task; rule baseline = 100%.", ha="center", fontsize=8)
+    fig.text(.5, .01, "95% intervals: Wilson for single-run bases; case/seed bootstrap for adapted models (3 seeds). Synthetic task; rules = 100%.", ha="center", fontsize=8)
     fig.tight_layout(rect=(0, .05, 1, .94))
     for extension in ["png", "svg"]:
         fig.savefig(root / f"policy_accuracy.{extension}", dpi=220)
+    plt.close(fig)
+
+    fig, ax = plt.subplots(figsize=(8, 4.6))
+    x = np.arange(4)
+    original = np.array([data["citation_diagnostic"][group]["primary_same_cases_mean"] for group in groups])
+    changed = np.array([data["citation_diagnostic"][group]["mean"] for group in groups])
+    ax.bar(x - .18, original * 100, width=.35, label="Original source IDs", color="#719baa")
+    ax.bar(x + .18, changed * 100, width=.35, label="Randomized source IDs", color="#aa6d3b")
+    for shift, values, field in [(-.18, original, "primary_same_cases_95"), (.18, changed, "cluster_bootstrap_95")]:
+        intervals = np.array([data["citation_diagnostic"][group][field] for group in groups])
+        ax.errorbar(x + shift, values * 100, yerr=np.maximum(0, np.stack([values - intervals[:, 0], intervals[:, 1] - values])) * 100,
+                    fmt="none", capsize=3, color="#333", linewidth=1)
+    ax.set_xticks(x, labels)
+    ax.set_ylim(0, 110)
+    ax.set_ylabel("Exact value + citation accuracy (%)")
+    ax.legend(frameon=False, fontsize=9)
+    ax.grid(axis="y", alpha=.2)
+    ax.set_axisbelow(True)
+    ax.set_title("Citation robustness · same facts, changed source identifiers", fontsize=13)
+    fig.text(.5, .01, "40 transformations of existing supported/coding cases. No retraining. Rules read IDs from the state and solve both versions.", ha="center", fontsize=8)
+    fig.tight_layout(rect=(0, .05, 1, 1))
+    for extension in ["png", "svg"]:
+        fig.savefig(root / f"citation_robustness.{extension}", dpi=220)
     plt.close(fig)
 
     modes = ["indexed", "full", "counterfactual", "random", "none", "deterministic_lookup"]
@@ -52,7 +76,10 @@ def main():
     fig, ax = plt.subplots(figsize=(8.7, 4.5))
     bars(ax, labels, [data["scratch"][mode] for mode in modes], ["#27728d", "#719baa", "#637e36", "#bc9d83", "#b5b5b5", "#3c3c3c"])
     ax.axhline(100 / 64, color="#a14545", linestyle="--", linewidth=1, label="Uniform chance (1/64)")
-    ax.legend(frameon=False, loc="upper right", fontsize=8)
+    control = data["exploratory_first_record"]
+    ax.axhline(control["correct"] / control["count"] * 100, color="#656565", linestyle=":", linewidth=1,
+               label="Query-blind first record (exploratory)")
+    ax.legend(frameon=False, loc="upper left", bbox_to_anchor=(.57, .92), fontsize=8)
     ax.set_title("Method II · randomly initialized symbolic memory reader", fontsize=13)
     fig.text(.5, .01, "1,024 fresh random worlds, 3 seeds. Exact lookup needs no neural model. This is not a general language-model benchmark.", ha="center", fontsize=8)
     fig.tight_layout(rect=(0, .05, 1, 1))

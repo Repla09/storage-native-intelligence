@@ -1,0 +1,5 @@
+0.6B student-22: 4/160
+0.6B student-22: 44/160
+0.6B student-22: 84/160
+0.6B student-22: 124/160
+student-22: 82/160

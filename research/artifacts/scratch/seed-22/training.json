@@ -1,0 +1,81 @@
+{
+  "unix_time": 1793523767.90961,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "027f186d0978662a7a53a34601d69153464f11be",
+  "seed": 22,
+  "steps": 1200,
+  "parameters": 251680,
+  "training": [
+    {
+      "step": 1,
+      "loss": 4.42495059967041,
+      "seconds": 0.024415208987193182
+    },
+    {
+      "step": 100,
+      "loss": 1.8037856817245483,
+      "seconds": 1.2452696669788565
+    },
+    {
+      "step": 200,
+      "loss": 2.239311933517456,
+      "seconds": 2.459758583980147
+    },
+    {
+      "step": 300,
+      "loss": 2.0775063037872314,
+      "seconds": 3.8210680419870187
+    },
+    {
+      "step": 400,
+      "loss": 1.928277850151062,
+      "seconds": 5.124816249997821
+    },
+    {
+      "step": 500,
+      "loss": 1.7511496543884277,
+      "seconds": 6.511195083992789
+    },
+    {
+      "step": 600,
+      "loss": 1.518537163734436,
+      "seconds": 7.621446499979356
+    },
+    {
+      "step": 700,
+      "loss": 1.8722658157348633,
+      "seconds": 8.746436041983543
+    },
+    {
+      "step": 800,
+      "loss": 1.835654854774475,
+      "seconds": 10.071528333995957
+    },
+    {
+      "step": 900,
+      "loss": 2.079918622970581,
+      "seconds": 11.43475225000293
+    },
+    {
+      "step": 1000,
+      "loss": 1.7313073873519897,
+      "seconds": 12.568387499981327
+    },
+    {
+      "step": 1100,
+      "loss": 1.4993336200714111,
+      "seconds": 13.97500108400709
+    },
+    {
+      "step": 1200,
+      "loss": 1.5355710983276367,
+      "seconds": 15.3031195839867
+    }
+  ],
+  "type": "symbolic Transformer classifier, random initialization",
+  "seconds": 15.304788416979136,
+  "mlx_peak_allocated_bytes": 82514804,
+  "checkpoint_sha256": "5524792e564ce653286efd906edb0e260ef4ce5b0de20e879f117f2bb8de5416",
+  "status": "complete"
+}

@@ -69,4 +69,4 @@ would not satisfy that gate.
 
 Related architectures and learning approaches are listed in
 [RELATED_WORK.md](RELATED_WORK.md), especially RETRO, Atlas, kNN-LM, Toolformer
-and Agent Distillation.
+Agent Distillation, Memorizing Transformers and Engram.

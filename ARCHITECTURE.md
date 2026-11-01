@@ -3,7 +3,9 @@
 Prepared 2026-10-31 from the project notes and the proposed cloud/offline extension.
 Updated 2026-11-01: a CPU-only local prototype, document retrieval, bounded
 research tools and an initial benchmark/evaluation are implemented. See README.md
-and reports/ for measured results and current limitations. No model has been trained.
+and reports/ for initial measurements. Separate adaptation/distillation and
+from-scratch symbolic-reader experiments were subsequently completed; see
+research/PAPER.md for measured results, failed hypotheses and limitations.
 
 ## Objective and limits
 

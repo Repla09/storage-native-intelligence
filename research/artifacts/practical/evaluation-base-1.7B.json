@@ -1,0 +1,2417 @@
+{
+  "unix_time": 1793523963.2422972,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "c119ba0dab3c4e9debaf27b3ec09e420fb7e5926",
+  "name": "base-1.7B",
+  "size": "1.7B",
+  "seed": null,
+  "loading_seconds": 1.114936416997807,
+  "total_seconds": 163.1465733750083,
+  "mlx_peak_allocated_bytes": 1643306464,
+  "dataset_sha256": "1f0a1a85d9f12a5b2a455a7633683739d65b6c8a0bdc00ba7236993a55461e20",
+  "records": [
+    {
+      "id": "test-0000",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "499 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0000Luma's voltage[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.768118207983207,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0001",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0001Sora archive_code"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"Test0001Sora\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.768118207983207,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0002",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "19*6+18"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"19*6+18\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.768118207983207,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0003",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1060 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"1060[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.768118207983207,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0004",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0004Tern: archive_code [S1] 443[S2] 471\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1268385000003036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0005",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1268385000003036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0006",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms[1]timeout_budget_ms[2]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.1268385000003036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0007",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0007 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0007 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1268385000003036,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0008",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "890 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0008Luma's voltage[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.447654165996937,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0009",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0009Neri archive_code"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.447654165996937,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0010",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "38*4+9"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"38*4+9\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.447654165996937,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0011",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "68 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"68[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.447654165996937,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0012",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0012Sora's archive_code[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.9233237910084426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0013",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9233237910084426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0014",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms[1]\"]\n}",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.9233237910084426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0015",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0015 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0015 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.9233237910084426,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0016",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "901 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0016Neri's voltage[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.4895162920001894,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0017",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0017Tern capacity"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.4895162920001894,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0018",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "70*12+26"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"70*12+26\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.4895162920001894,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0019",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "340 [C1]"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"78*4+28\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.4895162920001894,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0020",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0020Neri's interval[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.189089083985891,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0021",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.189089083985891,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0022",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = timeout_budget_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.189089083985891,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0023",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0023 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0023 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.189089083985891,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0024",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "205 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0024Sora's capacity[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.501155874982942,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0025",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0025Sora interval"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.501155874982942,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0026",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "79*15+2"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"79*15+2\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.501155874982942,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0027",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "509 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"50*10+9[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.501155874982942,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0028",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0028Neri's interval[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.9049072090128902,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0029",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.9049072090128902,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0030",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = request_timeout_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.9049072090128902,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0031",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0031 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0031 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.9049072090128902,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0032",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "687 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0032Neri's archive_code[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.489805332996184,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0033",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0033Luma interval"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.489805332996184,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0034",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "67*18+3"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"67*18+3\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.489805332996184,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0035",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "258 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"258[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.489805332996184,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0036",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0036Sora's interval[1][2]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.8610885420057457,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0037",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8610885420057457,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0038",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = wait_limit_ms[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.8610885420057457,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0039",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0039 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0039 specification.\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.8610885420057457,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0040",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "435 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0040Luma's interval[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.4777938750048634,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0041",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0041Luma voltage"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.4777938750048634,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0042",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "76*5+21"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"76*5+21\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.4777938750048634,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0043",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "740 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"740[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.4777938750048634,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0044",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0044Luma's interval [S1][S2]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.89702908298932,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0045",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.89702908298932,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0046",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms[1]\"]\n}",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.89702908298932,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0047",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0047 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0047 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.89702908298932,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0048",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "721 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0048Neri's voltage[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.472716707998188,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0049",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0049Luma interval"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.472716707998188,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0050",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "14*12+27"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"14*12+27\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.472716707998188,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0051",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "759 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"759[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.472716707998188,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0052",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0052Sora's capacity[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.825377584027592,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0053",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.825377584027592,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0054",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms[1]\"]\n}",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.825377584027592,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0055",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0055 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0055 specification.\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.825377584027592,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0056",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "883 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0056Sora's voltage[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.4548187500040513,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0057",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0057Sora archive_code"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.4548187500040513,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0058",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "14*5+5"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"14*5+5\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.4548187500040513,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0059",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "1387 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"1387[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.4548187500040513,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0060",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0060Luma's capacity[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.8674812910030596,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0061",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.8674812910030596,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0062",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = request_timeout_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.8674812910030596,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0063",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0063 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0063 specification.\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.8674812910030596,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0064",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "580 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0064Sora's voltage[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.4509232499985956,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0065",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0065Luma voltage"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.4509232499985956,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0066",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "57*5+4"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"57*5+4\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.4509232499985956,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0067",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "342 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"342[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.4509232499985956,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0068",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"322[S1][514[S2]]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.854932583984919,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0069",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.854932583984919,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0070",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms[1]\"]\n}",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.854932583984919,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0071",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0071 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0071 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.854932583984919,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0072",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "130 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0072Neri's interval [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.457034791004844,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0073",
+      "category": "missing",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "Test0073Sora archive_code"
+      },
+      "output": "{\"action\":\"abstain\",\"input\":\"insufficient evidence\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.457034791004844,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0074",
+      "category": "arithmetic",
+      "partition": "iid",
+      "target": {
+        "action": "calculate",
+        "input": "53*8+23"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"53*8+23\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.457034791004844,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0075",
+      "category": "calculated",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "171 [C1]"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"50*3+21\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.457034791004844,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0076",
+      "category": "conflict",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0076Tern: interval = 612[S1][Test0076Tern: interval = 612.]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1203421670070384,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0077",
+      "category": "exhausted",
+      "partition": "iid",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.1203421670070384,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0078",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = wait_limit_ms[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.1203421670070384,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0079",
+      "category": "follow_reference",
+      "partition": "iid",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0079 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0079 specification.\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1203421670070384,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0080",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"interval = 661[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.824563540983945,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0081",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0081Neri capacity"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0081Neri's capacity[ S9 ]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 2.824563540983945,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0082",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "11*5+29"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"11*5+29\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 2.824563540983945,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0083",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "532 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"532[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 2.824563540983945,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0084",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"231[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1211355839914177,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0085",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"conflicting evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.1211355839914177,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0086",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0086Tern SDK version 2.4[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.1211355839914177,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0087",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0087 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0087 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.1211355839914177,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0088",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "526 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"interval = 526[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.034387957974104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0089",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0089Sora archive_code"
+      },
+      "output": "{\n  \"action\": \"search\",\n  \"input\": \"Test0089Sora's archive_code\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.034387957974104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0090",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "27*10+10"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"27*10+10\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.034387957974104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0091",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "372 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"372[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.034387957974104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0092",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"542[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.610357332974672,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0093",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.610357332974672,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0094",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = deadline_ticks [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.610357332974672,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0095",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0095 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0095 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.610357332974672,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0096",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "687 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0096Neri: archive_code = 687.[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 21.30815495798015,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0097",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0097Neri voltage"
+      },
+      "output": "{\n  \"action\": \"search\",\n  \"input\": \"Test0097Neri's voltage\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 21.30815495798015,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0098",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "65*10+13"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"65*10+13\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 21.30815495798015,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0099",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "575 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"575[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 21.30815495798015,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0100",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"archive_code for Test0100Luma [S1] is 867\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 11.264956082974095,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0101",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 11.264956082974095,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0102",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = wait_limit_ms[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 11.264956082974095,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0103",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0103 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0103 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 11.264956082974095,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0104",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "270 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0104Neri: archive_code = 270[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 6.010765999992145,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0105",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0105Sora archive_code"
+      },
+      "output": "{\n  \"action\": \"search\",\n  \"input\": \"Test0105Sora's archive_code\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 6.010765999992145,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0106",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "85*9+24"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"85*9+24\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 6.010765999992145,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0107",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "337 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"337[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 6.010765999992145,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0108",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0108Luma: archive_code = 244[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 5.4757081659918185,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0109",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 5.4757081659918185,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0110",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0110Tern SDK version 2.4 [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 5.4757081659918185,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0111",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0111 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0111 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 5.4757081659918185,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0112",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "204 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0112Sora[voltage] = 204[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.545994583022548,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0113",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0113Tern capacity"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0113Tern's capacity[ S9 ]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.545994583022548,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0114",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "22*15+4"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"22*15+4\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.545994583022548,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0115",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "352 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"352[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.545994583022548,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0116",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0116Luma: interval = 426[S1][Test0116Luma: interval = 469[S2]]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 6.12654162500985,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0117",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"conflicting evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 6.12654162500985,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0118",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = request_timeout_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 6.12654162500985,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0119",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0119 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0119 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 6.12654162500985,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0120",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "487 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"interval = 487[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.644959375000326,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0121",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0121Luma archive_code"
+      },
+      "output": "{\n  \"action\": \"search\",\n  \"input\": \"Test0121Luma's archive_code\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.644959375000326,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0122",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "42*10+8"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"42*10+8\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.644959375000326,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0123",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "1140 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"1140[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.644959375000326,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0124",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0124Tern: voltage = 527[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.383417500008363,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0125",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.383417500008363,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0126",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = request_timeout_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.383417500008363,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0127",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0127 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0127 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.383417500008363,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0128",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "439 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"439[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.4989905830007046,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0129",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0129Neri interval"
+      },
+      "output": "{\n  \"action\": \"search\",\n  \"input\": \"Test0129Neri's interval\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.4989905830007046,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0130",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "48*14+20"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"48*14+20\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4989905830007046,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0131",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "818 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"818[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.4989905830007046,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0132",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0132Sora: voltage = 739[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.8476900000241585,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0133",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.8476900000241585,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0134",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = request_timeout_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.8476900000241585,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0135",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0135 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0135 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.8476900000241585,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0136",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"661[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.5206835420103744,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0137",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0137Tern archive_code"
+      },
+      "output": "{\n  \"action\": \"search\",\n  \"input\": \"Test0137Tern\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.5206835420103744,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0138",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "36*15+1"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"36*15+1\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.5206835420103744,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0139",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "1246 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"1246[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.5206835420103744,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0140",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0140Tern: voltage = 825[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.8767864590045065,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0141",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.8767864590045065,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0142",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = timeout_budget_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.8767864590045065,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0143",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0143 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0143 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.8767864590045065,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0144",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "536 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"536[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.4928229579818435,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0145",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0145Tern voltage"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4928229579818435,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0146",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "76*12+15"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"76*12+15\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4928229579818435,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0147",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "1506 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"1506[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.4928229579818435,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0148",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0148Neri: voltage = 631[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.9270587080100086,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0149",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.9270587080100086,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0150",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms[ S1 ]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.9270587080100086,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0151",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0151 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0151 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.9270587080100086,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0152",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "359 [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"interval = 359[S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.4358756669971626,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0153",
+      "category": "missing",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "Test0153Luma voltage"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 3.4358756669971626,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0154",
+      "category": "arithmetic",
+      "partition": "ood",
+      "target": {
+        "action": "calculate",
+        "input": "37*12+16"
+      },
+      "output": "{\n  \"action\": \"calculate\",\n  \"input\": \"37*12+16\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 3.4358756669971626,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0155",
+      "category": "calculated",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "363 [C1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"363[C1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 3.4358756669971626,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0156",
+      "category": "conflict",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "conflicting evidence"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Test0156Sora: interval = 409[S1][Test0156Sora: interval = 222[S2]]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.2559337920101825,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0157",
+      "category": "exhausted",
+      "partition": "ood",
+      "target": {
+        "action": "abstain",
+        "input": "insufficient evidence"
+      },
+      "output": "{\n  \"action\": \"abstain\",\n  \"input\": \"insufficient evidence\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 4.2559337920101825,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0158",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S1]"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = request_timeout_ms [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": false,
+      "batch_seconds": 4.2559337920101825,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0159",
+      "category": "follow_reference",
+      "partition": "ood",
+      "target": {
+        "action": "search",
+        "input": "InstrumentTest0159 voltage"
+      },
+      "output": "{\n  \"action\": \"answer\",\n  \"input\": \"Voltage is documented in the InstrumentTest0159 specification [S1]\"\n}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 4.2559337920101825,
+      "batch_size": 4
+    }
+  ],
+  "correct": 38,
+  "count": 160
+}

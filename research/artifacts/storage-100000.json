@@ -1,0 +1,4839 @@
+{
+  "unix_time": 1793524566.2260852,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+  "rows": 100000,
+  "database_bytes": 24432640,
+  "build_seconds": 0.3806899579940364,
+  "process_peak_rss_bytes": 36569088,
+  "cache": "Warm process/filesystem cache; not a cold SSD benchmark.",
+  "summary": {
+    "flat": {
+      "count": 200,
+      "correct": 200,
+      "p50_ms": 1.7816665,
+      "p95_ms": 1.831834
+    },
+    "subject_filtered": {
+      "count": 200,
+      "correct": 200,
+      "p50_ms": 1.7819794999999998,
+      "p95_ms": 1.833167
+    },
+    "misrouted": {
+      "count": 200,
+      "correct": 0,
+      "p50_ms": 0.04,
+      "p95_ms": 0.057917
+    },
+    "misrouted_fallback": {
+      "count": 200,
+      "correct": 200,
+      "p50_ms": 1.809771,
+      "p95_ms": 1.881209
+    }
+  },
+  "records": [
+    {
+      "query_id": 49192,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.796833
+    },
+    {
+      "query_id": 49192,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.7055
+    },
+    {
+      "query_id": 49192,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.060541
+    },
+    {
+      "query_id": 49192,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.717291
+    },
+    {
+      "query_id": 20123,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.638417
+    },
+    {
+      "query_id": 20123,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.029542
+    },
+    {
+      "query_id": 20123,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.647125
+    },
+    {
+      "query_id": 20123,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.636208
+    },
+    {
+      "query_id": 23023,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.044167
+    },
+    {
+      "query_id": 23023,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.655333
+    },
+    {
+      "query_id": 23023,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.614708
+    },
+    {
+      "query_id": 23023,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.617042
+    },
+    {
+      "query_id": 60972,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.678125
+    },
+    {
+      "query_id": 60972,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.63
+    },
+    {
+      "query_id": 60972,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.679958
+    },
+    {
+      "query_id": 60972,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.055708
+    },
+    {
+      "query_id": 50041,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.647333
+    },
+    {
+      "query_id": 50041,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.643917
+    },
+    {
+      "query_id": 50041,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038417
+    },
+    {
+      "query_id": 50041,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.697
+    },
+    {
+      "query_id": 9805,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.628
+    },
+    {
+      "query_id": 9805,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033916
+    },
+    {
+      "query_id": 9805,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.665209
+    },
+    {
+      "query_id": 9805,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.640125
+    },
+    {
+      "query_id": 39862,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045791
+    },
+    {
+      "query_id": 39862,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.704333
+    },
+    {
+      "query_id": 39862,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.640708
+    },
+    {
+      "query_id": 39862,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.632125
+    },
+    {
+      "query_id": 39657,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.732959
+    },
+    {
+      "query_id": 39657,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.635667
+    },
+    {
+      "query_id": 39657,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.637916
+    },
+    {
+      "query_id": 39657,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03925
+    },
+    {
+      "query_id": 75013,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.648917
+    },
+    {
+      "query_id": 75013,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.645458
+    },
+    {
+      "query_id": 75013,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039125
+    },
+    {
+      "query_id": 75013,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.673875
+    },
+    {
+      "query_id": 18943,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.627709
+    },
+    {
+      "query_id": 18943,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.027291
+    },
+    {
+      "query_id": 18943,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.640458
+    },
+    {
+      "query_id": 18943,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.631875
+    },
+    {
+      "query_id": 71540,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0385
+    },
+    {
+      "query_id": 71540,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.670959
+    },
+    {
+      "query_id": 71540,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.631334
+    },
+    {
+      "query_id": 71540,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.625916
+    },
+    {
+      "query_id": 46589,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.674833
+    },
+    {
+      "query_id": 46589,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.635333
+    },
+    {
+      "query_id": 46589,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.637583
+    },
+    {
+      "query_id": 46589,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038958
+    },
+    {
+      "query_id": 49161,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.65025
+    },
+    {
+      "query_id": 49161,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.64425
+    },
+    {
+      "query_id": 49161,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035625
+    },
+    {
+      "query_id": 49161,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.674042
+    },
+    {
+      "query_id": 86180,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.636291
+    },
+    {
+      "query_id": 86180,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041625
+    },
+    {
+      "query_id": 86180,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.682291
+    },
+    {
+      "query_id": 86180,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.651667
+    },
+    {
+      "query_id": 78513,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.050084
+    },
+    {
+      "query_id": 78513,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.690583
+    },
+    {
+      "query_id": 78513,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.669208
+    },
+    {
+      "query_id": 78513,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.637
+    },
+    {
+      "query_id": 174,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.674875
+    },
+    {
+      "query_id": 174,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.620542
+    },
+    {
+      "query_id": 174,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.62475
+    },
+    {
+      "query_id": 174,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.026875
+    },
+    {
+      "query_id": 91649,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.641708
+    },
+    {
+      "query_id": 91649,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.649292
+    },
+    {
+      "query_id": 91649,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.050541
+    },
+    {
+      "query_id": 91649,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.705375
+    },
+    {
+      "query_id": 92303,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.652125
+    },
+    {
+      "query_id": 92303,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056
+    },
+    {
+      "query_id": 92303,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.714375
+    },
+    {
+      "query_id": 92303,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.720792
+    },
+    {
+      "query_id": 4524,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033959
+    },
+    {
+      "query_id": 4524,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.750167
+    },
+    {
+      "query_id": 4524,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.69125
+    },
+    {
+      "query_id": 4524,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.74525
+    },
+    {
+      "query_id": 88336,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.772584
+    },
+    {
+      "query_id": 88336,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.712875
+    },
+    {
+      "query_id": 88336,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.716709
+    },
+    {
+      "query_id": 88336,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.047333
+    },
+    {
+      "query_id": 2650,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.696875
+    },
+    {
+      "query_id": 2650,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.70725
+    },
+    {
+      "query_id": 2650,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.02875
+    },
+    {
+      "query_id": 2650,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.7255
+    },
+    {
+      "query_id": 10325,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.69325
+    },
+    {
+      "query_id": 10325,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033708
+    },
+    {
+      "query_id": 10325,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.74375
+    },
+    {
+      "query_id": 10325,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.688
+    },
+    {
+      "query_id": 62510,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.040125
+    },
+    {
+      "query_id": 62510,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.740083
+    },
+    {
+      "query_id": 62510,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.694875
+    },
+    {
+      "query_id": 62510,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.69225
+    },
+    {
+      "query_id": 40326,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.730833
+    },
+    {
+      "query_id": 40326,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.703208
+    },
+    {
+      "query_id": 40326,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.695209
+    },
+    {
+      "query_id": 40326,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035334
+    },
+    {
+      "query_id": 76962,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.701875
+    },
+    {
+      "query_id": 76962,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.714959
+    },
+    {
+      "query_id": 76962,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045084
+    },
+    {
+      "query_id": 76962,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.757334
+    },
+    {
+      "query_id": 66442,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.737042
+    },
+    {
+      "query_id": 66442,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.037375
+    },
+    {
+      "query_id": 66442,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.746917
+    },
+    {
+      "query_id": 66442,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.717292
+    },
+    {
+      "query_id": 35959,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03675
+    },
+    {
+      "query_id": 35959,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.725916
+    },
+    {
+      "query_id": 35959,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.701875
+    },
+    {
+      "query_id": 35959,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.700875
+    },
+    {
+      "query_id": 40296,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.753625
+    },
+    {
+      "query_id": 40296,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.699167
+    },
+    {
+      "query_id": 40296,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.687834
+    },
+    {
+      "query_id": 40296,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.032875
+    },
+    {
+      "query_id": 16968,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.699875
+    },
+    {
+      "query_id": 16968,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.696917
+    },
+    {
+      "query_id": 16968,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03175
+    },
+    {
+      "query_id": 16968,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.724333
+    },
+    {
+      "query_id": 92033,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.722416
+    },
+    {
+      "query_id": 92033,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056875
+    },
+    {
+      "query_id": 92033,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.792583
+    },
+    {
+      "query_id": 92033,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.715833
+    },
+    {
+      "query_id": 96798,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056583
+    },
+    {
+      "query_id": 96798,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.764
+    },
+    {
+      "query_id": 96798,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.708292
+    },
+    {
+      "query_id": 96798,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.70775
+    },
+    {
+      "query_id": 49612,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.756875
+    },
+    {
+      "query_id": 49612,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.721167
+    },
+    {
+      "query_id": 49612,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.721583
+    },
+    {
+      "query_id": 49612,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03375
+    },
+    {
+      "query_id": 56177,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.727666
+    },
+    {
+      "query_id": 56177,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.702917
+    },
+    {
+      "query_id": 56177,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0435
+    },
+    {
+      "query_id": 56177,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.742542
+    },
+    {
+      "query_id": 86620,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.745125
+    },
+    {
+      "query_id": 86620,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.047291
+    },
+    {
+      "query_id": 86620,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.766041
+    },
+    {
+      "query_id": 86620,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.700292
+    },
+    {
+      "query_id": 28410,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0315
+    },
+    {
+      "query_id": 28410,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.712209
+    },
+    {
+      "query_id": 28410,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.695375
+    },
+    {
+      "query_id": 28410,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.688834
+    },
+    {
+      "query_id": 56892,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.737667
+    },
+    {
+      "query_id": 56892,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.694542
+    },
+    {
+      "query_id": 56892,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.697291
+    },
+    {
+      "query_id": 56892,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0365
+    },
+    {
+      "query_id": 21885,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.713625
+    },
+    {
+      "query_id": 21885,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.724583
+    },
+    {
+      "query_id": 21885,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.037209
+    },
+    {
+      "query_id": 21885,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.728708
+    },
+    {
+      "query_id": 14357,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.698
+    },
+    {
+      "query_id": 14357,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03425
+    },
+    {
+      "query_id": 14357,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.737209
+    },
+    {
+      "query_id": 14357,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.710083
+    },
+    {
+      "query_id": 26577,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038958
+    },
+    {
+      "query_id": 26577,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.759458
+    },
+    {
+      "query_id": 26577,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.691375
+    },
+    {
+      "query_id": 26577,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.738167
+    },
+    {
+      "query_id": 73678,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.747208
+    },
+    {
+      "query_id": 73678,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.756541
+    },
+    {
+      "query_id": 73678,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.708125
+    },
+    {
+      "query_id": 73678,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.040375
+    },
+    {
+      "query_id": 57261,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.703375
+    },
+    {
+      "query_id": 57261,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.71275
+    },
+    {
+      "query_id": 57261,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.042084
+    },
+    {
+      "query_id": 57261,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.7395
+    },
+    {
+      "query_id": 41481,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.698375
+    },
+    {
+      "query_id": 41481,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.040167
+    },
+    {
+      "query_id": 41481,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.730584
+    },
+    {
+      "query_id": 41481,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.694917
+    },
+    {
+      "query_id": 6092,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03425
+    },
+    {
+      "query_id": 6092,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.723292
+    },
+    {
+      "query_id": 6092,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.688291
+    },
+    {
+      "query_id": 6092,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.695542
+    },
+    {
+      "query_id": 98996,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.789958
+    },
+    {
+      "query_id": 98996,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.716333
+    },
+    {
+      "query_id": 98996,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.737791
+    },
+    {
+      "query_id": 98996,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.058917
+    },
+    {
+      "query_id": 55569,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.708958
+    },
+    {
+      "query_id": 55569,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.723917
+    },
+    {
+      "query_id": 55569,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038625
+    },
+    {
+      "query_id": 55569,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.733875
+    },
+    {
+      "query_id": 52842,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.705583
+    },
+    {
+      "query_id": 52842,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.036334
+    },
+    {
+      "query_id": 52842,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.731666
+    },
+    {
+      "query_id": 52842,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.723625
+    },
+    {
+      "query_id": 49508,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.05725
+    },
+    {
+      "query_id": 49508,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.751084
+    },
+    {
+      "query_id": 49508,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.708917
+    },
+    {
+      "query_id": 49508,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.700583
+    },
+    {
+      "query_id": 64672,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.728125
+    },
+    {
+      "query_id": 64672,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.688583
+    },
+    {
+      "query_id": 64672,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.696209
+    },
+    {
+      "query_id": 64672,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.034583
+    },
+    {
+      "query_id": 11599,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.695542
+    },
+    {
+      "query_id": 11599,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.700375
+    },
+    {
+      "query_id": 11599,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.034417
+    },
+    {
+      "query_id": 11599,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.726125
+    },
+    {
+      "query_id": 47926,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.715292
+    },
+    {
+      "query_id": 47926,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.040416
+    },
+    {
+      "query_id": 47926,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.74325
+    },
+    {
+      "query_id": 47926,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.701167
+    },
+    {
+      "query_id": 42802,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.047667
+    },
+    {
+      "query_id": 42802,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.748042
+    },
+    {
+      "query_id": 42802,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.708834
+    },
+    {
+      "query_id": 42802,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.700959
+    },
+    {
+      "query_id": 10390,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.728
+    },
+    {
+      "query_id": 10390,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.691583
+    },
+    {
+      "query_id": 10390,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.688
+    },
+    {
+      "query_id": 10390,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03275
+    },
+    {
+      "query_id": 20531,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.692625
+    },
+    {
+      "query_id": 20531,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.69275
+    },
+    {
+      "query_id": 20531,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.032208
+    },
+    {
+      "query_id": 20531,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.719458
+    },
+    {
+      "query_id": 1097,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.68525
+    },
+    {
+      "query_id": 1097,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.026042
+    },
+    {
+      "query_id": 1097,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.707125
+    },
+    {
+      "query_id": 1097,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.684792
+    },
+    {
+      "query_id": 48809,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.04125
+    },
+    {
+      "query_id": 48809,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.740542
+    },
+    {
+      "query_id": 48809,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.7105
+    },
+    {
+      "query_id": 48809,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.698875
+    },
+    {
+      "query_id": 8975,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.720166
+    },
+    {
+      "query_id": 8975,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.691584
+    },
+    {
+      "query_id": 8975,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.698791
+    },
+    {
+      "query_id": 8975,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.032209
+    },
+    {
+      "query_id": 25257,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.683
+    },
+    {
+      "query_id": 25257,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.682583
+    },
+    {
+      "query_id": 25257,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.025208
+    },
+    {
+      "query_id": 25257,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.705084
+    },
+    {
+      "query_id": 42899,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.740042
+    },
+    {
+      "query_id": 42899,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035708
+    },
+    {
+      "query_id": 42899,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.755334
+    },
+    {
+      "query_id": 42899,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.7005
+    },
+    {
+      "query_id": 51404,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038291
+    },
+    {
+      "query_id": 51404,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.733208
+    },
+    {
+      "query_id": 51404,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.70925
+    },
+    {
+      "query_id": 51404,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.705666
+    },
+    {
+      "query_id": 4446,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.724459
+    },
+    {
+      "query_id": 4446,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.687375
+    },
+    {
+      "query_id": 4446,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.685208
+    },
+    {
+      "query_id": 4446,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.029542
+    },
+    {
+      "query_id": 74122,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.706667
+    },
+    {
+      "query_id": 74122,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.711542
+    },
+    {
+      "query_id": 74122,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.043875
+    },
+    {
+      "query_id": 74122,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.749875
+    },
+    {
+      "query_id": 10756,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.685208
+    },
+    {
+      "query_id": 10756,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0275
+    },
+    {
+      "query_id": 10756,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.715875
+    },
+    {
+      "query_id": 10756,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.682375
+    },
+    {
+      "query_id": 4887,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035666
+    },
+    {
+      "query_id": 4887,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.734375
+    },
+    {
+      "query_id": 4887,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.688625
+    },
+    {
+      "query_id": 4887,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.685875
+    },
+    {
+      "query_id": 72948,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.766042
+    },
+    {
+      "query_id": 72948,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.701083
+    },
+    {
+      "query_id": 72948,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.754625
+    },
+    {
+      "query_id": 72948,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045041
+    },
+    {
+      "query_id": 53671,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.704875
+    },
+    {
+      "query_id": 53671,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.710166
+    },
+    {
+      "query_id": 53671,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.034542
+    },
+    {
+      "query_id": 53671,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.723709
+    },
+    {
+      "query_id": 33907,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.695417
+    },
+    {
+      "query_id": 33907,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.058125
+    },
+    {
+      "query_id": 33907,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.735875
+    },
+    {
+      "query_id": 33907,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.688167
+    },
+    {
+      "query_id": 37602,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041792
+    },
+    {
+      "query_id": 37602,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.732125
+    },
+    {
+      "query_id": 37602,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.702333
+    },
+    {
+      "query_id": 37602,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.694542
+    },
+    {
+      "query_id": 60690,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.734416
+    },
+    {
+      "query_id": 60690,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.71275
+    },
+    {
+      "query_id": 60690,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.696333
+    },
+    {
+      "query_id": 60690,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.034334
+    },
+    {
+      "query_id": 31367,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.693542
+    },
+    {
+      "query_id": 31367,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.692834
+    },
+    {
+      "query_id": 31367,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.030292
+    },
+    {
+      "query_id": 31367,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.714584
+    },
+    {
+      "query_id": 41696,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.709542
+    },
+    {
+      "query_id": 41696,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035583
+    },
+    {
+      "query_id": 41696,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.725958
+    },
+    {
+      "query_id": 41696,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.690083
+    },
+    {
+      "query_id": 31222,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.030625
+    },
+    {
+      "query_id": 31222,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.755042
+    },
+    {
+      "query_id": 31222,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.702375
+    },
+    {
+      "query_id": 31222,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.702292
+    },
+    {
+      "query_id": 50549,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.74575
+    },
+    {
+      "query_id": 50549,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.71625
+    },
+    {
+      "query_id": 50549,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.746209
+    },
+    {
+      "query_id": 50549,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039625
+    },
+    {
+      "query_id": 69633,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.699125
+    },
+    {
+      "query_id": 69633,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.69825
+    },
+    {
+      "query_id": 69633,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.043
+    },
+    {
+      "query_id": 69633,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.763833
+    },
+    {
+      "query_id": 17055,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.703625
+    },
+    {
+      "query_id": 17055,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03475
+    },
+    {
+      "query_id": 17055,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.721375
+    },
+    {
+      "query_id": 17055,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.694
+    },
+    {
+      "query_id": 45087,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045208
+    },
+    {
+      "query_id": 45087,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.744833
+    },
+    {
+      "query_id": 45087,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.703625
+    },
+    {
+      "query_id": 45087,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.743333
+    },
+    {
+      "query_id": 59881,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.780458
+    },
+    {
+      "query_id": 59881,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.710334
+    },
+    {
+      "query_id": 59881,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.704625
+    },
+    {
+      "query_id": 59881,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0485
+    },
+    {
+      "query_id": 25687,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.689209
+    },
+    {
+      "query_id": 25687,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.726708
+    },
+    {
+      "query_id": 25687,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.028667
+    },
+    {
+      "query_id": 25687,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.741875
+    },
+    {
+      "query_id": 15757,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.749917
+    },
+    {
+      "query_id": 15757,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.036125
+    },
+    {
+      "query_id": 15757,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.732792
+    },
+    {
+      "query_id": 15757,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.689375
+    },
+    {
+      "query_id": 50694,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045584
+    },
+    {
+      "query_id": 50694,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.789459
+    },
+    {
+      "query_id": 50694,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.70375
+    },
+    {
+      "query_id": 50694,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.710208
+    },
+    {
+      "query_id": 50891,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.761875
+    },
+    {
+      "query_id": 50891,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.697834
+    },
+    {
+      "query_id": 50891,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.74325
+    },
+    {
+      "query_id": 50891,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041667
+    },
+    {
+      "query_id": 26767,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.694792
+    },
+    {
+      "query_id": 26767,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.694291
+    },
+    {
+      "query_id": 26767,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.026834
+    },
+    {
+      "query_id": 26767,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.7065
+    },
+    {
+      "query_id": 56917,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.701209
+    },
+    {
+      "query_id": 56917,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039833
+    },
+    {
+      "query_id": 56917,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.732084
+    },
+    {
+      "query_id": 56917,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.697541
+    },
+    {
+      "query_id": 27529,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.037709
+    },
+    {
+      "query_id": 27529,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.720958
+    },
+    {
+      "query_id": 27529,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.688833
+    },
+    {
+      "query_id": 27529,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.686833
+    },
+    {
+      "query_id": 93243,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.816167
+    },
+    {
+      "query_id": 93243,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.706958
+    },
+    {
+      "query_id": 93243,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.750334
+    },
+    {
+      "query_id": 93243,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.054167
+    },
+    {
+      "query_id": 5044,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.682542
+    },
+    {
+      "query_id": 5044,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.697416
+    },
+    {
+      "query_id": 5044,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.026208
+    },
+    {
+      "query_id": 5044,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.71075
+    },
+    {
+      "query_id": 74244,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.70825
+    },
+    {
+      "query_id": 74244,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.046833
+    },
+    {
+      "query_id": 74244,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.764875
+    },
+    {
+      "query_id": 74244,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.80625
+    },
+    {
+      "query_id": 4203,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03375
+    },
+    {
+      "query_id": 4203,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.818333
+    },
+    {
+      "query_id": 4203,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.781875
+    },
+    {
+      "query_id": 4203,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.775458
+    },
+    {
+      "query_id": 60536,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.836875
+    },
+    {
+      "query_id": 60536,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.787875
+    },
+    {
+      "query_id": 60536,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.782125
+    },
+    {
+      "query_id": 60536,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038042
+    },
+    {
+      "query_id": 50823,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.803292
+    },
+    {
+      "query_id": 50823,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.797167
+    },
+    {
+      "query_id": 50823,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.044292
+    },
+    {
+      "query_id": 50823,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.8365
+    },
+    {
+      "query_id": 13472,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.781208
+    },
+    {
+      "query_id": 13472,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.028834
+    },
+    {
+      "query_id": 13472,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.823167
+    },
+    {
+      "query_id": 13472,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.771791
+    },
+    {
+      "query_id": 55489,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041916
+    },
+    {
+      "query_id": 55489,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.844083
+    },
+    {
+      "query_id": 55489,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.793667
+    },
+    {
+      "query_id": 55489,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.810333
+    },
+    {
+      "query_id": 28903,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.812584
+    },
+    {
+      "query_id": 28903,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.778416
+    },
+    {
+      "query_id": 28903,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.803792
+    },
+    {
+      "query_id": 28903,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.032125
+    },
+    {
+      "query_id": 41376,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.791625
+    },
+    {
+      "query_id": 41376,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.816084
+    },
+    {
+      "query_id": 41376,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.044125
+    },
+    {
+      "query_id": 41376,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.838041
+    },
+    {
+      "query_id": 79268,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.7955
+    },
+    {
+      "query_id": 79268,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.046
+    },
+    {
+      "query_id": 79268,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.835125
+    },
+    {
+      "query_id": 79268,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.808375
+    },
+    {
+      "query_id": 80694,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.057541
+    },
+    {
+      "query_id": 80694,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.8905
+    },
+    {
+      "query_id": 80694,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.794375
+    },
+    {
+      "query_id": 80694,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.787333
+    },
+    {
+      "query_id": 94870,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.877709
+    },
+    {
+      "query_id": 94870,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.837458
+    },
+    {
+      "query_id": 94870,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.803875
+    },
+    {
+      "query_id": 94870,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.057417
+    },
+    {
+      "query_id": 25221,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.782375
+    },
+    {
+      "query_id": 25221,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.782625
+    },
+    {
+      "query_id": 25221,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041667
+    },
+    {
+      "query_id": 25221,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.844333
+    },
+    {
+      "query_id": 18953,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.78475
+    },
+    {
+      "query_id": 18953,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.029792
+    },
+    {
+      "query_id": 18953,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.799667
+    },
+    {
+      "query_id": 18953,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.774792
+    },
+    {
+      "query_id": 96982,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.058833
+    },
+    {
+      "query_id": 96982,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.856167
+    },
+    {
+      "query_id": 96982,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.803875
+    },
+    {
+      "query_id": 96982,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.823208
+    },
+    {
+      "query_id": 20042,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.812333
+    },
+    {
+      "query_id": 20042,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.784
+    },
+    {
+      "query_id": 20042,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.7935
+    },
+    {
+      "query_id": 20042,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.034584
+    },
+    {
+      "query_id": 7196,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.784167
+    },
+    {
+      "query_id": 7196,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.777167
+    },
+    {
+      "query_id": 7196,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03325
+    },
+    {
+      "query_id": 7196,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.810875
+    },
+    {
+      "query_id": 77264,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.791459
+    },
+    {
+      "query_id": 77264,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039541
+    },
+    {
+      "query_id": 77264,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.829916
+    },
+    {
+      "query_id": 77264,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.795959
+    },
+    {
+      "query_id": 27856,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039708
+    },
+    {
+      "query_id": 27856,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.817167
+    },
+    {
+      "query_id": 27856,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.786625
+    },
+    {
+      "query_id": 27856,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.807292
+    },
+    {
+      "query_id": 19825,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.855375
+    },
+    {
+      "query_id": 19825,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.803416
+    },
+    {
+      "query_id": 19825,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.822667
+    },
+    {
+      "query_id": 19825,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.057917
+    },
+    {
+      "query_id": 73010,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.807041
+    },
+    {
+      "query_id": 73010,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.830708
+    },
+    {
+      "query_id": 73010,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.050708
+    },
+    {
+      "query_id": 73010,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.84025
+    },
+    {
+      "query_id": 25238,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.780084
+    },
+    {
+      "query_id": 25238,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0275
+    },
+    {
+      "query_id": 25238,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.800209
+    },
+    {
+      "query_id": 25238,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.789708
+    },
+    {
+      "query_id": 42872,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.050417
+    },
+    {
+      "query_id": 42872,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.830125
+    },
+    {
+      "query_id": 42872,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.789917
+    },
+    {
+      "query_id": 42872,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.79175
+    },
+    {
+      "query_id": 7869,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.801959
+    },
+    {
+      "query_id": 7869,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.797083
+    },
+    {
+      "query_id": 7869,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.789833
+    },
+    {
+      "query_id": 7869,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.027167
+    },
+    {
+      "query_id": 77189,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.807125
+    },
+    {
+      "query_id": 77189,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.787625
+    },
+    {
+      "query_id": 77189,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.040334
+    },
+    {
+      "query_id": 77189,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.847458
+    },
+    {
+      "query_id": 31776,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.825166
+    },
+    {
+      "query_id": 31776,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038833
+    },
+    {
+      "query_id": 31776,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.823834
+    },
+    {
+      "query_id": 31776,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.773666
+    },
+    {
+      "query_id": 5974,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.036834
+    },
+    {
+      "query_id": 5974,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.830625
+    },
+    {
+      "query_id": 5974,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.786334
+    },
+    {
+      "query_id": 5974,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.781834
+    },
+    {
+      "query_id": 65960,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.828583
+    },
+    {
+      "query_id": 65960,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.7785
+    },
+    {
+      "query_id": 65960,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.792042
+    },
+    {
+      "query_id": 65960,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.040542
+    },
+    {
+      "query_id": 93623,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.8115
+    },
+    {
+      "query_id": 93623,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.805667
+    },
+    {
+      "query_id": 93623,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.061084
+    },
+    {
+      "query_id": 93623,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.863917
+    },
+    {
+      "query_id": 83156,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.813458
+    },
+    {
+      "query_id": 83156,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.054375
+    },
+    {
+      "query_id": 83156,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.901625
+    },
+    {
+      "query_id": 83156,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.818416
+    },
+    {
+      "query_id": 78815,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.048167
+    },
+    {
+      "query_id": 78815,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.8935
+    },
+    {
+      "query_id": 78815,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.787208
+    },
+    {
+      "query_id": 78815,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801334
+    },
+    {
+      "query_id": 81450,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.87775
+    },
+    {
+      "query_id": 81450,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.801833
+    },
+    {
+      "query_id": 81450,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.810166
+    },
+    {
+      "query_id": 81450,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056458
+    },
+    {
+      "query_id": 8676,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.787875
+    },
+    {
+      "query_id": 8676,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.7845
+    },
+    {
+      "query_id": 8676,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.034458
+    },
+    {
+      "query_id": 8676,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.815041
+    },
+    {
+      "query_id": 36888,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.79475
+    },
+    {
+      "query_id": 36888,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041625
+    },
+    {
+      "query_id": 36888,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.829042
+    },
+    {
+      "query_id": 36888,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.785708
+    },
+    {
+      "query_id": 96190,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.070458
+    },
+    {
+      "query_id": 96190,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.870708
+    },
+    {
+      "query_id": 96190,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.879083
+    },
+    {
+      "query_id": 96190,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.855834
+    },
+    {
+      "query_id": 62170,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.876792
+    },
+    {
+      "query_id": 62170,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.823125
+    },
+    {
+      "query_id": 62170,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.792583
+    },
+    {
+      "query_id": 62170,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041917
+    },
+    {
+      "query_id": 85380,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.801
+    },
+    {
+      "query_id": 85380,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.81275
+    },
+    {
+      "query_id": 85380,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056
+    },
+    {
+      "query_id": 85380,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.881209
+    },
+    {
+      "query_id": 79294,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.8355
+    },
+    {
+      "query_id": 79294,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.053375
+    },
+    {
+      "query_id": 79294,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.833542
+    },
+    {
+      "query_id": 79294,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.795167
+    },
+    {
+      "query_id": 32462,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.034583
+    },
+    {
+      "query_id": 32462,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.805167
+    },
+    {
+      "query_id": 32462,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.782583
+    },
+    {
+      "query_id": 32462,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.774542
+    },
+    {
+      "query_id": 72532,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.842833
+    },
+    {
+      "query_id": 72532,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.797583
+    },
+    {
+      "query_id": 72532,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.793167
+    },
+    {
+      "query_id": 72532,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045417
+    },
+    {
+      "query_id": 87323,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.827666
+    },
+    {
+      "query_id": 87323,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.817792
+    },
+    {
+      "query_id": 87323,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056375
+    },
+    {
+      "query_id": 87323,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.850875
+    },
+    {
+      "query_id": 35774,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.784291
+    },
+    {
+      "query_id": 35774,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033542
+    },
+    {
+      "query_id": 35774,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.808083
+    },
+    {
+      "query_id": 35774,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.786958
+    },
+    {
+      "query_id": 96941,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.058125
+    },
+    {
+      "query_id": 96941,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.852708
+    },
+    {
+      "query_id": 96941,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.799875
+    },
+    {
+      "query_id": 96941,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801458
+    },
+    {
+      "query_id": 30937,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.816125
+    },
+    {
+      "query_id": 30937,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.781458
+    },
+    {
+      "query_id": 30937,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.779375
+    },
+    {
+      "query_id": 30937,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.028459
+    },
+    {
+      "query_id": 94949,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.816916
+    },
+    {
+      "query_id": 94949,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.806416
+    },
+    {
+      "query_id": 94949,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.055708
+    },
+    {
+      "query_id": 94949,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.863791
+    },
+    {
+      "query_id": 45972,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.799125
+    },
+    {
+      "query_id": 45972,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039542
+    },
+    {
+      "query_id": 45972,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.826833
+    },
+    {
+      "query_id": 45972,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.794375
+    },
+    {
+      "query_id": 48263,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.036542
+    },
+    {
+      "query_id": 48263,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.8845
+    },
+    {
+      "query_id": 48263,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.798041
+    },
+    {
+      "query_id": 48263,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.784
+    },
+    {
+      "query_id": 12354,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.81825
+    },
+    {
+      "query_id": 12354,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.775834
+    },
+    {
+      "query_id": 12354,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.828834
+    },
+    {
+      "query_id": 12354,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.031375
+    },
+    {
+      "query_id": 81528,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.841416
+    },
+    {
+      "query_id": 81528,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.800167
+    },
+    {
+      "query_id": 81528,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.051375
+    },
+    {
+      "query_id": 81528,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.849292
+    },
+    {
+      "query_id": 61226,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.816834
+    },
+    {
+      "query_id": 61226,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.046458
+    },
+    {
+      "query_id": 61226,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.823625
+    },
+    {
+      "query_id": 61226,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.79625
+    },
+    {
+      "query_id": 2938,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035209
+    },
+    {
+      "query_id": 2938,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.832125
+    },
+    {
+      "query_id": 2938,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.777917
+    },
+    {
+      "query_id": 2938,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.778208
+    },
+    {
+      "query_id": 73059,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.845625
+    },
+    {
+      "query_id": 73059,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.805709
+    },
+    {
+      "query_id": 73059,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801375
+    },
+    {
+      "query_id": 73059,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.048
+    },
+    {
+      "query_id": 19039,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.790625
+    },
+    {
+      "query_id": 19039,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.790875
+    },
+    {
+      "query_id": 19039,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03175
+    },
+    {
+      "query_id": 19039,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.808542
+    },
+    {
+      "query_id": 94583,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.833167
+    },
+    {
+      "query_id": 94583,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.055083
+    },
+    {
+      "query_id": 94583,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.862375
+    },
+    {
+      "query_id": 94583,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.84225
+    },
+    {
+      "query_id": 53891,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.04725
+    },
+    {
+      "query_id": 53891,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.827292
+    },
+    {
+      "query_id": 53891,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.870666
+    },
+    {
+      "query_id": 53891,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.828375
+    },
+    {
+      "query_id": 9126,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.824625
+    },
+    {
+      "query_id": 9126,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.782292
+    },
+    {
+      "query_id": 9126,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.777291
+    },
+    {
+      "query_id": 9126,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03325
+    },
+    {
+      "query_id": 4252,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.782666
+    },
+    {
+      "query_id": 4252,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.787167
+    },
+    {
+      "query_id": 4252,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.044166
+    },
+    {
+      "query_id": 4252,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.818458
+    },
+    {
+      "query_id": 49953,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.838875
+    },
+    {
+      "query_id": 49953,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056542
+    },
+    {
+      "query_id": 49953,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.834583
+    },
+    {
+      "query_id": 49953,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.801459
+    },
+    {
+      "query_id": 93587,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.062667
+    },
+    {
+      "query_id": 93587,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.888917
+    },
+    {
+      "query_id": 93587,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.886084
+    },
+    {
+      "query_id": 93587,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.833458
+    },
+    {
+      "query_id": 21253,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.827
+    },
+    {
+      "query_id": 21253,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.796
+    },
+    {
+      "query_id": 21253,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801958
+    },
+    {
+      "query_id": 21253,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.027208
+    },
+    {
+      "query_id": 50001,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.813125
+    },
+    {
+      "query_id": 50001,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.803375
+    },
+    {
+      "query_id": 50001,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.044542
+    },
+    {
+      "query_id": 50001,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.832125
+    },
+    {
+      "query_id": 71543,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.805458
+    },
+    {
+      "query_id": 71543,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045042
+    },
+    {
+      "query_id": 71543,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.857834
+    },
+    {
+      "query_id": 71543,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.785583
+    },
+    {
+      "query_id": 81720,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.057167
+    },
+    {
+      "query_id": 81720,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.850917
+    },
+    {
+      "query_id": 81720,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.803
+    },
+    {
+      "query_id": 81720,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.799042
+    },
+    {
+      "query_id": 91226,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.861083
+    },
+    {
+      "query_id": 91226,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.796416
+    },
+    {
+      "query_id": 91226,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.797166
+    },
+    {
+      "query_id": 91226,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.051625
+    },
+    {
+      "query_id": 9717,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.798
+    },
+    {
+      "query_id": 9717,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.818208
+    },
+    {
+      "query_id": 9717,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033375
+    },
+    {
+      "query_id": 9717,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.80875
+    },
+    {
+      "query_id": 63012,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.803166
+    },
+    {
+      "query_id": 63012,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0445
+    },
+    {
+      "query_id": 63012,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.837542
+    },
+    {
+      "query_id": 63012,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.816541
+    },
+    {
+      "query_id": 10611,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.030875
+    },
+    {
+      "query_id": 10611,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.804917
+    },
+    {
+      "query_id": 10611,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.783666
+    },
+    {
+      "query_id": 10611,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.776458
+    },
+    {
+      "query_id": 93030,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.873916
+    },
+    {
+      "query_id": 93030,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.820292
+    },
+    {
+      "query_id": 93030,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.826416
+    },
+    {
+      "query_id": 93030,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.056625
+    },
+    {
+      "query_id": 45896,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.7945
+    },
+    {
+      "query_id": 45896,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.82375
+    },
+    {
+      "query_id": 45896,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039709
+    },
+    {
+      "query_id": 45896,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.825
+    },
+    {
+      "query_id": 48210,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.782167
+    },
+    {
+      "query_id": 48210,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.036834
+    },
+    {
+      "query_id": 48210,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.814708
+    },
+    {
+      "query_id": 48210,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.789625
+    },
+    {
+      "query_id": 31434,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035375
+    },
+    {
+      "query_id": 31434,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.808667
+    },
+    {
+      "query_id": 31434,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.821459
+    },
+    {
+      "query_id": 31434,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.8055
+    },
+    {
+      "query_id": 9816,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.824416
+    },
+    {
+      "query_id": 9816,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.77775
+    },
+    {
+      "query_id": 9816,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.782834
+    },
+    {
+      "query_id": 9816,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033292
+    },
+    {
+      "query_id": 69414,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.851208
+    },
+    {
+      "query_id": 69414,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.810458
+    },
+    {
+      "query_id": 69414,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.04525
+    },
+    {
+      "query_id": 69414,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.852542
+    },
+    {
+      "query_id": 67372,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.800042
+    },
+    {
+      "query_id": 67372,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038333
+    },
+    {
+      "query_id": 67372,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.941833
+    },
+    {
+      "query_id": 67372,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.789292
+    },
+    {
+      "query_id": 43107,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041542
+    },
+    {
+      "query_id": 43107,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.820666
+    },
+    {
+      "query_id": 43107,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.809875
+    },
+    {
+      "query_id": 43107,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.788125
+    },
+    {
+      "query_id": 63201,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.831208
+    },
+    {
+      "query_id": 63201,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.788958
+    },
+    {
+      "query_id": 63201,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.788458
+    },
+    {
+      "query_id": 63201,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.036416
+    },
+    {
+      "query_id": 12985,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.786208
+    },
+    {
+      "query_id": 12985,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.80225
+    },
+    {
+      "query_id": 12985,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03925
+    },
+    {
+      "query_id": 12985,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.828542
+    },
+    {
+      "query_id": 10858,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.879458
+    },
+    {
+      "query_id": 10858,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.032667
+    },
+    {
+      "query_id": 10858,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.841167
+    },
+    {
+      "query_id": 10858,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.773667
+    },
+    {
+      "query_id": 37707,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.042292
+    },
+    {
+      "query_id": 37707,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.872417
+    },
+    {
+      "query_id": 37707,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.797
+    },
+    {
+      "query_id": 37707,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.787416
+    },
+    {
+      "query_id": 9203,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.804583
+    },
+    {
+      "query_id": 9203,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.786625
+    },
+    {
+      "query_id": 9203,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.831583
+    },
+    {
+      "query_id": 9203,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.030583
+    },
+    {
+      "query_id": 10968,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.780584
+    },
+    {
+      "query_id": 10968,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.797709
+    },
+    {
+      "query_id": 10968,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.030666
+    },
+    {
+      "query_id": 10968,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.832
+    },
+    {
+      "query_id": 37409,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.800125
+    },
+    {
+      "query_id": 37409,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.046834
+    },
+    {
+      "query_id": 37409,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.840083
+    },
+    {
+      "query_id": 37409,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.785542
+    },
+    {
+      "query_id": 69529,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045667
+    },
+    {
+      "query_id": 69529,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.837083
+    },
+    {
+      "query_id": 69529,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.804042
+    },
+    {
+      "query_id": 69529,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801
+    },
+    {
+      "query_id": 83955,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.85375
+    },
+    {
+      "query_id": 83955,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.7995
+    },
+    {
+      "query_id": 83955,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.805542
+    },
+    {
+      "query_id": 83955,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.049
+    },
+    {
+      "query_id": 23871,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.826417
+    },
+    {
+      "query_id": 23871,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.802917
+    },
+    {
+      "query_id": 23871,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.036625
+    },
+    {
+      "query_id": 23871,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.863666
+    },
+    {
+      "query_id": 74622,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.802666
+    },
+    {
+      "query_id": 74622,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.041709
+    },
+    {
+      "query_id": 74622,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.843458
+    },
+    {
+      "query_id": 74622,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.8435
+    },
+    {
+      "query_id": 99365,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.073542
+    },
+    {
+      "query_id": 99365,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.889
+    },
+    {
+      "query_id": 99365,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.827
+    },
+    {
+      "query_id": 99365,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.828084
+    },
+    {
+      "query_id": 82739,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.853959
+    },
+    {
+      "query_id": 82739,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.7965
+    },
+    {
+      "query_id": 82739,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.798375
+    },
+    {
+      "query_id": 82739,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.053791
+    },
+    {
+      "query_id": 359,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.779959
+    },
+    {
+      "query_id": 359,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.806625
+    },
+    {
+      "query_id": 359,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.047208
+    },
+    {
+      "query_id": 359,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.859041
+    },
+    {
+      "query_id": 67180,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.818958
+    },
+    {
+      "query_id": 67180,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039334
+    },
+    {
+      "query_id": 67180,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.821375
+    },
+    {
+      "query_id": 67180,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.790875
+    },
+    {
+      "query_id": 15494,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.038334
+    },
+    {
+      "query_id": 15494,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.810375
+    },
+    {
+      "query_id": 15494,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.815458
+    },
+    {
+      "query_id": 15494,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.795833
+    },
+    {
+      "query_id": 22666,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.806667
+    },
+    {
+      "query_id": 22666,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.788375
+    },
+    {
+      "query_id": 22666,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.823792
+    },
+    {
+      "query_id": 22666,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.028667
+    },
+    {
+      "query_id": 23349,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.783625
+    },
+    {
+      "query_id": 23349,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801292
+    },
+    {
+      "query_id": 23349,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.03425
+    },
+    {
+      "query_id": 23349,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.821208
+    },
+    {
+      "query_id": 82248,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.824833
+    },
+    {
+      "query_id": 82248,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045583
+    },
+    {
+      "query_id": 82248,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.851583
+    },
+    {
+      "query_id": 82248,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.791209
+    },
+    {
+      "query_id": 46522,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.04725
+    },
+    {
+      "query_id": 46522,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.833833
+    },
+    {
+      "query_id": 46522,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.793708
+    },
+    {
+      "query_id": 46522,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.863292
+    },
+    {
+      "query_id": 80423,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.849542
+    },
+    {
+      "query_id": 80423,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.788459
+    },
+    {
+      "query_id": 80423,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.785875
+    },
+    {
+      "query_id": 80423,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.044792
+    },
+    {
+      "query_id": 89325,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.819083
+    },
+    {
+      "query_id": 89325,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.83975
+    },
+    {
+      "query_id": 89325,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.050417
+    },
+    {
+      "query_id": 89325,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.868292
+    },
+    {
+      "query_id": 45280,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.79375
+    },
+    {
+      "query_id": 45280,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045875
+    },
+    {
+      "query_id": 45280,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.863
+    },
+    {
+      "query_id": 45280,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.824292
+    },
+    {
+      "query_id": 77071,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.053667
+    },
+    {
+      "query_id": 77071,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.84375
+    },
+    {
+      "query_id": 77071,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.795917
+    },
+    {
+      "query_id": 77071,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 2.050959
+    },
+    {
+      "query_id": 83466,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.85275
+    },
+    {
+      "query_id": 83466,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.801625
+    },
+    {
+      "query_id": 83466,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.78775
+    },
+    {
+      "query_id": 83466,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.046041
+    },
+    {
+      "query_id": 51241,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.793583
+    },
+    {
+      "query_id": 51241,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801458
+    },
+    {
+      "query_id": 51241,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.039875
+    },
+    {
+      "query_id": 51241,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.911791
+    },
+    {
+      "query_id": 34098,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.781458
+    },
+    {
+      "query_id": 34098,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033333
+    },
+    {
+      "query_id": 34098,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.809167
+    },
+    {
+      "query_id": 34098,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.815292
+    },
+    {
+      "query_id": 98475,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.061625
+    },
+    {
+      "query_id": 98475,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.868292
+    },
+    {
+      "query_id": 98475,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.832125
+    },
+    {
+      "query_id": 98475,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.800917
+    },
+    {
+      "query_id": 26079,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.8355
+    },
+    {
+      "query_id": 26079,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.831834
+    },
+    {
+      "query_id": 26079,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.87225
+    },
+    {
+      "query_id": 26079,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.042375
+    },
+    {
+      "query_id": 95398,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.80775
+    },
+    {
+      "query_id": 95398,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.806791
+    },
+    {
+      "query_id": 95398,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.050458
+    },
+    {
+      "query_id": 95398,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.885416
+    },
+    {
+      "query_id": 85401,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.795958
+    },
+    {
+      "query_id": 85401,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.04975
+    },
+    {
+      "query_id": 85401,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.843417
+    },
+    {
+      "query_id": 85401,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.791542
+    },
+    {
+      "query_id": 1517,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.032208
+    },
+    {
+      "query_id": 1517,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.801583
+    },
+    {
+      "query_id": 1517,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.772083
+    },
+    {
+      "query_id": 1517,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.798584
+    },
+    {
+      "query_id": 88735,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.914709
+    },
+    {
+      "query_id": 88735,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.806167
+    },
+    {
+      "query_id": 88735,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.794417
+    },
+    {
+      "query_id": 88735,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.054416
+    },
+    {
+      "query_id": 80978,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.829208
+    },
+    {
+      "query_id": 80978,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.835375
+    },
+    {
+      "query_id": 80978,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.046375
+    },
+    {
+      "query_id": 80978,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.870292
+    },
+    {
+      "query_id": 94407,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.805292
+    },
+    {
+      "query_id": 94407,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.0565
+    },
+    {
+      "query_id": 94407,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.858708
+    },
+    {
+      "query_id": 94407,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.817
+    },
+    {
+      "query_id": 89967,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.057417
+    },
+    {
+      "query_id": 89967,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.856875
+    },
+    {
+      "query_id": 89967,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.8065
+    },
+    {
+      "query_id": 89967,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.801625
+    },
+    {
+      "query_id": 49043,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.840625
+    },
+    {
+      "query_id": 49043,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.786042
+    },
+    {
+      "query_id": 49043,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.786375
+    },
+    {
+      "query_id": 49043,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.045791
+    },
+    {
+      "query_id": 6938,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.776791
+    },
+    {
+      "query_id": 6938,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.779
+    },
+    {
+      "query_id": 6938,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.030625
+    },
+    {
+      "query_id": 6938,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.818708
+    },
+    {
+      "query_id": 10897,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.78075
+    },
+    {
+      "query_id": 10897,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.031084
+    },
+    {
+      "query_id": 10897,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.802708
+    },
+    {
+      "query_id": 10897,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.775125
+    },
+    {
+      "query_id": 12563,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.035041
+    },
+    {
+      "query_id": 12563,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.804958
+    },
+    {
+      "query_id": 12563,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.840667
+    },
+    {
+      "query_id": 12563,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.776458
+    },
+    {
+      "query_id": 13121,
+      "mode": "misrouted_fallback",
+      "correct": true,
+      "milliseconds": 1.814125
+    },
+    {
+      "query_id": 13121,
+      "mode": "flat",
+      "correct": true,
+      "milliseconds": 1.771292
+    },
+    {
+      "query_id": 13121,
+      "mode": "subject_filtered",
+      "correct": true,
+      "milliseconds": 1.786291
+    },
+    {
+      "query_id": 13121,
+      "mode": "misrouted",
+      "correct": false,
+      "milliseconds": 0.033791
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "unix_time": 1793522885.798568,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "f2b1a32a6d93a59fc72fa6b6356d12424cb88d0c",
+  "role": "teacher",
+  "size": "1.7B",
+  "seed": 22,
+  "config": {
+    "model": "research/models/1.7B",
+    "train": true,
+    "fine_tune_type": "lora",
+    "optimizer": "adam",
+    "optimizer_config": {
+      "adam": {},
+      "adamw": {},
+      "muon": {},
+      "sgd": {},
+      "adafactor": {}
+    },
+    "data": "research/datasets/policy",
+    "seed": 22,
+    "num_layers": 4,
+    "batch_size": 1,
+    "iters": 120,
+    "val_batches": 8,
+    "learning_rate": 0.0001,
+    "steps_per_report": 20,
+    "steps_per_eval": 60,
+    "resume_adapter_file": null,
+    "adapter_path": "research/runs/practical/teacher-22",
+    "save_every": 60,
+    "test": false,
+    "test_batches": 500,
+    "max_seq_length": 384,
+    "config": null,
+    "grad_checkpoint": true,
+    "grad_accumulation_steps": 1,
+    "clear_cache_threshold": 0,
+    "lr_schedule": null,
+    "lora_parameters": {
+      "rank": 8,
+      "dropout": 0.0,
+      "scale": 20.0
+    },
+    "mask_prompt": true,
+    "report_to": null,
+    "project_name": null,
+    "trust_remote_code": false
+  },
+  "dataset_sha256": "5d03bb2bbf0055e223acd65f87e025f96d756c48765ccfe28ec2c507a76252e9",
+  "training": [
+    {
+      "iteration": 20,
+      "train_loss": 0.5501594543457031,
+      "learning_rate": 9.999999747378752e-05,
+      "iterations_per_second": 1.2267965960614762,
+      "tokens_per_second": 26.74416579414018,
+      "trained_tokens": 436,
+      "peak_memory": 1.559422844
+    },
+    {
+      "iteration": 40,
+      "train_loss": 0.24632763862609863,
+      "learning_rate": 9.999999747378752e-05,
+      "iterations_per_second": 1.2513883435715887,
+      "tokens_per_second": 27.342835307039213,
+      "trained_tokens": 873,
+      "peak_memory": 1.559422844
+    },
+    {
+      "iteration": 60,
+      "train_loss": 0.09809239506721497,
+      "learning_rate": 9.999999747378752e-05,
+      "iterations_per_second": 1.2922034764273205,
+      "tokens_per_second": 27.523934047901925,
+      "trained_tokens": 1299,
+      "peak_memory": 1.559422844
+    },
+    {
+      "iteration": 80,
+      "train_loss": 0.02276938557624817,
+      "learning_rate": 9.999999747378752e-05,
+      "iterations_per_second": 1.3003866081919984,
+      "tokens_per_second": 28.933602032271963,
+      "trained_tokens": 1744,
+      "peak_memory": 1.56440358
+    },
+    {
+      "iteration": 100,
+      "train_loss": 0.020503947138786317,
+      "learning_rate": 9.999999747378752e-05,
+      "iterations_per_second": 1.2672196303404215,
+      "tokens_per_second": 27.62538794142119,
+      "trained_tokens": 2180,
+      "peak_memory": 1.56440358
+    },
+    {
+      "iteration": 120,
+      "train_loss": 0.025744327902793886,
+      "learning_rate": 9.999999747378752e-05,
+      "iterations_per_second": 1.244622734040399,
+      "tokens_per_second": 26.5104642350605,
+      "trained_tokens": 2606,
+      "peak_memory": 1.56440358
+    }
+  ],
+  "validation": [
+    {
+      "iteration": 0,
+      "val_loss": 4.13386869430542,
+      "val_time": 4.7834482500038575
+    },
+    {
+      "iteration": 59,
+      "val_loss": 0.1603173166513443,
+      "val_time": 4.4954709589947015
+    },
+    {
+      "iteration": 119,
+      "val_loss": 0.011110969819128513,
+      "val_time": 4.621736500004772
+    }
+  ],
+  "seconds": 110.59733045900066,
+  "mlx_peak_allocated_bytes": 1564403580,
+  "adapter_sha256": "3df59299ab0e0d6985dfd99d10579252abb45f07372c406520b0bca6ba02e544",
+  "status": "complete"
+}

@@ -3,6 +3,7 @@ import json
 import unittest
 
 from research.policy_data import DATA, read_cases, rule_controller, score
+from research.format_repair import repair_output
 
 
 class PolicyBenchmarkTests(unittest.TestCase):
@@ -30,6 +31,12 @@ class PolicyBenchmarkTests(unittest.TestCase):
         self.assertFalse(score('{"action":"answer","input":"Tern voltage"}', target)["correct"])
         self.assertFalse(score('{"action":"search","input":"Tern voltage","extra":1}', target)["valid_json"])
         self.assertTrue(score('{"action":"search","input":"  TERN voltage  "}', target)["correct"])
+
+    def test_format_repair_never_invents_missing_facts_or_citations(self):
+        target = {"action": "answer", "input": "1060 [C1]"}
+        self.assertTrue(score(repair_output('```json\n{"action":"answer","input":"1060(C1)"}\n```'), target)["correct"])
+        self.assertFalse(score(repair_output('{"action":"answer","input":"1060"}'), target)["correct"])
+        self.assertFalse(score(repair_output('{"action":"calculate","input":"1060 [C1]"}'), target)["correct"])
 
 
 if __name__ == "__main__":

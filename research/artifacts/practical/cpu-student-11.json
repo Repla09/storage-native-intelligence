@@ -1,0 +1,17 @@
+{
+  "unix_time": 1793525070.399914,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+  "name": "cpu-student-11",
+  "status": "incomplete_cpu_probe",
+  "device": "Device(cpu, 0)",
+  "planned_cases": 32,
+  "completed_cases": 0,
+  "count": 32,
+  "correct": null,
+  "records": [],
+  "total_seconds": 217,
+  "process_peak_rss_bytes": null,
+  "note": "Original CPU probe interrupted after observed elapsed time; no first batch or accuracy report completed. Native sample confirmed QuantizedMatmul::eval_cpu. No CPU accuracy, peak RSS or successful-deployment claim. A post-hoc bounded timeout is provided for future reproduction."
+}

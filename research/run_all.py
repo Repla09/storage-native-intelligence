@@ -64,7 +64,7 @@ def main():
                 args += ["--seed", str(seed)]
             run(args, f"citation-{name}.log", root / f"practical/evaluation-{name}-citation_permutation.json")
     run(["research.cpu_validate"], "cpu-validate.log", root / "practical/cpu-student-11.json")
-    print("All experiments complete.", flush=True)
+    print("Scheduled runs finished. Inspect outcome/status fields, including any incomplete CPU probe.", flush=True)
 
 
 if __name__ == "__main__":

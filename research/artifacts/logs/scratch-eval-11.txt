@@ -1,0 +1,5 @@
+11 indexed 1024 / 1024
+11 full 159 / 1024
+11 random 19 / 1024
+11 counterfactual 1024 / 1024
+11 none 13 / 1024

@@ -1,0 +1,1866 @@
+{
+  "practical": {
+    "base_teacher": {
+      "mean": 0.2375,
+      "seed_accuracies": [
+        0.2375
+      ],
+      "seed_sd": null,
+      "cluster_bootstrap_95": [
+        0.175,
+        0.30625
+      ],
+      "unique_cases": 160,
+      "seed_count": 1,
+      "individual_wilson_95": [
+        [
+          0.1782035847518699,
+          0.3091056677131703
+        ]
+      ],
+      "valid_json": 0.975,
+      "action_accuracy": 0.63125,
+      "exact_given_valid_json": 0.24358974358974358,
+      "exploratory_format_repair": {
+        "mean": 0.36875,
+        "seed_accuracies": [
+          0.36875
+        ],
+        "seed_sd": null,
+        "cluster_bootstrap_95": [
+          0.29375,
+          0.44375
+        ],
+        "unique_cases": 160,
+        "seed_count": 1,
+        "individual_wilson_95": [
+          [
+            0.29788732865330075,
+            0.44576729757921946
+          ]
+        ]
+      },
+      "mlx_peak_allocated_bytes": [
+        1643306464
+      ],
+      "amortized_batch_seconds_per_case": [
+        1.01116707186211
+      ],
+      "partitions": {
+        "iid": {
+          "mean": 0.25,
+          "seed_accuracies": [
+            0.25
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.1625,
+            0.35
+          ],
+          "unique_cases": 80,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.16806231857542375,
+              0.3548467461923397
+            ]
+          ]
+        },
+        "ood": {
+          "mean": 0.225,
+          "seed_accuracies": [
+            0.225
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.1375,
+            0.3125
+          ],
+          "unique_cases": 80,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.14733207340846635,
+              0.3278678978360735
+            ]
+          ]
+        }
+      },
+      "categories": {
+        "arithmetic": {
+          "mean": 1.0,
+          "seed_accuracies": [
+            1.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.8388748419471806,
+              1.0
+            ]
+          ]
+        },
+        "calculated": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "coding": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "conflict": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "exhausted": {
+          "mean": 0.9,
+          "seed_accuracies": [
+            0.9
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.75,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.6989663547715128,
+              0.9721335187862319
+            ]
+          ]
+        },
+        "follow_reference": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "missing": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "supported": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        }
+      }
+    },
+    "base_student": {
+      "mean": 0.0,
+      "seed_accuracies": [
+        0.0
+      ],
+      "seed_sd": null,
+      "cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "unique_cases": 160,
+      "seed_count": 1,
+      "individual_wilson_95": [
+        [
+          0.0,
+          0.02344619517150519
+        ]
+      ],
+      "valid_json": 0.0,
+      "action_accuracy": 0.0,
+      "exact_given_valid_json": null,
+      "exploratory_format_repair": {
+        "mean": 0.1,
+        "seed_accuracies": [
+          0.1
+        ],
+        "seed_sd": null,
+        "cluster_bootstrap_95": [
+          0.05625,
+          0.15
+        ],
+        "unique_cases": 160,
+        "seed_count": 1,
+        "individual_wilson_95": [
+          [
+            0.06249443583333063,
+            0.15626252030387355
+          ]
+        ]
+      },
+      "mlx_peak_allocated_bytes": [
+        880612838
+      ],
+      "amortized_batch_seconds_per_case": [
+        0.36770495679993476
+      ],
+      "partitions": {
+        "iid": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 80,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.0458181295355271
+            ]
+          ]
+        },
+        "ood": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 80,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.0458181295355271
+            ]
+          ]
+        }
+      },
+      "categories": {
+        "arithmetic": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "calculated": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "coding": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "conflict": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "exhausted": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "follow_reference": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "missing": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "supported": {
+          "mean": 0.0,
+          "seed_accuracies": [
+            0.0
+          ],
+          "seed_sd": null,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 1,
+          "individual_wilson_95": [
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        }
+      }
+    },
+    "adapted_teacher": {
+      "mean": 0.7937499999999998,
+      "seed_accuracies": [
+        0.75625,
+        0.73125,
+        0.89375
+      ],
+      "seed_sd": 0.08750000000000005,
+      "cluster_bootstrap_95": [
+        0.6979166666666666,
+        0.8916666666666667
+      ],
+      "unique_cases": 160,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.6842262061492823,
+          0.8162576188253212
+        ],
+        [
+          0.6577316340908198,
+          0.7939245006423591
+        ],
+        [
+          0.8364379048857311,
+          0.9325982164167086
+        ]
+      ],
+      "valid_json": 1.0,
+      "action_accuracy": 0.8083333333333333,
+      "exact_given_valid_json": 0.7937499999999998,
+      "exploratory_format_repair": {
+        "mean": 0.7937499999999998,
+        "seed_accuracies": [
+          0.75625,
+          0.73125,
+          0.89375
+        ],
+        "seed_sd": 0.08750000000000005,
+        "cluster_bootstrap_95": [
+          0.6979166666666666,
+          0.8916666666666667
+        ],
+        "unique_cases": 160,
+        "seed_count": 3,
+        "individual_wilson_95": [
+          [
+            0.6842262061492823,
+            0.8162576188253212
+          ],
+          [
+            0.6577316340908198,
+            0.7939245006423591
+          ],
+          [
+            0.8364379048857311,
+            0.9325982164167086
+          ]
+        ]
+      },
+      "mlx_peak_allocated_bytes": [
+        1786109424,
+        1786109440,
+        1786109428
+      ],
+      "amortized_batch_seconds_per_case": [
+        0.7761951197688177,
+        0.7885142177252419,
+        0.7715278153560575
+      ],
+      "partitions": {
+        "iid": {
+          "mean": 0.9041666666666667,
+          "seed_accuracies": [
+            0.8875,
+            0.8625,
+            0.9625
+          ],
+          "seed_sd": 0.05204164998665332,
+          "cluster_bootstrap_95": [
+            0.825,
+            0.9666666666666667
+          ],
+          "unique_cases": 80,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.7998178190762713,
+              0.9396731305336952
+            ],
+            [
+              0.7703289993301339,
+              0.9214528567566089
+            ],
+            [
+              0.8954527990995489,
+              0.9871654310800886
+            ]
+          ]
+        },
+        "ood": {
+          "mean": 0.6833333333333332,
+          "seed_accuracies": [
+            0.625,
+            0.6,
+            0.825
+          ],
+          "seed_sd": 0.12332207155790617,
+          "cluster_bootstrap_95": [
+            0.5416666666666666,
+            0.825
+          ],
+          "unique_cases": 80,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.5154872546314301,
+              0.7230582129846882
+            ],
+            [
+              0.4904546500516039,
+              0.7003817240412906
+            ],
+            [
+              0.7274245802116865,
+              0.8927936355902206
+            ]
+          ]
+        }
+      },
+      "categories": {
+        "arithmetic": {
+          "mean": 0.65,
+          "seed_accuracies": [
+            0.5,
+            0.75,
+            0.7
+          ],
+          "seed_sd": 0.1322875655532295,
+          "cluster_bootstrap_95": [
+            0.4166666666666667,
+            0.8666666666666667
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.531299122381256,
+              0.8881382985923343
+            ],
+            [
+              0.4810271816464765,
+              0.8545227551323956
+            ]
+          ]
+        },
+        "calculated": {
+          "mean": 0.9833333333333334,
+          "seed_accuracies": [
+            1.0,
+            0.95,
+            1.0
+          ],
+          "seed_sd": 0.028867513459481315,
+          "cluster_bootstrap_95": [
+            0.9,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.763868806553258,
+              0.9911185511992047
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ]
+          ]
+        },
+        "coding": {
+          "mean": 0.43333333333333335,
+          "seed_accuracies": [
+            0.3,
+            0.0,
+            1.0
+          ],
+          "seed_sd": 0.5131601439446883,
+          "cluster_bootstrap_95": [
+            0.0,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.1454772448676043,
+              0.5189728183535235
+            ],
+            [
+              0.0,
+              0.16112515805281938
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ]
+          ]
+        },
+        "conflict": {
+          "mean": 0.7333333333333334,
+          "seed_accuracies": [
+            0.85,
+            0.65,
+            0.7
+          ],
+          "seed_sd": 0.10408329997330662,
+          "cluster_bootstrap_95": [
+            0.5166666666666667,
+            0.9166666666666666
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.6395811352592431,
+              0.9476312541037835
+            ],
+            [
+              0.43285427668523624,
+              0.818808175898918
+            ],
+            [
+              0.4810271816464765,
+              0.8545227551323956
+            ]
+          ]
+        },
+        "exhausted": {
+          "mean": 1.0,
+          "seed_accuracies": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "seed_sd": 0.0,
+          "cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ]
+          ]
+        },
+        "follow_reference": {
+          "mean": 1.0,
+          "seed_accuracies": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "seed_sd": 0.0,
+          "cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ]
+          ]
+        },
+        "missing": {
+          "mean": 0.9,
+          "seed_accuracies": [
+            0.95,
+            1.0,
+            0.75
+          ],
+          "seed_sd": 0.1322875655532295,
+          "cluster_bootstrap_95": [
+            0.7,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.763868806553258,
+              0.9911185511992047
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.531299122381256,
+              0.8881382985923343
+            ]
+          ]
+        },
+        "supported": {
+          "mean": 0.65,
+          "seed_accuracies": [
+            0.45,
+            0.5,
+            1.0
+          ],
+          "seed_sd": 0.30413812651491096,
+          "cluster_bootstrap_95": [
+            0.3333333333333333,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.2581978582556243,
+              0.6579146575496577
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ]
+          ]
+        }
+      }
+    },
+    "distilled_student": {
+      "mean": 0.5104166666666666,
+      "seed_accuracies": [
+        0.58125,
+        0.5125,
+        0.4375
+      ],
+      "seed_sd": 0.07189764136140585,
+      "cluster_bootstrap_95": [
+        0.4166666666666667,
+        0.6041666666666666
+      ],
+      "unique_cases": 160,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.5037778324249305,
+          0.6549121608596999
+        ],
+        [
+          0.43566953810500403,
+          0.5887443070157083
+        ],
+        [
+          0.3629909872161968,
+          0.5149397871802415
+        ]
+      ],
+      "valid_json": 0.99375,
+      "action_accuracy": 0.5875,
+      "exact_given_valid_json": 0.5136268343815513,
+      "exploratory_format_repair": {
+        "mean": 0.5104166666666666,
+        "seed_accuracies": [
+          0.58125,
+          0.5125,
+          0.4375
+        ],
+        "seed_sd": 0.07189764136140585,
+        "cluster_bootstrap_95": [
+          0.4166666666666667,
+          0.6041666666666666
+        ],
+        "unique_cases": 160,
+        "seed_count": 3,
+        "individual_wilson_95": [
+          [
+            0.5037778324249305,
+            0.6549121608596999
+          ],
+          [
+            0.43566953810500403,
+            0.5887443070157083
+          ],
+          [
+            0.3629909872161968,
+            0.5149397871802415
+          ]
+        ]
+      },
+      "mlx_peak_allocated_bytes": [
+        921030860,
+        921030868,
+        921030832
+      ],
+      "amortized_batch_seconds_per_case": [
+        0.30165931486953923,
+        0.3194422567685251,
+        0.3031249468809619
+      ],
+      "partitions": {
+        "iid": {
+          "mean": 0.8333333333333334,
+          "seed_accuracies": [
+            0.925,
+            0.7,
+            0.875
+          ],
+          "seed_sd": 0.11814539065631526,
+          "cluster_bootstrap_95": [
+            0.7,
+            0.9375
+          ],
+          "unique_cases": 80,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.8458798391878072,
+              0.9651747507069949
+            ],
+            [
+              0.5923184607866026,
+              0.7893542873991866
+            ],
+            [
+              0.7849719790084033,
+              0.9306644238399513
+            ]
+          ]
+        },
+        "ood": {
+          "mean": 0.1875,
+          "seed_accuracies": [
+            0.2375,
+            0.325,
+            0.0
+          ],
+          "seed_sd": 0.1681703005884214,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.35
+          ],
+          "unique_cases": 80,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.15764672866774618,
+              0.34140778933840543
+            ],
+            [
+              0.2324416184435817,
+              0.4335947268938527
+            ],
+            [
+              0.0,
+              0.0458181295355271
+            ]
+          ]
+        }
+      },
+      "categories": {
+        "arithmetic": {
+          "mean": 0.5,
+          "seed_accuracies": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "seed_sd": 0.0,
+          "cluster_bootstrap_95": [
+            0.3,
+            0.7
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          ]
+        },
+        "calculated": {
+          "mean": 0.8166666666666668,
+          "seed_accuracies": [
+            0.95,
+            1.0,
+            0.5
+          ],
+          "seed_sd": 0.2753785273643051,
+          "cluster_bootstrap_95": [
+            0.5,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.763868806553258,
+              0.9911185511992047
+            ],
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          ]
+        },
+        "coding": {
+          "mean": 0.48333333333333334,
+          "seed_accuracies": [
+            0.2,
+            0.75,
+            0.5
+          ],
+          "seed_sd": 0.27537852736430507,
+          "cluster_bootstrap_95": [
+            0.16666666666666666,
+            0.8
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.08065766257979806,
+              0.41601743225189364
+            ],
+            [
+              0.531299122381256,
+              0.8881382985923343
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          ]
+        },
+        "conflict": {
+          "mean": 0.3666666666666667,
+          "seed_accuracies": [
+            0.5,
+            0.1,
+            0.5
+          ],
+          "seed_sd": 0.23094010767585033,
+          "cluster_bootstrap_95": [
+            0.1,
+            0.65
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.027866481213768224,
+              0.3010336452284873
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          ]
+        },
+        "exhausted": {
+          "mean": 0.5,
+          "seed_accuracies": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "seed_sd": 0.0,
+          "cluster_bootstrap_95": [
+            0.3,
+            0.7
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          ]
+        },
+        "follow_reference": {
+          "mean": 0.5,
+          "seed_accuracies": [
+            1.0,
+            0.0,
+            0.5
+          ],
+          "seed_sd": 0.5,
+          "cluster_bootstrap_95": [
+            0.0,
+            1.0
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.8388748419471806,
+              1.0
+            ],
+            [
+              0.0,
+              0.16112515805281938
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          ]
+        },
+        "missing": {
+          "mean": 0.26666666666666666,
+          "seed_accuracies": [
+            0.5,
+            0.3,
+            0.0
+          ],
+          "seed_sd": 0.2516611478423583,
+          "cluster_bootstrap_95": [
+            0.0,
+            0.55
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.1454772448676043,
+              0.5189728183535235
+            ],
+            [
+              0.0,
+              0.16112515805281938
+            ]
+          ]
+        },
+        "supported": {
+          "mean": 0.65,
+          "seed_accuracies": [
+            0.5,
+            0.95,
+            0.5
+          ],
+          "seed_sd": 0.25980762113533157,
+          "cluster_bootstrap_95": [
+            0.35,
+            0.95
+          ],
+          "unique_cases": 20,
+          "seed_count": 3,
+          "individual_wilson_95": [
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ],
+            [
+              0.763868806553258,
+              0.9911185511992047
+            ],
+            [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          ]
+        }
+      }
+    },
+    "deterministic_state_rules": {
+      "correct": 160,
+      "count": 160,
+      "wilson_95": [
+        0.9765538048284949,
+        1.0
+      ],
+      "seconds_per_case": 9.008074994198977e-06,
+      "outputs": [
+        "{\"action\": \"answer\", \"input\": \"499 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0001Sora archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"19*6+18\"}",
+        "{\"action\": \"answer\", \"input\": \"1060 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0007 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"890 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0009Neri archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"38*4+9\"}",
+        "{\"action\": \"answer\", \"input\": \"68 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0015 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"901 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0017Tern capacity\"}",
+        "{\"action\": \"calculate\", \"input\": \"70*12+26\"}",
+        "{\"action\": \"answer\", \"input\": \"340 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0023 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"205 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0025Sora interval\"}",
+        "{\"action\": \"calculate\", \"input\": \"79*15+2\"}",
+        "{\"action\": \"answer\", \"input\": \"509 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"request_timeout_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0031 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"687 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0033Luma interval\"}",
+        "{\"action\": \"calculate\", \"input\": \"67*18+3\"}",
+        "{\"action\": \"answer\", \"input\": \"258 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"wait_limit_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0039 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"435 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0041Luma voltage\"}",
+        "{\"action\": \"calculate\", \"input\": \"76*5+21\"}",
+        "{\"action\": \"answer\", \"input\": \"740 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0047 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"721 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0049Luma interval\"}",
+        "{\"action\": \"calculate\", \"input\": \"14*12+27\"}",
+        "{\"action\": \"answer\", \"input\": \"759 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0055 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"883 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0057Sora archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"14*5+5\"}",
+        "{\"action\": \"answer\", \"input\": \"1387 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"request_timeout_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0063 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"580 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0065Luma voltage\"}",
+        "{\"action\": \"calculate\", \"input\": \"57*5+4\"}",
+        "{\"action\": \"answer\", \"input\": \"342 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0071 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"130 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0073Sora archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"53*8+23\"}",
+        "{\"action\": \"answer\", \"input\": \"171 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"wait_limit_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0079 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"661 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0081Neri capacity\"}",
+        "{\"action\": \"calculate\", \"input\": \"11*5+29\"}",
+        "{\"action\": \"answer\", \"input\": \"532 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"deadline_ticks [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0087 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"526 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0089Sora archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"27*10+10\"}",
+        "{\"action\": \"answer\", \"input\": \"372 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"deadline_ticks [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0095 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"687 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0097Neri voltage\"}",
+        "{\"action\": \"calculate\", \"input\": \"65*10+13\"}",
+        "{\"action\": \"answer\", \"input\": \"575 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"wait_limit_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0103 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"270 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0105Sora archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"85*9+24\"}",
+        "{\"action\": \"answer\", \"input\": \"337 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"wait_limit_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0111 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"204 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0113Tern capacity\"}",
+        "{\"action\": \"calculate\", \"input\": \"22*15+4\"}",
+        "{\"action\": \"answer\", \"input\": \"352 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"request_timeout_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0119 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"487 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0121Luma archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"42*10+8\"}",
+        "{\"action\": \"answer\", \"input\": \"1140 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"request_timeout_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0127 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"439 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0129Neri interval\"}",
+        "{\"action\": \"calculate\", \"input\": \"48*14+20\"}",
+        "{\"action\": \"answer\", \"input\": \"818 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"request_timeout_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0135 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"661 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0137Tern archive_code\"}",
+        "{\"action\": \"calculate\", \"input\": \"36*15+1\"}",
+        "{\"action\": \"answer\", \"input\": \"1246 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0143 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"536 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0145Tern voltage\"}",
+        "{\"action\": \"calculate\", \"input\": \"76*12+15\"}",
+        "{\"action\": \"answer\", \"input\": \"1506 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"timeout_budget_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0151 voltage\"}",
+        "{\"action\": \"answer\", \"input\": \"359 [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"Test0153Luma voltage\"}",
+        "{\"action\": \"calculate\", \"input\": \"37*12+16\"}",
+        "{\"action\": \"answer\", \"input\": \"363 [C1]\"}",
+        "{\"action\": \"abstain\", \"input\": \"conflicting evidence\"}",
+        "{\"action\": \"abstain\", \"input\": \"insufficient evidence\"}",
+        "{\"action\": \"answer\", \"input\": \"request_timeout_ms [S1]\"}",
+        "{\"action\": \"search\", \"input\": \"InstrumentTest0159 voltage\"}"
+      ]
+    }
+  },
+  "paired_differences": {
+    "teacher_adaptation": {
+      "mean_difference": 0.55625,
+      "paired_cluster_bootstrap_95": [
+        0.44375,
+        0.6729687499999993
+      ]
+    },
+    "student_distillation": {
+      "mean_difference": 0.5104166666666666,
+      "paired_cluster_bootstrap_95": [
+        0.4166666666666667,
+        0.6041666666666666
+      ]
+    },
+    "student_minus_teacher": {
+      "mean_difference": -0.2833333333333333,
+      "paired_cluster_bootstrap_95": [
+        -0.44375,
+        -0.14375
+      ],
+      "retention_margin": -0.05,
+      "retention_supported": false
+    }
+  },
+  "citation_diagnostic": {
+    "base_teacher": {
+      "mean": 0.0,
+      "seed_accuracies": [
+        0.0
+      ],
+      "seed_sd": null,
+      "cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "unique_cases": 40,
+      "seed_count": 1,
+      "individual_wilson_95": [
+        [
+          0.0,
+          0.08762160119728664
+        ]
+      ],
+      "value_correct_ignoring_citation": 0.2,
+      "primary_same_cases_mean": 0.0,
+      "primary_same_cases_95": [
+        0.0,
+        0.0
+      ],
+      "paired_change_from_primary_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "base_student": {
+      "mean": 0.0,
+      "seed_accuracies": [
+        0.0
+      ],
+      "seed_sd": null,
+      "cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "unique_cases": 40,
+      "seed_count": 1,
+      "individual_wilson_95": [
+        [
+          0.0,
+          0.08762160119728664
+        ]
+      ],
+      "value_correct_ignoring_citation": 0.5,
+      "primary_same_cases_mean": 0.0,
+      "primary_same_cases_95": [
+        0.0,
+        0.0
+      ],
+      "paired_change_from_primary_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "adapted_teacher": {
+      "mean": 0.5166666666666666,
+      "seed_accuracies": [
+        0.35,
+        0.25,
+        0.95
+      ],
+      "seed_sd": 0.37859388972001823,
+      "cluster_bootstrap_95": [
+        0.2,
+        0.925
+      ],
+      "unique_cases": 40,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.2213452887317629,
+          0.5049411916274231
+        ],
+        [
+          0.14187118639096302,
+          0.40193961420768026
+        ],
+        [
+          0.8349612263085903,
+          0.9861793326138516
+        ]
+      ],
+      "value_correct_ignoring_citation": 0.5166666666666667,
+      "primary_same_cases_mean": 0.5416666666666666,
+      "primary_same_cases_95": [
+        0.20833333333333334,
+        1.0
+      ],
+      "paired_change_from_primary_95": [
+        -0.075,
+        0.0
+      ]
+    },
+    "distilled_student": {
+      "mean": 0.65,
+      "seed_accuracies": [
+        0.65,
+        0.8,
+        0.5
+      ],
+      "seed_sd": 0.15000000000000002,
+      "cluster_bootstrap_95": [
+        0.4583333333333333,
+        0.825
+      ],
+      "unique_cases": 40,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.49505880837257693,
+          0.7786547112682372
+        ],
+        [
+          0.652426936536005,
+          0.895000102745623
+        ],
+        [
+          0.35199526933465386,
+          0.6480047306653461
+        ]
+      ],
+      "value_correct_ignoring_citation": 0.65,
+      "primary_same_cases_mean": 0.5666666666666667,
+      "primary_same_cases_95": [
+        0.3,
+        0.825
+      ],
+      "paired_change_from_primary_95": [
+        -0.1,
+        0.3
+      ]
+    },
+    "deterministic_state_rules": {
+      "correct": 40,
+      "count": 40
+    }
+  },
+  "cpu_check": {
+    "unix_time": 1793525070.399914,
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+    "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+    "name": "cpu-student-11",
+    "status": "incomplete_cpu_probe",
+    "device": "Device(cpu, 0)",
+    "planned_cases": 32,
+    "completed_cases": 0,
+    "count": 32,
+    "correct": null,
+    "total_seconds": 217,
+    "process_peak_rss_bytes": null,
+    "note": "Original CPU probe interrupted after observed elapsed time; no first batch or accuracy report completed. Native sample confirmed QuantizedMatmul::eval_cpu. No CPU accuracy, peak RSS or successful-deployment claim. A post-hoc bounded timeout is provided for future reproduction."
+  },
+  "scratch": {
+    "indexed": {
+      "mean": 1.0,
+      "seed_accuracies": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed_sd": 0.0,
+      "cluster_bootstrap_95": [
+        1.0,
+        1.0
+      ],
+      "unique_cases": 1024,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ],
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ],
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "full": {
+      "mean": 0.14029947916666666,
+      "seed_accuracies": [
+        0.1552734375,
+        0.1240234375,
+        0.1416015625
+      ],
+      "seed_sd": 0.015665637259786414,
+      "cluster_bootstrap_95": [
+        0.1181640625,
+        0.162109375
+      ],
+      "unique_cases": 1024,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.13438364853806295,
+          0.17873999135671492
+        ],
+        [
+          0.1052293027800275,
+          0.14562792486725146
+        ],
+        [
+          0.12158506511779174,
+          0.16429701941870536
+        ]
+      ]
+    },
+    "random": {
+      "mean": 0.0185546875,
+      "seed_accuracies": [
+        0.0185546875,
+        0.0185546875,
+        0.0185546875
+      ],
+      "seed_sd": 0.0,
+      "cluster_bootstrap_95": [
+        0.0107421875,
+        0.02734375
+      ],
+      "unique_cases": 1024,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.011910267656436976,
+          0.02879781865553318
+        ],
+        [
+          0.011910267656436976,
+          0.02879781865553318
+        ],
+        [
+          0.011910267656436976,
+          0.02879781865553318
+        ]
+      ]
+    },
+    "counterfactual": {
+      "mean": 1.0,
+      "seed_accuracies": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed_sd": 0.0,
+      "cluster_bootstrap_95": [
+        1.0,
+        1.0
+      ],
+      "unique_cases": 1024,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ],
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ],
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "none": {
+      "mean": 0.014973958333333334,
+      "seed_accuracies": [
+        0.0126953125,
+        0.0166015625,
+        0.015625
+      ],
+      "seed_sd": 0.002032876952603645,
+      "cluster_bootstrap_95": [
+        0.009440104166666666,
+        0.021158854166666668
+      ],
+      "unique_cases": 1024,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.007434044913652255,
+          0.021599089101911852
+        ],
+        [
+          0.010390694646358972,
+          0.0264257409001425
+        ],
+        [
+          0.00964032654076094,
+          0.025230283623006194
+        ]
+      ]
+    },
+    "deterministic_lookup": {
+      "mean": 1.0,
+      "seed_accuracies": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed_sd": 0.0,
+      "cluster_bootstrap_95": [
+        1.0,
+        1.0
+      ],
+      "unique_cases": 1024,
+      "seed_count": 3,
+      "individual_wilson_95": [
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ],
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ],
+        [
+          0.9962625959599825,
+          1.0000000000000002
+        ]
+      ]
+    }
+  },
+  "exploratory_first_record": {
+    "count": 1024,
+    "correct": 134,
+    "scope": "Post-hoc query-blind control: return first stored value, ignoring query.",
+    "test_worlds_sha256": "666ca2445f84e057a93e7e21947fce055e18552128e4e4c473854288ac1435e2"
+  },
+  "storage": {
+    "1000": {
+      "unix_time": 1793524564.487891,
+      "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+      "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+      "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+      "rows": 1000,
+      "database_bytes": 282624,
+      "build_seconds": 0.003401791997021064,
+      "process_peak_rss_bytes": 24657920,
+      "cache": "Warm process/filesystem cache; not a cold SSD benchmark.",
+      "summary": {
+        "flat": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 0.033854,
+          "p95_ms": 0.039333
+        },
+        "subject_filtered": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 0.034229,
+          "p95_ms": 0.040916
+        },
+        "misrouted": {
+          "count": 200,
+          "correct": 0,
+          "p50_ms": 0.014728999999999999,
+          "p95_ms": 0.019667
+        },
+        "misrouted_fallback": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 0.0487295,
+          "p95_ms": 0.059208
+        }
+      }
+    },
+    "10000": {
+      "unix_time": 1793524564.699934,
+      "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+      "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+      "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+      "rows": 10000,
+      "database_bytes": 2441216,
+      "build_seconds": 0.029089958989061415,
+      "process_peak_rss_bytes": 29310976,
+      "cache": "Warm process/filesystem cache; not a cold SSD benchmark.",
+      "summary": {
+        "flat": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 0.173042,
+          "p95_ms": 0.1855
+        },
+        "subject_filtered": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 0.17325000000000002,
+          "p95_ms": 0.182
+        },
+        "misrouted": {
+          "count": 200,
+          "correct": 0,
+          "p50_ms": 0.0171665,
+          "p95_ms": 0.023083
+        },
+        "misrouted_fallback": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 0.1890835,
+          "p95_ms": 0.204333
+        }
+      }
+    },
+    "100000": {
+      "unix_time": 1793524566.2260852,
+      "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+      "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+      "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+      "rows": 100000,
+      "database_bytes": 24432640,
+      "build_seconds": 0.3806899579940364,
+      "process_peak_rss_bytes": 36569088,
+      "cache": "Warm process/filesystem cache; not a cold SSD benchmark.",
+      "summary": {
+        "flat": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 1.7816665,
+          "p95_ms": 1.831834
+        },
+        "subject_filtered": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 1.7819794999999998,
+          "p95_ms": 1.833167
+        },
+        "misrouted": {
+          "count": 200,
+          "correct": 0,
+          "p50_ms": 0.04,
+          "p95_ms": 0.057917
+        },
+        "misrouted_fallback": {
+          "count": 200,
+          "correct": 200,
+          "p50_ms": 1.809771,
+          "p95_ms": 1.881209
+        }
+      }
+    }
+  },
+  "uncertainty": "Case-and-seed paired bootstrap, 10000 replicates, fixed seed 77121; conditional on this synthetic generator and device."
+}

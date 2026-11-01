@@ -1,0 +1,22 @@
+╭─ mlx_lm.lora ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│    model           research/models/1.7B                                                                              │
+│    type            lora · 4 layers · rank 8                                                                          │
+│    dataset         research/datasets/policy                                                                          │
+│    optimizer       adam · lr 1.0e-04                                                                                 │
+│    batch · iters   1 · 120                                                                                           │
+│    max seq         384                                                                                               │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Trainable parameters: 0.072% (1.245M/1720.575M)
+  iter   train_loss     tok/s     tokens
+     1    val 4.134    4.78s
+    20    0.550 ▼       27      0.4k
+    40    0.246 ▼       27      0.9k
+    60    val 0.160    4.50s
+    60    0.098 ▼       28      1.3k
+  save  0000060_adapters.safetensors
+    80    0.023 ▼       29      1.7k
+   100    0.021 ▼       28      2.2k
+   120    val 0.011    4.62s
+   120    0.026 ▲       27      2.6k
+  save  0000120_adapters.safetensors
+train ██████████████████████████████ 100% ·   120/120

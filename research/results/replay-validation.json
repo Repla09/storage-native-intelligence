@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scope": "Clean temporary checkout containing only published artifacts, frozen datasets and analysis modules; no model download or training.",
+  "artifact_checksums_verified": true,
+  "scores_and_intervals_reconstructed_exactly": true,
+  "timing_remeasurement_excluded_from_equality": [
+    "deterministic rule timing"
+  ],
+  "seconds": 7.91189816701808
+}

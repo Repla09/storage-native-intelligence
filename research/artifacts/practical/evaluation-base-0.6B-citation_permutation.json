@@ -1,0 +1,620 @@
+{
+  "unix_time": 1793524799.326035,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+  "name": "base-0.6B",
+  "size": "0.6B",
+  "seed": null,
+  "loading_seconds": 0.767037125013303,
+  "total_seconds": 14.085844749992248,
+  "mlx_peak_allocated_bytes": 1004101980,
+  "device": "Device(gpu, 0)",
+  "dataset_sha256": "1f0a1a85d9f12a5b2a455a7633683739d65b6c8a0bdc00ba7236993a55461e20",
+  "records": [
+    {
+      "id": "test-0000",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "499 [S375]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"499\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2716822500224225,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0006",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S262]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2716822500224225,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0008",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "890 [S792]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"890 (S792)\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2716822500224225,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0014",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S984]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2716822500224225,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0016",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "901 [S718]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"901\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.167532791994745,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0022",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S539]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.167532791994745,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0024",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "205 [S917]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"205 (S917)\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.167532791994745,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0030",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S777]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = request_timeout_ms.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.167532791994745,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0032",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "687 [S639]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"Test0032Neri's archive_code is 687.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2650498330185656,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0038",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S477]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = wait_limit_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2650498330185656,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0040",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "435 [S119]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"Test0040Luma's interval is 435.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2650498330185656,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0046",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S359]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2650498330185656,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0048",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "721 [S280]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"721 (S280)\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3002249579876661,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0054",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S747]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3002249579876661,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0056",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "883 [S834]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"883 (S834)\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3002249579876661,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0062",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S207]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option for Test0062Tern SDK version 2.4 is request_timeout_ms.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3002249579876661,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0064",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "580 [S118]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"580 (S118)\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2495513329922687,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0070",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S595]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2495513329922687,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0072",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "130 [S466]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"Test0072Neri's interval is 130.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2495513329922687,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0078",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S277]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option = wait_limit_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2495513329922687,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0080",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S357]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"interval = 661\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4372977080056444,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0086",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S535]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0086Tern SDK version 2.4 is deadline_ticks.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4372977080056444,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0088",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "526 [S157]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"Test0088Neri: interval = 526.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4372977080056444,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0094",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S428]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0094Luma SDK version 2.4\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4372977080056444,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0096",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "687 [S563]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"687\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4275907079863828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0102",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S160]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0102Luma SDK version 2.4 is wait_limit_ms.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4275907079863828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0104",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "270 [S832]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"270\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4275907079863828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0110",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S216]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0110Tern SDK version 2.4 is wait_limit_ms.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4275907079863828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0112",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "204 [S885]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"204 (S885)\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.40177566598868,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0118",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S435]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0118Luma SDK version 2.4\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.40177566598868,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0120",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "487 [S146]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"interval = 487\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.40177566598868,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0126",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S564]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0126Luma SDK version 2.4\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.40177566598868,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0128",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "439 [S695]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"439 (S695)\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3409778329951223,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0134",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S935]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0134Neri SDK version 2.4\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3409778329951223,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0136",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S212]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"661\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3409778329951223,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0142",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S293]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout_budget_ms\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3409778329951223,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0144",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "536 [S994]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"Test0144Neri: capacity = 536.\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4265603329986334,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0150",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S234]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0150Luma SDK version 2.4\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4265603329986334,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0152",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "359 [S350]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"359\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4265603329986334,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0158",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S472]"
+      },
+      "output": "```json\n{\n  \"action\": \"answer\",\n  \"input\": \"timeout option in Test0158Tern SDK version 2.4\"\n}\n```",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.4265603329986334,
+      "batch_size": 4
+    }
+  ],
+  "correct": 0,
+  "count": 40,
+  "variant": "citation_permutation",
+  "evaluation_cases_sha256": "65f7b77318b254d3023e9a9074ae420a2e6a2d03fb36a571e7ebdd4b556ca706"
+}

@@ -1,0 +1,621 @@
+{
+  "unix_time": 1793524827.63806,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "protocol_sha256": "4a39c0e34dc38caf2f92ca285bf23d98c12bbb36869d5a52783f3e3e2b3fa568",
+  "git_commit": "cbfec9143df1b620734568216216e912577409fd",
+  "name": "student-22",
+  "size": "0.6B",
+  "seed": 22,
+  "loading_seconds": 0.636181583016878,
+  "total_seconds": 13.16793024999788,
+  "mlx_peak_allocated_bytes": 1046372768,
+  "device": "Device(gpu, 0)",
+  "dataset_sha256": "1f0a1a85d9f12a5b2a455a7633683739d65b6c8a0bdc00ba7236993a55461e20",
+  "records": [
+    {
+      "id": "test-0000",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "499 [S375]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"499 [S375]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0841222500021104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0006",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S262]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S262]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0841222500021104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0008",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "890 [S792]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"890 [S792]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0841222500021104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0014",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S984]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S984]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0841222500021104,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0016",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "901 [S718]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"901 [S718]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0680495420238003,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0022",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S539]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S539]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0680495420238003,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0024",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "205 [S917]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"205 [S917]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0680495420238003,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0030",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S777]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S777]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0680495420238003,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0032",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "687 [S639]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"687 [S639]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0664752919983584,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0038",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S477]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S477]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0664752919983584,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0040",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "435 [S119]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"435 [S119]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0664752919983584,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0046",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S359]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S359]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0664752919983584,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0048",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "721 [S280]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"721 [S280]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0711581660143565,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0054",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S747]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S747]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0711581660143565,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0056",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "883 [S834]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"883 [S834]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0711581660143565,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0062",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S207]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S207]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0711581660143565,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0064",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "580 [S118]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"580 [S118]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0797754999948665,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0070",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S595]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S595]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0797754999948665,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0072",
+      "category": "supported",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "130 [S466]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"130 [S466]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0797754999948665,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0078",
+      "category": "coding",
+      "partition": "iid",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S277]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S277]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.0797754999948665,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0080",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S357]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"interval\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2381793330132496,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0086",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S535]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"deadline_ticks [S535]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.2381793330132496,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0088",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "526 [S157]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"526 [S157]\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.2381793330132496,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0094",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "deadline_ticks [S428]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"deadline_ticks [S428]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.2381793330132496,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0096",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "687 [S563]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"687 [S563]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.313224874989828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0102",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S160]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S160]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.313224874989828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0104",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "270 [S832]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"270 [S832]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.313224874989828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0110",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "wait_limit_ms [S216]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"wait_limit_ms [S216]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.313224874989828,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0112",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "204 [S885]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"204 [S885]\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3550093339872546,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0118",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S435]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S435]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.3550093339872546,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0120",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "487 [S146]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"interval\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.3550093339872546,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0126",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S564]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S564]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.3550093339872546,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0128",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "439 [S695]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"abstain\",\"id\":\"conflicting evidence\"}",
+      "valid_json": false,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.5348431250022259,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0134",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S935]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S935]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.5348431250022259,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0136",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "661 [S212]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"661 [S212]\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.5348431250022259,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0142",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S293]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S293]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.5348431250022259,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0144",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "536 [S994]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"536 [S994]\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.69185854200623,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0150",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "timeout_budget_ms [S234]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"timeout_budget_ms [S234]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.69185854200623,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0152",
+      "category": "supported",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "359 [S350]"
+      },
+      "output": "{\"action\":\"search\",\"input\":\"interval\"}",
+      "valid_json": true,
+      "action_correct": false,
+      "correct": false,
+      "batch_seconds": 1.69185854200623,
+      "batch_size": 4
+    },
+    {
+      "id": "test-0158",
+      "category": "coding",
+      "partition": "ood",
+      "target": {
+        "action": "answer",
+        "input": "request_timeout_ms [S472]"
+      },
+      "output": "{\"action\":\"answer\",\"input\":\"request_timeout_ms [S472]\"}",
+      "valid_json": true,
+      "action_correct": true,
+      "correct": true,
+      "batch_seconds": 1.69185854200623,
+      "batch_size": 4
+    }
+  ],
+  "correct": 32,
+  "count": 40,
+  "adapter_sha256": "fdf7be2ff6fb291682febb457b103648c8f7285c8e8398abae524008b5909c09",
+  "variant": "citation_permutation",
+  "evaluation_cases_sha256": "65f7b77318b254d3023e9a9074ae420a2e6a2d03fb36a571e7ebdd4b556ca706"
+}
