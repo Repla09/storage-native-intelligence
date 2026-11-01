@@ -1,7 +1,7 @@
 # Dataset audit before held-out evaluation
 
 The initial audit found one identical arithmetic/calculator state across splits:
-`test-0059` ("What is 72*3+4?", with the verified calculator value 220).
+`test-0011` ("What is 72*3+4?", with the verified calculator value 220).
 It was detected by an automated prompt-identity check before any held-out model
 evaluation. The test generator now redraws an overlapping test prompt from the
 same category/partition, using the existing deterministic RNG stream.

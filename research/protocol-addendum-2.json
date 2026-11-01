@@ -1,0 +1,12 @@
+{
+  "scope": "Statistical interpretation fixed before held-out evaluation",
+  "student_retention": {
+    "comparison": "Adapted 0.6B student minus corresponding adapted 1.7B teacher, paired by test case and training seed",
+    "margin": -0.05,
+    "decision": "Call retention within five percentage points supported only if the lower bound of the two-sided 95% paired cluster bootstrap interval is at least -0.05.",
+    "resampling": "Resample the 160 case IDs and the three paired training seeds; 10000 bootstrap replicates with fixed seed 77121.",
+    "limitation": "The synthetic case generator and three seeds do not represent the distribution of real-world research tasks. This margin concerns structured action accuracy only."
+  },
+  "other_comparisons": "Report same-case accuracy differences with bootstrap intervals and Wilson intervals for individual runs. Do not label synthetic benchmark gains as general reasoning or end-to-end assistant improvements.",
+  "failure_policy": "Publish negative outcomes, malformed outputs, training failures and protocol deviations. Do not change checkpoints or hyperparameters after observing the held-out tests."
+}
