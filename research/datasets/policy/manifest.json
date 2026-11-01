@@ -1,5 +1,5 @@
 {
-  "generator_version": 2,
+  "generator_version": 3,
   "splits": {
     "train": {
       "count": 640,
@@ -21,5 +21,11 @@
   "training_contains_ood_templates": false,
   "test_duplicates_replaced_before_evaluation": [
     "test-0011"
-  ]
+  ],
+  "diagnostic": {
+    "name": "citation_permutation",
+    "count": 40,
+    "sha256": "65f7b77318b254d3023e9a9074ae420a2e6a2d03fb36a571e7ebdd4b556ca706",
+    "scope": "Same 40 source-bearing test states with randomized source IDs; not independent new cases."
+  }
 }

@@ -116,8 +116,8 @@ def run_cases(size, cases, adapter=None):
     return records, info
 
 
-def evaluate(size, seed=None):
-    cases = read_cases("test")
+def evaluate(size, seed=None, variant="test"):
+    cases = read_cases(variant)
     role = "teacher" if size == "1.7B" else "student"
     adapter = adapter_path(role, seed) if seed is not None else None
     records, info = run_cases(size, cases, adapter)
@@ -127,7 +127,10 @@ def evaluate(size, seed=None):
               "correct": sum(row["correct"] for row in records), "count": len(records)}
     if adapter:
         report["adapter_sha256"] = digest(adapter / "adapters.safetensors")
-    write_json(OUT / f"evaluation-{name}.json", report)
+    report["variant"] = variant
+    report["evaluation_cases_sha256"] = digest(DATA / f"{variant}.cases.jsonl")
+    suffix = "" if variant == "test" else f"-{variant}"
+    write_json(OUT / f"evaluation-{name}{suffix}.json", report)
     print(f"{name}: {report['correct']}/{report['count']}", flush=True)
 
 
@@ -164,13 +167,14 @@ def main():
     evaluation = commands.add_parser("evaluate")
     evaluation.add_argument("size", choices=["1.7B", "0.6B"])
     evaluation.add_argument("--seed", type=int)
+    evaluation.add_argument("--variant", choices=["test", "citation_permutation"], default="test")
     args = parser.parse_args()
     if args.command == "train":
         train(args.role, args.seed)
     elif args.command == "distill":
         distill(args.seed)
     else:
-        evaluate(args.size, args.seed)
+        evaluate(args.size, args.seed, args.variant)
 
 
 if __name__ == "__main__":

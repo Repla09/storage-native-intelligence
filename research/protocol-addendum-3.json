@@ -1,5 +1,5 @@
 {
-  "scope": "Deployment and storage implementation clarifications before held-out model evaluation",
+  "scope": "Deployment and storage implementation clarifications before inspecting held-out results. The first baseline evaluation may have started while these notes were committed; no held-out outputs or scores had been inspected.",
   "method_2_evaluation": "Persist fresh random test worlds in SQLite, retrieve by supplied entity/relation keys, and count retrieval/encoding time separately from neural forward passes. Query keys come from the benchmark, not a learned retriever. Counterfactual values are changed in SQLite and rolled back between conditions. Labels are independently retained from the benchmark world/update, not taken from the retrieved record.",
   "cpu_deployment_check": "Run adapted student seed 11 with the MLX default device explicitly set to CPU on test case indices 0:16 and 80:96. This is a prespecified 32-case balanced subset of the existing test set, not new statistical evidence. Report device, time, RSS and outputs separately.",
   "memory_reporting": "Report hardware and OS swap state. Training and primary policy evaluation use the built-in M2 GPU. No swap-free or whole-system hard 8 GB working-set claim is made."

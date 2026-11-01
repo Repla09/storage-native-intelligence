@@ -145,10 +145,28 @@ def read_cases(name):
     return [json.loads(line) for line in (DATA / f"{name}.cases.jsonl").read_text().splitlines()]
 
 
+def citation_diagnostic(cases):
+    rng = random.Random(88011)
+    result = []
+    for original in cases:
+        if original["category"] not in {"supported", "coding"}:
+            continue
+        case = json.loads(json.dumps(original))
+        mapping = {item["id"]: f"S{number}" for item, number in
+                   zip(case["state"]["evidence"], rng.sample(range(100, 1000), len(case["state"]["evidence"])))}
+        for item in case["state"]["evidence"]:
+            item["id"] = mapping[item["id"]]
+        case["target"]["input"] = re.sub(r"\[(S\d+)\]", lambda match: "[" + mapping[match.group(1)] + "]", case["target"]["input"])
+        case["messages"][1]["content"] = json.dumps(case["state"], ensure_ascii=False, separators=(",", ":"))
+        case["diagnostic"] = "source_id_permutation"
+        result.append(case)
+    return result
+
+
 def main():
     DATA.mkdir(parents=True, exist_ok=True)
     sizes = {"train": 640, "valid": 80, "distill": 320, "test": 160}
-    manifest = {"generator_version": 2, "splits": {}, "training_contains_ood_templates": False,
+    manifest = {"generator_version": 3, "splits": {}, "training_contains_ood_templates": False,
                 "test_duplicates_replaced_before_evaluation": []}
     previous_prompts = set()
     for split_no, (split, count) in enumerate(sizes.items()):
@@ -170,6 +188,12 @@ def main():
         records = [{"messages": case["messages"] + [{"role": "assistant", "content": json.dumps(case["target"], separators=(",", ":"))}]} for case in cases]
         (DATA / f"{split}.jsonl").write_text("".join(json.dumps(record) + "\n" for record in records))
         manifest["splits"][split] = {"count": count, "sha256": hashlib.sha256(case_path.read_bytes()).hexdigest()}
+    diagnostic = citation_diagnostic(cases)  # cases is the final frozen test split.
+    path = DATA / "citation_permutation.cases.jsonl"
+    path.write_text("".join(json.dumps(case, ensure_ascii=False) + "\n" for case in diagnostic))
+    manifest["diagnostic"] = {"name": "citation_permutation", "count": len(diagnostic),
+                               "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                               "scope": "Same 40 source-bearing test states with randomized source IDs; not independent new cases."}
     (DATA / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     print(json.dumps(manifest, indent=2))
 

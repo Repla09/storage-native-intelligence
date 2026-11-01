@@ -1,0 +1,7 @@
+{
+  "scope": "Secondary robustness diagnostic declared before inspecting any held-out model outputs or scores; primary baseline evaluation was already running",
+  "motivation": "The synthetic generator always uses S1 for supported answers. That creates a source-ID shortcut and limits claims about source binding.",
+  "diagnostic": "Re-evaluate the same 40 supported/coding test states after deterministically remapping every document source ID to a random unique S100-S999 identifier. Source contents, ordering and answer values stay unchanged. No training is performed on these states.",
+  "interpretation": "This isolates sensitivity to source identifiers. These are transformations of existing cases, not 40 additional independent tasks. Report all models, including unmodified baselines, and do not select or retrain checkpoints based on these results.",
+  "random_seed": 88011
+}
