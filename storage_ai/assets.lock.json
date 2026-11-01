@@ -1,0 +1,30 @@
+{
+  "runtime_release": "b12028",
+  "runtime": {
+    "Darwin-arm64": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12028/llama-b12028-bin-macos-arm64.tar.gz",
+      "sha256": "6b54d399ef4979a0ab3ffda62a6619aab082eb8d136c60b73906d79af6fe6970"
+    },
+    "Darwin-x86_64": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12028/llama-b12028-bin-macos-x64.tar.gz",
+      "sha256": "67d744a6532b8eb0d6919526f852617dfba6baa14a425b7b23006fa98b0aa6f4"
+    },
+    "Linux-aarch64": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12028/llama-b12028-bin-ubuntu-arm64.tar.gz",
+      "sha256": "17c9661c4544415fede274a2b3b7109d149fc6230a9c4ab400444569c94fee42"
+    },
+    "Linux-x86_64": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12028/llama-b12028-bin-ubuntu-x64.tar.gz",
+      "sha256": "e5a7819141ccdb6766b43f9b595eae51ccce8a51d5b619d8f8b624fa918952f2"
+    }
+  },
+  "model": {
+    "repository": "unsloth/Qwen3-1.7B-GGUF",
+    "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+    "filename": "Qwen3-1.7B-Q4_K_M.gguf",
+    "bytes": 1107409472,
+    "sha256": "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897",
+    "base_model": "Qwen/Qwen3-1.7B",
+    "license": "Apache-2.0"
+  }
+}

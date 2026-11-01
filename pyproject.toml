@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storage-native-intelligence"
+version = "0.1.0"
+description = "An offline research assistant with bounded local inference and evidence retrieval"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+storage-ai = "storage_ai.cli:main"
+
+[tool.setuptools]
+packages = ["storage_ai"]
+
+[tool.setuptools.package-data]
+storage_ai = ["web.html", "assets.lock.json"]

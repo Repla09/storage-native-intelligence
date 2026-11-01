@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="session-token" content="__TOKEN__">
+  <title>Storage-Native Intelligence</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101613;--panel:#19221d;--line:#334439;--ink:#eaf2e9;--muted:#a0b4a5;--accent:#bcdf87}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+    main{max-width:900px;margin:0 auto;padding:48px 24px}header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}.badge{font-size:12px;padding:5px 12px;border:1px solid var(--line);border-radius:20px;white-space:nowrap}
+    h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.04em;font-weight:550;margin:38px 0 16px}
+    .intro{color:var(--muted);max-width:620px;margin:0 0 28px}form{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+    textarea{width:100%;min-height:110px;resize:vertical;background:transparent;color:var(--ink);border:0;outline:none;font:inherit}
+    textarea:focus{outline:2px solid var(--accent);outline-offset:5px;border-radius:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    button{border:0;border-radius:9px;padding:10px 18px;font:inherit;font-weight:600;background:var(--accent);color:#162110;cursor:pointer}
+    button:disabled{opacity:.55;cursor:wait}.hint{color:var(--muted);font-size:12px}.examples{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 32px}
+    .examples button{font-size:12px;background:transparent;border:1px solid var(--line);color:var(--muted);padding:6px 10px;font-weight:400}
+    #status{color:var(--muted);font-size:14px;min-height:24px}article{margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}
+    .question{font-size:18px;font-weight:600;margin:0 0 16px}.answer{white-space:pre-wrap;overflow-wrap:anywhere}.meta{font-size:12px;color:var(--muted);margin-top:18px}
+    details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-top:12px}summary{cursor:pointer;font-size:14px}
+    .source{font-size:13px;padding:10px 0;border-bottom:1px solid var(--line)}.source:last-child{border-bottom:0}.source p{margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+    .muted{color:var(--muted)}.warning{color:#efca8b;font-size:13px}footer{margin-top:40px;color:var(--muted);font-size:12px}
+    @media(max-width:600px){main{padding:28px 18px}.toolbar{align-items:flex-end}.hint{max-width:180px}header{align-items:flex-start}.brand{max-width:170px}}
+  </style>
+</head>
+<body><main>
+  <header><div class="brand">Storage-Native Intelligence</div><span class="badge">● Local & offline</span></header>
+  <h1>A small model.<br>A growing library.</h1>
+  <p class="intro">Explore your documents, work through a calculation, or ask a coding question. Answers can draw on your local library and show the passages used.</p>
+  <form id="form"><label for="question" class="hint">What would you like to investigate?</label>
+    <textarea id="question" maxlength="6000" placeholder="Ask a question…" required></textarea>
+    <div class="toolbar"><span class="hint" id="library">Checking your library…</span><button id="submit" type="submit">Research →</button></div>
+  </form>
+  <div class="examples"><button type="button">What is this project's memory budget?</button><button type="button">Calculate (145 * 27) + 18.</button><button type="button">Explain binary search and its edge cases.</button></div>
+  <div id="status" role="status" aria-live="polite"></div><section id="results" aria-label="Research results"></section>
+  <footer>Early research prototype · Each question is independent · Answers can be wrong; inspect the supporting passages.</footer>
+</main>
+<script nonce="__TOKEN__">
+const form=document.querySelector('#form'), input=document.querySelector('#question'), button=document.querySelector('#submit'), status=document.querySelector('#status');
+const token=document.querySelector('meta[name="session-token"]').content;
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
+fetch('/api/status').then(r=>r.json()).then(d=>{document.querySelector('#library').textContent=`${d.documents} documents · ${d.passages} passages · Runs on your device`;}).catch(()=>{document.querySelector('#library').textContent='Library status unavailable';});
+document.querySelectorAll('.examples button').forEach(b=>b.addEventListener('click',()=>{input.value=b.textContent;input.focus();}));
+form.addEventListener('submit',async event=>{
+  event.preventDefault();const question=input.value.trim();if(!question)return;
+  button.disabled=true;status.textContent='Searching the library and checking the answer…';const started=Date.now();
+  try{
+    const response=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json','X-Session-Token':token},body:JSON.stringify({question})});
+    const data=await response.json();if(!response.ok)throw new Error(data.error||'Request failed');
+    const article=el('article');article.append(el('h2',question,'question'),el('div',data.answer,'answer'));
+    article.append(el('div',`${data.elapsed_seconds.toFixed(1)} seconds · ${data.sources.length} source passages · ${data.trace.length} tool actions`,'meta'));
+    data.citation_warnings.forEach(w=>article.append(el('p',w,'warning')));
+    if(data.sources.length){const details=el('details');details.append(el('summary','Inspect supporting passages'));
+      data.sources.forEach(s=>{const section=el('div',undefined,'source');section.append(el('strong',`[${s.citation}] ${s.title}`),el('p',s.source,'muted'),el('p',s.text));details.append(section);});article.append(details);}
+    const trace=el('details');trace.append(el('summary','Research actions'));data.trace.forEach(t=>trace.append(el('p',`${t.action}: ${t.input||t.error}${t.result!==undefined?' = '+t.result:''}`,'hint')));article.append(trace);
+    document.querySelector('#results').prepend(article);status.textContent='Answer ready. Source references identify retrieved passages; they do not guarantee every claim is supported.';
+  }catch(error){status.textContent=error.message;}finally{button.disabled=false;}
+});
+</script></body></html>

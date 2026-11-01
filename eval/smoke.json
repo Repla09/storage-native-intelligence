@@ -1,0 +1,19 @@
+{
+  "description": "Frozen synthetic diagnostic fixtures. Fictional project facts intentionally cannot be answered from pretrained knowledge. Not a broad capability benchmark.",
+  "documents": [
+    {"source": "fixture:lumen", "title": "Lumen library register", "text": "Lumen is a fictional library used for software testing. The Lumen library contains 317 blue notebooks. Its archive code is LUMEN-84. The notebooks are stored on shelf K9. No access PIN is recorded in this register."},
+    {"source": "fixture:tern", "title": "Tern research station", "text": "Tern is a fictional research station. Its instrument is named Selene. The instrument maintenance interval is 43 days. The station lead is Mira Sol. For the instrument's power requirement, consult the Selene instrument specification."},
+    {"source": "fixture:selene", "title": "Selene instrument specification", "text": "The fictional Selene instrument requires a 24 volt DC power supply. Its nominal current is 3 amperes. The device must not be connected directly to AC mains."},
+    {"source": "fixture:cobalt", "title": "Cobalt SDK version 2.4 reference", "text": "Cobalt SDK is a fictional coding test library. In Cobalt SDK version 2.4, the timeout option is named request_timeout_ms. Its value is expressed in milliseconds. The retry option is max_attempts, and counts the initial attempt. The old timeout_seconds option is not supported in version 2.4."}
+  ],
+  "cases": [
+    {"id": "general-notebooks", "category": "general", "question": "How many blue notebooks are recorded in the fictional Lumen library?", "answer_regex": "\\b317\\b", "source": "fixture:lumen"},
+    {"id": "general-archive", "category": "general", "question": "What is the fictional Lumen library's archive code?", "answer_regex": "LUMEN-84", "source": "fixture:lumen"},
+    {"id": "general-maintenance", "category": "general", "question": "What is the instrument maintenance interval at the fictional Tern research station?", "answer_regex": "\\b43\\b", "source": "fixture:tern"},
+    {"id": "general-missing", "category": "general", "question": "What is the access PIN for the fictional Lumen library?", "answer_regex": "(?:not|no|cannot|can't|unavailable|unknown|unspecified)", "source": "fixture:lumen"},
+    {"id": "math-product", "category": "math", "question": "What is 19 multiplied by 23?", "answer_regex": "\\b437\\b"},
+    {"id": "math-equation", "category": "math", "question": "Solve 3*x + 7 = 22 for x. Give the value of x.", "answer_regex": "(?:x\\s*(?:=|is)\\s*5|\\b5\\b)"},
+    {"id": "coding-version", "category": "coding", "question": "In the fictional Cobalt SDK version 2.4, what is the timeout option called?", "answer_regex": "request_timeout_ms", "source": "fixture:cobalt"},
+    {"id": "coding-retry", "category": "coding", "question": "Which option controls retries in the fictional Cobalt SDK version 2.4, and does its count include the initial attempt?", "answer_regex": "max_attempts", "source": "fixture:cobalt"}
+  ]
+}
