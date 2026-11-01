@@ -1,0 +1,13 @@
+.runtime/
+models/
+data/
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.DS_Store
+.venv-research/
+research/models/
+research/work/
+research/runs/
+*.log

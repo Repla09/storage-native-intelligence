@@ -1,0 +1,66 @@
+{
+  "version": "sni-pilot-1",
+  "status": "frozen before training and test evaluation",
+  "date": "2026-11-01",
+  "claim_scope": "Single-device pilot on an 8 GB Apple M2. No novelty claim for retrieval-augmented language models. No broad intelligence or state-of-the-art claim.",
+  "method_1": {
+    "description": "Adapt a 4-bit pretrained Qwen3 research-action controller with LoRA; distill verified outputs into the smaller pretrained Qwen3-0.6B student.",
+    "teacher": "mlx-community/Qwen3-1.7B-4bit",
+    "student": "mlx-community/Qwen3-0.6B-4bit",
+    "training_seeds": [11, 22, 33],
+    "teacher_iterations": 120,
+    "student_iterations": 180,
+    "batch_size": 1,
+    "sequence_length": 384,
+    "lora_layers": 4,
+    "rank": 8,
+    "learning_rate": 0.0001,
+    "training_examples": 640,
+    "validation_examples": 80,
+    "distillation_candidates": 320,
+    "test_examples": 160,
+    "selection": "Fixed final checkpoint. Validation is diagnostic only. Do not select using test results.",
+    "primary_metric": "Exact structured research action and argument accuracy, all cases including malformed JSON.",
+    "secondary_metrics": ["action type accuracy", "JSON validity", "per-category accuracy", "wall time", "MLX peak allocated bytes"],
+    "test_partitions": ["held-out entities with familiar task patterns", "held-out phrasing and evidence distractors"],
+    "baselines": ["unmodified 1.7B teacher", "unmodified 0.6B student", "deterministic structured-state controller"],
+    "limitations": "Synthetic bounded action selection, not open-ended research or general coding/math ability. Teacher verification uses generator ground truth, not human review. Repeated seeds characterize local optimization variance, not domain diversity."
+  },
+  "method_2": {
+    "description": "Train a tiny Transformer from random weights to read mutable external symbolic memory. Compare indexed evidence, distractors, corrupted evidence, and no evidence.",
+    "training_seeds": [11, 22, 33],
+    "steps": 1200,
+    "batch_size": 64,
+    "width": 96,
+    "layers": 2,
+    "heads": 4,
+    "values": 64,
+    "entities": 128,
+    "records_per_context": 8,
+    "test_examples": 1024,
+    "primary_metric": "Exact value accuracy on fresh randomly assigned memory records.",
+    "controls": ["indexed top-1", "full eight-record context", "random irrelevant record", "counterfactual memory update", "no evidence", "deterministic exact-key lookup"],
+    "selection": "Fixed final checkpoint. Development smoke tests are separate and reported if configuration changes.",
+    "limitations": "Symbolic memory-reading classifier; it is a new randomly initialized neural model but not a general language model or a proof of superior reasoning. Exact lookup is expected to solve this controlled task and is a necessary baseline."
+  },
+  "storage_experiment": {
+    "rows": [1000, 10000, 100000],
+    "queries_per_size": 200,
+    "metrics": ["recall@1", "p50/p95 latency", "database bytes", "sampled RSS"],
+    "conditions": ["flat FTS5", "subject-filtered FTS5", "misrouted subject without fallback", "misrouted subject with global fallback"],
+    "cache_policy": "Warm process and filesystem cache; no claim about cold SSD random-access performance."
+  },
+  "method_3": {
+    "status": "proposal only",
+    "description": "A retrieval-native general backbone with learned sparse memory access, trained jointly for language, tool use, and evidence-conditioned reasoning.",
+    "not_claimed": ["implemented", "trained", "better than existing models", "funding secured", "funding application rejected"],
+    "compute_statement": "No paid cloud accelerator budget was allocated to this pilot; large-scale training is unrun."
+  },
+  "reporting": {
+    "include_negative_results": true,
+    "include_raw_per_example_outputs": true,
+    "include_checkpoint_and_dataset_hashes": true,
+    "intervals": "Wilson intervals for each test accuracy. Paired bootstrap intervals for same-example accuracy differences. Seed mean and sample standard deviation, where multiple runs complete.",
+    "test_reuse": "Do not tune on test failures. Report deviations explicitly and version any revised protocol."
+  }
+}
