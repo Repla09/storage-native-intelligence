@@ -1,0 +1,22 @@
+{
+  "scope": "Clarifications before any Method 2 training or held-out model evaluation",
+  "method_2_training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "dropout": 0,
+    "context_mixture": "50% indexed one-record evidence and 50% full eight-record evidence; uniform random value assignment in fresh worlds on every training batch",
+    "architecture": "Two non-causal Transformer encoder blocks with a 64-class answer head. This is a symbolic classifier, not an autoregressive natural-language model.",
+    "test_seed": 91001,
+    "no_evidence_control": "Inference ablation of the evidence-trained model, not a separately pretrained language model",
+    "counterfactual_control": "Replace the queried memory value with a different value and evaluate against that replacement without changing weights"
+  },
+  "method_1_decoding": {
+    "greedy": true,
+    "maximum_generated_tokens": 80,
+    "inference_batch": 4,
+    "thinking": false,
+    "no_grammar_constraints": true,
+    "student_training": "Only teacher outputs that match independently generated action/argument ground truth are accepted. Validation examples are not trained on. Each student seed uses its corresponding adapted teacher seed."
+  },
+  "implementation_note": "The pinned mlx_lm.lora.run replaces its callback argument. After teacher seed 11, the identical train_model routine is called directly to retain local metrics. This changes logging only; seed 11 stdout is retained."
+}

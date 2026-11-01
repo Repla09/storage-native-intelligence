@@ -65,7 +65,16 @@ def train(role, seed):
             report["validation"].append(info)
             write_json(path / "training.json", report)
 
-    lora.run(types.SimpleNamespace(**config), Callback())
+    # lora.run in the pinned version replaces the supplied callback. Calling the
+    # same train_model routine directly preserves local loss records without telemetry.
+    import numpy as np
+    from mlx_lm import load
+    from mlx_lm.tuner.datasets import load_dataset
+    np.random.seed(seed)
+    args = types.SimpleNamespace(**config)
+    model, tokenizer = load(args.model, trust_remote_code=False)
+    train_set, valid_set, _ = load_dataset(args, tokenizer)
+    lora.train_model(args, model, train_set, valid_set, Callback())
     report.update({"seconds": time.perf_counter() - started,
                    "mlx_peak_allocated_bytes": mx.get_peak_memory(),
                    "adapter_sha256": digest(path / "adapters.safetensors"), "status": "complete"})
