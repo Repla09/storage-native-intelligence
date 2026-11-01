@@ -148,10 +148,23 @@ def read_cases(name):
 def main():
     DATA.mkdir(parents=True, exist_ok=True)
     sizes = {"train": 640, "valid": 80, "distill": 320, "test": 160}
-    manifest = {"generator_version": 1, "splits": {}, "training_contains_ood_templates": False}
+    manifest = {"generator_version": 2, "splits": {}, "training_contains_ood_templates": False,
+                "test_duplicates_replaced_before_evaluation": []}
+    previous_prompts = set()
     for split_no, (split, count) in enumerate(sizes.items()):
         rng = random.Random(83001 + split_no)
         cases = [make_case(rng, split, i, ood=(split == "test" and i >= count // 2)) for i in range(count)]
+        if split == "test":
+            for i, case in enumerate(cases):
+                fingerprint = json.dumps(case["messages"], sort_keys=True)
+                if fingerprint in previous_prompts:
+                    manifest["test_duplicates_replaced_before_evaluation"].append(case["id"])
+                    while fingerprint in previous_prompts:
+                        case = make_case(rng, split, i, ood=(i >= count // 2))
+                        fingerprint = json.dumps(case["messages"], sort_keys=True)
+                    cases[i] = case
+                previous_prompts.add(fingerprint)
+        previous_prompts.update(json.dumps(case["messages"], sort_keys=True) for case in cases)
         case_path = DATA / f"{split}.cases.jsonl"
         case_path.write_text("".join(json.dumps(case, ensure_ascii=False) + "\n" for case in cases))
         records = [{"messages": case["messages"] + [{"role": "assistant", "content": json.dumps(case["target"], separators=(",", ":"))}]} for case in cases]

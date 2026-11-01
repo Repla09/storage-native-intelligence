@@ -1,5 +1,5 @@
 {
-  "generator_version": 1,
+  "generator_version": 2,
   "splits": {
     "train": {
       "count": 640,
@@ -15,8 +15,11 @@
     },
     "test": {
       "count": 160,
-      "sha256": "7dc5c7120bd9ebc8ceec6535656923d7725ea2845d1d9a62770465d0fa511b62"
+      "sha256": "1f0a1a85d9f12a5b2a455a7633683739d65b6c8a0bdc00ba7236993a55461e20"
     }
   },
-  "training_contains_ood_templates": false
+  "training_contains_ood_templates": false,
+  "test_duplicates_replaced_before_evaluation": [
+    "test-0011"
+  ]
 }
