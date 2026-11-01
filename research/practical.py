@@ -23,6 +23,8 @@ def initialize():
     import mlx.core as mx
     mx.set_memory_limit(3 * 1024**3)
     mx.set_cache_limit(128 * 1024**2)
+    if os.environ.get("SNI_MLX_DEVICE") == "cpu":
+        mx.set_default_device(mx.cpu)
     return mx
 
 
@@ -107,7 +109,7 @@ def run_cases(size, cases, adapter=None):
         if offset % 40 == 0:
             print(f"{size} {adapter.name if adapter else 'base'}: {len(records)}/{len(cases)}", flush=True)
     info = {"loading_seconds": loading, "total_seconds": time.perf_counter() - started,
-            "mlx_peak_allocated_bytes": mx.get_peak_memory()}
+            "mlx_peak_allocated_bytes": mx.get_peak_memory(), "device": str(mx.default_device())}
     del model, tokenizer
     gc.collect()
     mx.clear_cache()

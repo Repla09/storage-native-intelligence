@@ -10,6 +10,8 @@ import argparse
 import json
 from pathlib import Path
 import random
+import sqlite3
+import tempfile
 import time
 
 import mlx.core as mx
@@ -130,9 +132,43 @@ def evaluate(seed):
     report = {**metadata(), "seed": seed, "conditions": {}, "test_worlds_sha256":
               __import__('hashlib').sha256(json.dumps(worlds, separators=(",", ":")).encode()).hexdigest(),
               "checkpoint_sha256": digest(path / "reader.safetensors")}
+    work = ROOT / "research/work"
+    work.mkdir(parents=True, exist_ok=True)
+    temporary = tempfile.TemporaryDirectory(dir=work)
+    database = Path(temporary.name) / "memory.sqlite3"
+    db = sqlite3.connect(database)
+    db.execute("PRAGMA cache_size=-1024")
+    db.execute("PRAGMA mmap_size=0")
+    db.execute("CREATE TABLE facts(world INTEGER, position INTEGER, entity INTEGER, relation INTEGER, value INTEGER, PRIMARY KEY(world,entity,relation))")
+    db.executemany("INSERT INTO facts VALUES(?,?,?,?,?)",
+                   ((i, pos, *fact) for i, item in enumerate(worlds) for pos, fact in enumerate(item["facts"])))
+    db.commit()
+    report["external_database_bytes"] = database.stat().st_size
+    report["retrieval_note"] = "SQLite exact-key retrieval with benchmark-provided query keys; the neural model reads records but does not learn the index or choose the keys."
     for mode in ["indexed", "full", "random", "counterfactual", "none"]:
         noise = random.Random(91002)
-        examples = [encode(item, mode, noise) for item in worlds]
+        db.execute("SAVEPOINT condition")
+        retrieval_started = time.perf_counter()
+        examples = []
+        for world_id, item in enumerate(worlds):
+            queried = item["facts"][item["target"]]
+            if mode == "none":
+                examples.append(encode(item, mode, noise))
+            elif mode in {"indexed", "counterfactual"}:
+                if mode == "counterfactual":
+                    updated = (queried[2] + 1 + noise.randrange(63)) % 64
+                    db.execute("UPDATE facts SET value=? WHERE world=? AND entity=? AND relation=?",
+                               (updated, world_id, queried[0], queried[1]))
+                record = db.execute("SELECT entity,relation,value FROM facts WHERE world=? AND entity=? AND relation=?",
+                                    (world_id, queried[0], queried[1])).fetchone()
+                tokens, _ = encode({"facts": [record], "target": 0}, "indexed", noise)
+                examples.append((tokens, updated if mode == "counterfactual" else queried[2]))
+            else:
+                records = db.execute("SELECT entity,relation,value FROM facts WHERE world=? ORDER BY position",
+                                     (world_id,)).fetchall()
+                tokens, _ = encode({"facts": records, "target": item["target"]}, mode, noise)
+                examples.append((tokens, queried[2]))
+        retrieval_seconds = time.perf_counter() - retrieval_started
         predictions = []
         started = time.perf_counter()
         for offset in range(0, len(examples), 64):
@@ -143,13 +179,28 @@ def evaluate(seed):
         report["conditions"][mode] = {"count": len(labels),
                                        "correct": sum(pred == label for pred, label in zip(predictions, labels)),
                                        "predictions": predictions, "labels": labels,
-                                       "seconds": time.perf_counter() - started}
+                                       "seconds": time.perf_counter() - started,
+                                       "retrieval_and_encoding_seconds": retrieval_seconds}
         print(seed, mode, report["conditions"][mode]["correct"], "/", len(labels), flush=True)
-    # No learned model is necessary to solve exact structured lookup.
-    report["conditions"]["deterministic_lookup"] = {"correct": len(worlds), "count": len(worlds),
+        db.execute("ROLLBACK TO condition")
+        db.execute("RELEASE condition")
+    # Execute the transparent baseline rather than hard-coding its expected score.
+    started = time.perf_counter()
+    lookup_predictions, lookup_labels = [], []
+    for world_id, item in enumerate(worlds):
+        queried = item["facts"][item["target"]]
+        lookup_predictions.append(db.execute("SELECT value FROM facts WHERE world=? AND entity=? AND relation=?",
+                                             (world_id, queried[0], queried[1])).fetchone()[0])
+        lookup_labels.append(queried[2])
+    report["conditions"]["deterministic_lookup"] = {
+        "correct": sum(prediction == label for prediction, label in zip(lookup_predictions, lookup_labels)),
+        "count": len(worlds), "predictions": lookup_predictions, "labels": lookup_labels,
+        "seconds": time.perf_counter() - started,
         "implementation": "Select fact matching query entity/relation; return its value directly."}
     report["mlx_peak_allocated_bytes"] = mx.get_peak_memory()
     write_json(path / "evaluation.json", report)
+    db.close()
+    temporary.cleanup()
 
 
 def main():
