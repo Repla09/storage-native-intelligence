@@ -163,6 +163,20 @@ class Store:
                 results.append(self.ingest_text(text, path.as_uri(), title))
         return results
 
+    def remove(self, paths):
+        """Drop imported files, or everything imported from a folder. Files on disk are not touched."""
+        removed = []
+        with self.db:
+            for argument in paths:
+                source = Path(argument).expanduser().resolve().as_uri()
+                folder = source.rstrip("/") + "/"
+                rows = self.db.execute(
+                    "SELECT id,source FROM documents WHERE source=? OR substr(source,1,?)=? ORDER BY source",
+                    (source, len(folder), folder)).fetchall()
+                self.db.executemany("DELETE FROM documents WHERE id=?", [(row["id"],) for row in rows])
+                removed.extend(row["source"] for row in rows)
+        return removed
+
     def search(self, query: str, limit=4):
         words = re.findall(r"[^\W_]+", query.lower(), flags=re.UNICODE)
         words = list(dict.fromkeys(w for w in words if w not in STOPWORDS and len(w) > 1))[:24]

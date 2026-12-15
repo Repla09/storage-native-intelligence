@@ -23,6 +23,9 @@ def parser():
     ingest = sub.add_parser("ingest", help="Index local UTF-8 text/documents/code")
     ingest.add_argument("paths", nargs="+")
     ingest.add_argument("--db", type=Path, default=DEFAULT_DB)
+    remove = sub.add_parser("remove", help="Remove imported files or folders from the library, not from disk")
+    remove.add_argument("paths", nargs="+")
+    remove.add_argument("--db", type=Path, default=DEFAULT_DB)
     search = sub.add_parser("search", help="Search indexed passages without loading a model")
     search.add_argument("query")
     search.add_argument("--db", type=Path, default=DEFAULT_DB)
@@ -81,6 +84,9 @@ def main(argv=None):
         elif args.command == "ingest":
             with Store(args.db) as store:
                 print(json.dumps({"files": store.ingest(args.paths), **store.stats()}, indent=2))
+        elif args.command == "remove":
+            with Store(args.db) as store:
+                print(json.dumps({"removed": store.remove(args.paths), **store.stats()}, indent=2))
         elif args.command == "search":
             with Store(args.db) as store:
                 print(json.dumps([p.to_dict() for p in store.search(args.query, args.limit)],

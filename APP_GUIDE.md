@@ -41,8 +41,16 @@ Accepted formats: UTF-8 `.txt`, `.md`, `.rst`, `.py`, `.js`, `.ts`, and `.sql`.
 Ingestion skips hidden directories, symlinks, binary content and files over
 10 MiB. Each file is imported independently; unchanged files are skipped and
 changed files replace their old passages. Re-import after editing a source.
-Deleted source files remain in the database until explicitly removed in a later
-version. PDF, DOCX and ZIM ingestion are not implemented yet.
+Deleted source files remain in the database until you remove them:
+
+```sh
+python3 -m storage_ai remove /absolute/path/to/your/documents/old-notes.md
+```
+
+`remove` accepts files and folders, also ones that no longer exist. It changes
+only the library and never deletes files from disk.
+
+PDF, DOCX and ZIM ingestion are not implemented yet.
 
 The SQLite database lives in `data/knowledge.sqlite3`. Search uses FTS5 with
 section-aware passages and BM25 ranking. It is lexical search: synonyms,
