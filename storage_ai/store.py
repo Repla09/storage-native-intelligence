@@ -152,7 +152,7 @@ class Store:
                     results.append({"source": str(path), "status": "skipped: larger than 10 MiB"})
                     continue
                 try:
-                    text = path.read_text(encoding="utf-8")
+                    text = path.read_text(encoding="utf-8-sig")
                 except UnicodeDecodeError:
                     results.append({"source": str(path), "status": "skipped: not UTF-8 text"})
                     continue
