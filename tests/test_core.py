@@ -70,6 +70,14 @@ class StoreTests(unittest.TestCase):
         self.store.ingest([file])
         self.assertEqual([], self.store.search("Sapphire"))
 
+    def test_byte_order_mark_is_not_part_of_the_title(self):
+        file = Path(self.temp.name) / "windows.md"
+        file.write_bytes(b"\xef\xbb\xbf# Field notes\nSapphire specification")
+        self.store.ingest([file])
+        passage = self.store.search("sapphire")[0]
+        self.assertEqual("Field notes", passage.title)
+        self.assertTrue(passage.text.startswith("# Field notes"))
+
     def test_section_metadata_keeps_budget_table_retrievable(self):
         text = "# Project\n\n## Memory budget\n\n| Model | 3 GiB |\n\n## Research\n\nSearch and evaluate."
         self.store.ingest_text(text, "fixture:architecture", "Project")
