@@ -127,6 +127,16 @@ class ResearchTests(unittest.TestCase):
         self.assertFalse(result["citation_ids_valid"])
         self.assertIn("S999", result["citation_warnings"][0])
 
+    def test_grouped_citations_are_checked(self):
+        self.store.ingest_text("Selene's power supply is 24 volts.", "fixture:selene", "Selene")
+        valid = ask(FakeClient(["It uses 24 volts [S1, S1]."]), self.store, "Selene power supply", steps=0)
+        self.assertEqual([], valid["citation_warnings"])
+        invented = ask(FakeClient(["It uses 24 volts [S1; S999]."]), self.store, "Selene power supply", steps=0)
+        self.assertFalse(invented["citation_ids_valid"])
+        self.assertIn("S999", invented["citation_warnings"][0])
+        ignored = ask(FakeClient(["See [S1 and more]."]), self.store, "Selene power supply", steps=0)
+        self.assertIn("no document citations", ignored["citation_warnings"][0])
+
     def test_unknown_tool_cannot_execute_and_baseline_does_not_retrieve(self):
         client = FakeClient(['{"action":"shell","input":"touch unwanted"}', 'Cannot run that tool.'])
         result = ask(client, self.store, "Run a command", steps=3)
