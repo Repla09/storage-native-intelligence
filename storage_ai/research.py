@@ -27,6 +27,12 @@ Use calculation results when available. Numerical examples are not mathematical 
 Keep the answer concise unless the user requests detail."""
 
 
+def citation_ids(text):
+    """IDs in brackets, alone as [S1] or grouped as [S1, C2]."""
+    groups = re.findall(r"\[([SC]\d+(?:\s*[,;]\s*[SC]\d+)*)\]", text)
+    return {citation for group in groups for citation in re.findall(r"[SC]\d+", group)}
+
+
 def evidence_text(passages, calculations):
     parts = []
     for passage in passages:
@@ -106,7 +112,7 @@ def ask(client, store, question: str, *, retrieve=True, steps=2, max_tokens=384)
          + evidence_text(sources, calculations)}], max_tokens=max_tokens)
     calls.append({k: v for k, v in result.items() if k not in {"text", "reasoning"}})
     allowed = {p.citation for p in sources} | {f"C{i}" for i in range(1, len(calculations) + 1)}
-    cited = set(re.findall(r"\[([SC]\d+)\]", result["text"]))
+    cited = citation_ids(result["text"])
     unknown = sorted(cited - allowed)
     warnings = (["Unrecognized citation IDs: " + ", ".join(unknown)] if unknown else [])
     if sources and not any(citation.startswith("S") for citation in cited):
