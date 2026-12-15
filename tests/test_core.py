@@ -53,6 +53,24 @@ class StoreTests(unittest.TestCase):
         self.assertTrue(self.store.search('sapphire" OR (NOT*)'))
         self.assertEqual([], self.store.search('" * ()'))
 
+    def test_remove_drops_files_and_folders_but_not_similar_names(self):
+        root = Path(self.temp.name)
+        for name, word in [("notes/a.md", "sapphire"), ("notes/b c.md", "ruby"), ("notes-old/d.md", "zircon")]:
+            path = root / name
+            path.parent.mkdir(exist_ok=True)
+            path.write_text(word + " specification")
+        self.store.ingest([root / "notes", root / "notes-old"])
+        (root / "notes/a.md").unlink()
+        self.assertEqual(1, len(self.store.remove([root / "notes/a.md"])))
+        self.assertEqual([], self.store.search("sapphire"))
+        self.assertTrue(self.store.search("ruby"))
+        self.assertEqual(1, len(self.store.remove([root / "notes"])))
+        self.assertEqual([], self.store.search("ruby"))
+        self.assertTrue(self.store.search("zircon"))
+        self.assertEqual([], self.store.remove([root / "missing.md"]))
+        self.assertTrue((root / "notes/b c.md").exists())
+        self.assertEqual(1, self.store.stats()["documents"])
+
     def test_unicode_search_and_chunk_coverage(self):
         self.store.ingest_text("الهندسة الرياضيات", "fixture:arabic", "دليل")
         self.assertEqual(1, len(self.store.search("الرياضيات")))
